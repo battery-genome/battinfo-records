@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Ingest the curated literature OCV library as parameter-set claim records.
 
-Source: the ``literature_ocv`` library in HEU-IntelLiGent
-(``AnalysisOpenCircuitVoltages/data/literature_ocv``): half-cell OCP curves
+Source: the curated ``literature_ocv`` library of half-cell OCP curves
 extracted from PyBaMM / BPX / BattMo literature parameterizations, with a
 manifest carrying per-curve provenance (source tool, parameter set, paper,
 DOI). One manifest row = one source's OCP claim about one material kind =
@@ -20,7 +19,7 @@ Requires the battinfo development tree (parameter-set support, >= the #347
 merge). Run from the repo root with the BattINFO checkout's environment:
 
     uv run --project ../BattINFO python scripts/ingest-literature-ocv-claims.py \
-        --source "../../HEU-IntelLigent/AnalysisOpenCircuitVoltages/data/literature_ocv"
+        --source path/to/literature_ocv
 
 Record licenses ARE set here, because they are conditions of the sources
 (the About:Energy BPX sets are CC-BY-SA-4.0 and force share-alike on their
@@ -79,6 +78,30 @@ SOURCE_ATTRIBUTION: dict[str, dict[str, str]] = {
         ),
     },
 }
+
+# Manifest rows whose material label contradicts the cited source, corrected
+# here so a re-run reproduces the published record. Keyed by curve file name.
+# The library labels a source that names only "NMC" as nmc111, but Chen et al.
+# 2020 (https://doi.org/10.1149/1945-7111/ab9050) report the LG M50 as an
+# NMC 811 positive electrode with a graphite-SiOx negative electrode.
+# ``record_id`` keeps the IRI the record was first published under, which the
+# seeds derived from the library's label.
+MANIFEST_CORRECTIONS: dict[str, dict[str, str]] = {
+    "nmc111__pybamm__chen2020_assumed_generic_nmc.csv": {
+        "requested_material": "nmc811",
+        "status": "available",
+        "notes": "NMC811 positive electrode OCP of the LG M50 cell, whose negative electrode is graphite-SiOx.",
+        "record_id": "https://w3id.org/battinfo/dataset/5r99-ap5t-sy4r-amdz",
+    },
+}
+
+
+def corrected(row: dict[str, str]) -> dict[str, str]:
+    """The manifest row with its MANIFEST_CORRECTIONS entry applied, the library's label kept as ``corrected_from``."""
+    fix = MANIFEST_CORRECTIONS.get(row["file_name"])
+    if fix is None:
+        return row
+    return {**row, **fix, "corrected_from": row["requested_material"]}
 
 
 def read_curve(csv_path: Path) -> tuple[list[float], list[float]]:
@@ -169,6 +192,12 @@ def build_record(rows: list[dict[str, str]], source_dir: Path):
         + ".",
         attribution["note"],
     ]
+    if first.get("corrected_from"):
+        notes.insert(
+            1,
+            f"Material corrected at ingest: the library labels this curve {first['corrected_from']}, "
+            f"the cited source states {kind}.",
+        )
     # The About:Energy sets have no paper: their citable identity is the
     # Zenodo deposit of the A:E parameterisation, not the BPX examples
     # mirror the manifest happens to point at.
@@ -195,6 +224,7 @@ def build_record(rows: list[dict[str, str]], source_dir: Path):
         citation=citation,
         citation_doi=citation_doi,
         notes=notes,
+        **({"id": first["record_id"]} if first.get("record_id") else {}),
     )
     # The license is a condition of the source, so it is set at ingest, not at
     # publish: share-alike sources (About:Energy) force cc-by-sa-4.0 on their
@@ -243,7 +273,7 @@ def main() -> int:
     out_root = Path(args.out)
 
     with manifest.open(encoding="utf-8-sig", newline="") as handle:
-        rows = list(csv.DictReader(handle))
+        rows = [corrected(row) for row in csv.DictReader(handle)]
 
     written, skipped = [], []
     groups: dict[tuple[str, str, str], list[dict[str, str]]] = {}

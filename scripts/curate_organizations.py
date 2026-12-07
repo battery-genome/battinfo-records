@@ -43,7 +43,7 @@ KNOWN: dict[str, dict] = {
         "type": "Manufacturer",
         "location": {"addressCountry": "US"},
         "foundingDate": "2001",
-        "same_as": ["https://www.wikidata.org/wiki/Q193793"],
+        "same_as": ["https://www.wikidata.org/wiki/Q279389"],
         "alternateName": ["A123"],
         "description": (
             "US manufacturer of lithium iron phosphate (LFP) batteries, "
@@ -64,7 +64,7 @@ KNOWN: dict[str, dict] = {
         "type": "Manufacturer",
         "location": {"addressCountry": "CN", "addressLocality": "Hong Kong"},
         "foundingDate": "1999",
-        "same_as": ["https://www.wikidata.org/wiki/Q4756494"],
+        "same_as": ["https://www.wikidata.org/wiki/Q47158676"],
         "alternateName": ["ATL", "ATL Amperex Technology"],
         "description": (
             "Leading manufacturer of lithium-ion polymer batteries, "
@@ -93,7 +93,7 @@ KNOWN: dict[str, dict] = {
         "type": "Manufacturer",
         "location": {"addressCountry": "CN", "addressLocality": "Ningde"},
         "foundingDate": "2011",
-        "same_as": ["https://www.wikidata.org/wiki/Q20731953"],
+        "same_as": ["https://www.wikidata.org/wiki/Q18653563"],
         "alternateName": ["Contemporary Amperex Technology", "宁德时代"],
         "description": "World's largest manufacturer of lithium-ion batteries for electric vehicles.",
     },
@@ -109,7 +109,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Duracell Inc.",
         "type": "Manufacturer",
         "location": {"addressCountry": "US"},
-        "same_as": ["https://www.wikidata.org/wiki/Q672808"],
+        "same_as": ["https://www.wikidata.org/wiki/Q858702"],
         "alternateName": ["DURACELL"],
         "description": "US consumer battery brand, owned by Berkshire Hathaway.",
     },
@@ -118,7 +118,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "EaglePicher Technologies, LLC",
         "type": "Manufacturer",
         "location": {"addressCountry": "US", "addressLocality": "Joplin, MO"},
-        "same_as": ["https://www.wikidata.org/wiki/Q3050826"],
+        "same_as": ["https://www.wikidata.org/wiki/Q5324990"],
         "alternateName": ["Eagle Picher Technologies LLC", "EAGLE PICHER", "EaglePicher"],
         "description": (
             "US manufacturer of specialty batteries for defence, space, and medical applications."
@@ -167,7 +167,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Energizer Holdings, Inc.",
         "type": "Manufacturer",
         "location": {"addressCountry": "US", "addressLocality": "St. Louis, MO"},
-        "same_as": ["https://www.wikidata.org/wiki/Q1340474"],
+        "same_as": ["https://www.wikidata.org/wiki/Q1200840"],
         "alternateName": ["ENERGIZER"],
         "description": "US manufacturer and marketer of primary and rechargeable batteries.",
     },
@@ -214,7 +214,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "GS Yuasa Technology Ltd.",
         "type": "Manufacturer",
         "location": {"addressCountry": "JP"},
-        "same_as": ["https://www.wikidata.org/wiki/Q1571799"],
+        "same_as": ["https://www.wikidata.org/wiki/Q931156"],
         "alternateName": ["GS Yuasa Technology", "ジーエス・ユアサ"],
         "description": "Japanese battery manufacturer producing lead-acid and lithium-ion cells.",
     },
@@ -231,7 +231,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Hitachi, Ltd.",
         "type": "Corporation",
         "location": {"addressCountry": "JP", "addressLocality": "Tokyo"},
-        "same_as": ["https://www.wikidata.org/wiki/Q190125"],
+        "same_as": ["https://www.wikidata.org/wiki/Q53238"],
         "description": "Japanese multinational conglomerate with battery divisions.",
     },
     "jiangsu-frey": {
@@ -245,18 +245,18 @@ KNOWN: dict[str, dict] = {
         "legalName": "Kokam Co., Ltd.",
         "type": "Manufacturer",
         "location": {"addressCountry": "KR"},
-        "same_as": ["https://www.wikidata.org/wiki/Q17022028"],
+        "same_as": ["https://www.wikidata.org/wiki/Q1565320"],
         "description": (
             "South Korean manufacturer of high-performance lithium polymer cells, "
             "widely used in research and aerospace. Acquired by SolarEdge Technologies."
         ),
     },
-    "leclanch": {
+    "leclanche": {
         "name": "Leclanché",
         "legalName": "Leclanché SA",
         "type": "Manufacturer",
         "location": {"addressCountry": "CH", "addressLocality": "Yverdon-les-Bains"},
-        "same_as": ["https://www.wikidata.org/wiki/Q2724618"],
+        "same_as": ["https://www.wikidata.org/wiki/Q680683"],
         "alternateName": ["LECLANCHÉ", "Leclanche"],
         "description": "Swiss manufacturer of lithium-ion cells and energy storage systems.",
     },
@@ -266,7 +266,7 @@ KNOWN: dict[str, dict] = {
         "type": "Manufacturer",
         "location": {"addressCountry": "KR", "addressLocality": "Seoul"},
         "foundingDate": "2020",
-        "same_as": ["https://www.wikidata.org/wiki/Q104997810"],
+        "same_as": ["https://www.wikidata.org/wiki/Q109464416"],
         "alternateName": ["LG", "LG Chem", "LG Chem Battery", "LGCS", "LGES"],
         "description": (
             "South Korean battery manufacturer, spun off from LG Chem in 2020. "
@@ -305,7 +305,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Murata Manufacturing Co., Ltd.",
         "type": "Manufacturer",
         "location": {"addressCountry": "JP", "addressLocality": "Kyoto"},
-        "same_as": ["https://www.wikidata.org/wiki/Q696128"],
+        "same_as": ["https://www.wikidata.org/wiki/Q613325"],
         "alternateName": ["MURATA", "村田製作所", "Sony Energy Devices"],
         "description": (
             "Japanese electronics manufacturer that acquired Sony's battery business "
@@ -317,7 +317,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Panasonic Holdings Corporation",
         "type": "Manufacturer",
         "location": {"addressCountry": "JP", "addressLocality": "Osaka"},
-        "same_as": ["https://www.wikidata.org/wiki/Q183230"],
+        "same_as": ["https://www.wikidata.org/wiki/Q53247"],
         "alternateName": ["パナソニック", "Panasonic Energy"],
         "description": (
             "Japanese electronics manufacturer and major global producer of "
@@ -337,7 +337,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Saft Groupe S.A.",
         "type": "Manufacturer",
         "location": {"addressCountry": "FR", "addressLocality": "Bagnolet"},
-        "same_as": ["https://www.wikidata.org/wiki/Q1380143"],
+        "same_as": ["https://www.wikidata.org/wiki/Q2211570"],
         "description": (
             "French manufacturer of high-performance batteries for industrial, "
             "defence, and space applications. Subsidiary of TotalEnergies since 2016."
@@ -348,7 +348,7 @@ KNOWN: dict[str, dict] = {
         "legalName": "Samsung SDI Co., Ltd.",
         "type": "Manufacturer",
         "location": {"addressCountry": "KR", "addressLocality": "Yongin"},
-        "same_as": ["https://www.wikidata.org/wiki/Q491229"],
+        "same_as": ["https://www.wikidata.org/wiki/Q21120876"],
         "alternateName": ["Samsung", "삼성SDI"],
         "description": (
             "South Korean battery manufacturer and subsidiary of Samsung Group. "
@@ -362,7 +362,7 @@ KNOWN: dict[str, dict] = {
         "location": {"addressCountry": "JP"},
         "foundingDate": "1947",
         "dissolutionDate": "2012",
-        "same_as": ["https://www.wikidata.org/wiki/Q186168"],
+        "same_as": ["https://www.wikidata.org/wiki/Q49203"],
         "alternateName": ["SANYO"],
         "parentOrganization": {
             "id": "https://w3id.org/battinfo/organization/en1a-v2t1-0qt5-n6w8",
@@ -462,6 +462,11 @@ KNOWN: dict[str, dict] = {
 }
 
 
+def is_wikidata(iri: str) -> bool:
+    """True for a Wikidata item IRI (page or entity form)."""
+    return "wikidata.org/" in iri
+
+
 def apply_curation(org: dict, patch: dict) -> dict:
     """Merge patch fields into the organization block."""
     special = {"notes_append", "editorial_update"}
@@ -476,12 +481,17 @@ def apply_curation(org: dict, patch: dict) -> dict:
             org[key] = merged
         elif key == "same_as":
             # The registry's organisation schema takes same_as only: fold a
-            # leftover sameAs into it.
+            # leftover sameAs into it. The curated Wikidata item replaces any
+            # other Wikidata IRI in the record, so a re-run drops a wrong item
+            # instead of keeping it beside the right one. Curated values come
+            # first; other identifiers (Battery Knowledge Graph) follow.
             existing = []
             for old in (org.pop("sameAs", None), org.get("same_as")):
                 if old:
                     existing += [old] if isinstance(old, str) else list(old)
-            merged = list(dict.fromkeys(existing + value))
+            if any(is_wikidata(v) for v in value):
+                existing = [v for v in existing if not is_wikidata(v) or v in value]
+            merged = list(dict.fromkeys(value + existing))
             org[key] = merged if len(merged) > 1 else merged[0] if merged else None
             if org[key] is None:
                 del org[key]
