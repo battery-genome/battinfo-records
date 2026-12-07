@@ -251,7 +251,7 @@ KNOWN: dict[str, dict] = {
             "widely used in research and aerospace. Acquired by SolarEdge Technologies."
         ),
     },
-    "leclanch": {
+    "leclanche": {
         "name": "Leclanché",
         "legalName": "Leclanché SA",
         "type": "Manufacturer",
@@ -462,6 +462,11 @@ KNOWN: dict[str, dict] = {
 }
 
 
+def is_wikidata(iri: str) -> bool:
+    """True for a Wikidata item IRI (page or entity form)."""
+    return "wikidata.org/" in iri
+
+
 def apply_curation(org: dict, patch: dict) -> dict:
     """Merge patch fields into the organization block."""
     special = {"notes_append", "editorial_update"}
@@ -476,12 +481,17 @@ def apply_curation(org: dict, patch: dict) -> dict:
             org[key] = merged
         elif key == "same_as":
             # The registry's organisation schema takes same_as only: fold a
-            # leftover sameAs into it.
+            # leftover sameAs into it. The curated Wikidata item replaces any
+            # other Wikidata IRI in the record, so a re-run drops a wrong item
+            # instead of keeping it beside the right one. Curated values come
+            # first; other identifiers (Battery Knowledge Graph) follow.
             existing = []
             for old in (org.pop("sameAs", None), org.get("same_as")):
                 if old:
                     existing += [old] if isinstance(old, str) else list(old)
-            merged = list(dict.fromkeys(existing + value))
+            if any(is_wikidata(v) for v in value):
+                existing = [v for v in existing if not is_wikidata(v) or v in value]
+            merged = list(dict.fromkeys(value + existing))
             org[key] = merged if len(merged) > 1 else merged[0] if merged else None
             if org[key] is None:
                 del org[key]
