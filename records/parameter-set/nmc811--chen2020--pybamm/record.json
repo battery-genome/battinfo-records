@@ -3,8 +3,8 @@
   "parameter_set": {
     "id": "https://w3id.org/battinfo/dataset/5r99-ap5t-sy4r-amdz",
     "short_id": "5r99ap",
-    "name": "Chen2020 (PyBaMM) - nmc111",
-    "material_kind": "nmc111",
+    "name": "Chen2020 (PyBaMM) - nmc811",
+    "material_kind": "nmc811",
     "scope": "material",
     "claims": [
       {
@@ -2018,14 +2018,14 @@
         },
         "provenance_class": "literature",
         "method": "extracted from PyBaMM parameter set Chen2020 (Positive electrode OCP [V])",
-        "comment": "Treated as NMC111 per user instruction because the source labels the chemistry only as generic NMC. Carries an assumption; see the library manifest."
+        "comment": "NMC811 positive electrode OCP of the LG M50 cell, whose negative electrode is graphite-SiOx."
       }
     ],
     "model_context": {
       "tool": "PyBaMM",
       "name": "Chen2020"
     },
-    "description": "Half-cell open-circuit potential of nmc111 from the Chen2020 parameterization (Chen et al. 2020, Journal of The Electrochemical Society).",
+    "description": "Half-cell open-circuit potential of nmc811 from the Chen2020 parameterization (Chen et al. 2020, Journal of The Electrochemical Society).",
     "supersedes": "https://w3id.org/battinfo/spec/f7tn-rqk1-gzyr-k52r"
   },
   "provenance": {
@@ -2037,6 +2037,7 @@
   },
   "notes": [
     "Ingested from the curated literature_ocv library (nmc111__pybamm__chen2020_assumed_generic_nmc.csv).",
+    "Material corrected at ingest: the library labels this curve nmc111, the cited source states nmc811.",
     "Source function(s): nmc_LGM50_ocp_Chen2020.",
     "Curve tabulated from the PyBaMM implementation of the cited parameterization (PyBaMM, BSD-3-Clause, https://github.com/pybamm-team/PyBaMM)."
   ],
