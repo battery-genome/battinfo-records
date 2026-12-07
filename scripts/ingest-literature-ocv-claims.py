@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Ingest the curated literature OCV library as parameter-set claim records.
 
-Source: the ``literature_ocv`` library in HEU-IntelLiGent
-(``AnalysisOpenCircuitVoltages/data/literature_ocv``): half-cell OCP curves
+Source: the curated ``literature_ocv`` library of half-cell OCP curves
 extracted from PyBaMM / BPX / BattMo literature parameterizations, with a
 manifest carrying per-curve provenance (source tool, parameter set, paper,
 DOI). One manifest row = one source's OCP claim about one material kind =
@@ -20,7 +19,7 @@ Requires the battinfo development tree (parameter-set support, >= the #347
 merge). Run from the repo root with the BattINFO checkout's environment:
 
     uv run --project ../BattINFO python scripts/ingest-literature-ocv-claims.py \
-        --source "../../HEU-IntelLigent/AnalysisOpenCircuitVoltages/data/literature_ocv"
+        --source path/to/literature_ocv
 
 Record licenses ARE set here, because they are conditions of the sources
 (the About:Energy BPX sets are CC-BY-SA-4.0 and force share-alike on their
