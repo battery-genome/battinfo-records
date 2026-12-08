@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/2c16-qpzn-d6xc-3shs",
     "short_id": "2c16qp",
@@ -13,77 +13,134 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
-    "positive_electrode_basis": "NMC",
-    "negative_electrode_basis": "unknown",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
     "rechargeable": true
   },
   "properties": {
     "rated_capacity": {
-      "value": 4.8,
-      "unit": "Ah"
-    },
-    "cycle_life": {
-      "value": 500.0,
-      "unit": "count"
-    },
-    "nominal_voltage": {
-      "value": 3.635,
-      "unit": "V"
+      "value": 5,
+      "unit": "Ah",
+      "value_basis": "Rated",
+      "conditions": {
+        "lower_voltage_limit": {
+          "value": 2.5,
+          "unit": "V"
+        },
+        "upper_voltage_limit": {
+          "value": 4.2,
+          "unit": "V"
+        }
+      },
+      "raw": {
+        "text": "The rated capacity of the LGM50 cell between 2.5–4.2 V is cited to be 5 Ah.",
+        "page": 8
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The rated capacity of the LGM50 cell between 2.5–4.2 V is cited to be 5 Ah.",
+        "page": 8
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
-    },
-    "continuous_discharging_current": {
-      "value": 0.96,
-      "unit": "A"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cell was discharged to 2.5 V at C/50 (0.1 A) (defined as 0% SOC by the manufacturer)",
+        "page": 3
+      }
     },
     "mass": {
-      "value": 0.0685,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
-      "value": 1.455,
-      "unit": "A"
-    },
-    "height": {
-      "value": 0.07,
-      "unit": "m"
+      "value": 68.38,
+      "unit": "g",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "The weight of the cell was 68.38 g, including the can, and 57 g without. The described values are ca. 1% within the specifications stated on the data sheet supplied by the manufacturer.",
+        "page": 6
+      }
     },
     "diameter": {
-      "value": 0.021,
-      "unit": "m"
+      "value": 21.0,
+      "unit": "mm",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "The height and diameter of the cylindrical cell were, as expected for a 21700 cell, 70.00 mm and 21.00 mm respectively.",
+        "page": 6
+      }
+    },
+    "height": {
+      "value": 70.0,
+      "unit": "mm",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "The height and diameter of the cylindrical cell were, as expected for a 21700 cell, 70.00 mm and 21.00 mm respectively.",
+        "page": 6
+      }
     }
   },
+  "positive_electrode": {
+    "coating": {
+      "component": {
+        "active_material": [
+          {
+            "name": "NMC811"
+          }
+        ]
+      }
+    },
+    "comment": "NMC 811, measured by the authors (chemical analysis of the cell, abstract, p. 1)."
+  },
+  "negative_electrode": {
+    "coating": {
+      "component": {
+        "active_material": [
+          {
+            "name": "graphite"
+          },
+          {
+            "name": "SiOx"
+          }
+        ]
+      }
+    },
+    "comment": "Bi-component Graphite-SiOx, measured by the authors (chemical analysis of the cell, abstract, p. 1); 90 wt% graphite and 10 wt% silicon oxide (p. 7)."
+  },
+  "electrolyte": {
+    "family": "organic",
+    "solvent": {
+      "name": "EC"
+    },
+    "comment": "EC based, as the paper states from the manufacturer's datasheet (p. 17): \"From the datasheet provided, it is known that the electrolyte is EC based.\""
+  },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "LG_Chem_INR21700_M50.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/LG_Chem_INR21700_M50.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "9274f41a3dae12082e9e9bca40050d7a9706c7d27cad97ccc1577aa30250202b"
+    "source_type": "literature",
+    "source_name": "C.-H. Chen, F. Brosa Planella, K. O'Regan, D. Gastol, W. D. Widanage, E. Kendrick, Development of Experimental Techniques for Parameterization of Multi-scale Lithium-ion Battery Models, J. Electrochem. Soc. 167 (2020) 080534",
+    "source_url": "https://doi.org/10.1149/1945-7111/ab9050",
+    "citation": "https://doi.org/10.1149/1945-7111/ab9050",
+    "retrieved_at": 1796729538,
+    "comment": "Peer-reviewed open-access article. Crossref and the publisher give the licence of the version of record as CC BY-NC-ND 4.0. Diameter, height, mass and the electrode chemistries are the authors' measurements on the cell. Rated capacity, voltage window and electrolyte are the paper's statements of the manufacturer's specification; the paper names no document for them."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Normalized LG-family manufacturer label to parent company LG.",
-    "Preferred canonical LG-family record for INR21700-M50; merge overlapping datasheet evidence from lg-inr21700-m50.json before curation if needed."
+    "Every value is taken from Chen et al., J. Electrochem. Soc. 167 (2020) 080534, which studies the LG M50 21700 cell (LGM50). raw.text quotes the article; raw.page is the article's page number (the publisher's PDF adds a cover page).",
+    "Measured by the authors (value_basis Measured): diameter 21.00 mm and height 70.00 mm with a Vernier caliper, mass 68.38 g including the can (57 g without), p. 6 and p. 3. The paper states these are about 1% within the manufacturer's data sheet.",
+    "Measured by the authors: positive electrode NMC 811 and bi-component Graphite-SiOx negative electrode (abstract, p. 1); the negative electrode is 90 wt% graphite and 10 wt% silicon oxide (p. 7).",
+    "Stated by the paper as the manufacturer's figure: rated capacity 5 Ah between 2.5 and 4.2 V (p. 8, 'cited to be 5 Ah'). charging_voltage and the capacity conditions are the upper and lower ends of that window; the authors also charge the cells CC-CV to 4.2 V and discharge to 2.5 V (p. 4).",
+    "Stated by the paper as the manufacturer's definition: 2.5 V is 0% SOC (p. 3).",
+    "Stated by the paper from the manufacturer's datasheet: the electrolyte is EC based (p. 17). The electrolyte the authors use in their own cells (LiPF6 in EC/EMC with VC) is not the cell's and is not recorded.",
+    "cell_format and size_code follow from the paper's description of the cell as a cylindrical 21700 cell (abstract, p. 1; p. 6).",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/LG_Chem_INR21700_M50.json). None of those values is carried over. The model designation INR21700 M50 is kept from those versions; the paper calls the cell LG M50 21700 (LGM50)."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-08",
+    "note": "Each value and the provenance checked against Chen et al., J. Electrochem. Soc. 167 (2020) 080534."
   },
   "bibliography": {
     "subject_of": [
