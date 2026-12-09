@@ -114,4 +114,6 @@ uv run --no-project python scripts/benchmark-simulators.py --out ../bench-out --
 See [CONTRIBUTING.md](CONTRIBUTING.md), [docs/repo-scope.md](docs/repo-scope.md), and [docs/record-lifecycle.md](docs/record-lifecycle.md) for the operating rules.
 For the concrete shared review -> promote -> publish loop, see [docs/editorial-cell-spec-workflow.md](docs/editorial-cell-spec-workflow.md).
 
+## License
 
+Code in this repository is under the MIT License (`LICENSE`). Records curated from primary sources and added on or after 2026-12-09 are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
