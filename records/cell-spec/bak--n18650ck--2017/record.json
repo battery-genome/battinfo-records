@@ -1,9 +1,15 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/g0kf-1nw5-rt5b-nhd7",
     "short_id": "g0kf1n",
-    "identifier": "cell-spec:g0kf-1nw5-rt5b-nhd7",
+    "identifier": [
+      "cell-spec:g0kf-1nw5-rt5b-nhd7",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "P/PR03/PB-D-N18650CK-ZZ-3C"
+      }
+    ],
     "name": "BAK N18650CK",
     "model": "N18650CK",
     "manufacturer": {
@@ -15,52 +21,208 @@
     "chemistry": "Li-ion",
     "size_code": "R18650",
     "year": 2017,
+    "datasheet_revision": "A/01",
     "rechargeable": true
   },
   "properties": {
     "nominal_capacity": {
       "value": 3.05,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "minimum_capacity": {
       "value": 2.95,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
-    "internal_resistance": {
+    "nominal_continuous_charging_current": {
+      "value": 1.525,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 3.05,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 10,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "10 to 45 °C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.61,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 6.1,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 5,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "5 to 45 °C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
       "value": 35.0,
-      "unit": "mohm"
+      "max_value": 35.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "specific_energy": {
+      "value": 234.0,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "mass": {
-      "value": 0.047,
-      "unit": "kg"
+      "value": 47.0,
+      "max_value": 47.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
     },
     "diameter": {
-      "value": 0.00015,
-      "unit": "m"
+      "value": 18.35,
+      "min_value": 18.2,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "height": {
+      "value": 64.85,
+      "min_value": 64.6,
+      "max_value": 65.1,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "cycle_life": {
+      "value": 500,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
+    "source_name": "Zhengzhou BAK Battery Co., Ltd., Specification for Lithium-ion Rechargeable Battery, cell type N18650CK (3C applied), document P/PR03/PB-D-N18650CK-ZZ-3C, version A/01, 2017-08-25",
     "source_file": "BAK__N18650CK.pdf",
     "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "b769b8d248ef6118a957fb8c731fb40603376bf58943e6c8671b410ba7c8e20b"
+    "retrieved_at": 1796768435,
+    "file_hash": "b769b8d248ef6118a957fb8c731fb40603376bf58943e6c8671b410ba7c8e20b",
+    "comment": "Manufacturer's specification, identified by its document number, version and approval page. The PDF was obtained again on 2026-12-08 and has the sha256 in file_hash, the same file as earlier versions of this record. raw.page is the PDF page: PDF page 3 is the document's page 1/13, page 4 its page 2/13."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup."
+    "Every value is taken from BAK's specification for the N18650CK (3C applied), document P/PR03/PB-D-N18650CK-ZZ-3C, version A/01 of 2017-08-25. raw.page is the PDF page; no text of the sheet is quoted.",
+    "Limits stated as maxima carry the maximum as both value and max_value: mass at most 47 g, AC internal resistance at most 35 mΩ at 1 kHz. Diameter (18.35 ± 0.15 mm) and height (64.85 ± 0.25 mm) carry their tolerance limits as min_value and max_value.",
+    "Current limits depend on temperature. Maximum charge current is 1C (3050 mA) from 10 to 45 °C and 0.2C (610 mA) from 0 to 10 °C. Maximum discharge current is 2C (6100 mA) from 5 to 45 °C, 1C (3050 mA) from 45 to 60 °C and 0.5C (1525 mA) from -20 to 5 °C. The properties hold the 10 to 45 °C and 5 to 45 °C values with that range as a condition.",
+    "nominal_continuous_charging_current and nominal_continuous_discharging_current are the standard charge (0.5C CC to 4.2 V, CV to 0.01C) and standard discharge (0.2C to 2.5 V) at 25 °C, sections 2.1 and 2.2.",
+    "cycle_life: 500 cycles of 0.5C CC-CV charge to 4.2 V (cut-off 0.02C) and 0.5C discharge to 2.5 V at 25 °C, after which the 501st discharge, at 0.2C, gives at least 70% of the initial capacity (section 5.4.2, PDF page 6).",
+    "The sheet names no electrode materials; positive_electrode_basis and negative_electrode_basis are not set.",
+    "Model identification of linked data: a published characterization dataset that links this record names its cells only '18650CK' in its cycler program, with a set capacity of 3.05 Ah, voltage limits of 2.5 and 4.2 V and a cell mass of 46 g. These agree with this specification (3050 mAh at 0.2C, 2.5 to 4.20 V, at most 47 g), and '18650CK' is BAK's model name without its leading N. No document of that dataset names BAK, so the maker and the model are inferred from the model code and these values. Its measured C/3 capacities are 2.74 to 3.01 Ah with a median of 2.82 Ah, so most cells (217 of 241) fall below the sheet's minimum of 2950 mAh at 0.2C.",
+    "Versions of this record published before this one were built from the same file. They gave the diameter as 0.00015 m, which is the diameter's tolerance, and held no charge voltage, currents, height, temperatures or cycle life."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against BAK's specification P/PR03/PB-D-N18650CK-ZZ-3C, version A/01 (2017-08-25)."
   }
 }

@@ -1,9 +1,15 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/qwhc-eahq-w81e-nkyr",
     "short_id": "qwhcea",
-    "identifier": "cell-spec:qwhc-eahq-w81e-nkyr",
+    "identifier": [
+      "cell-spec:qwhc-eahq-w81e-nkyr",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "BCY-PS-HE4-Rev0"
+      }
+    ],
     "name": "LG ICR18650-HE4",
     "model": "ICR18650-HE4",
     "manufacturer": {
@@ -12,58 +18,196 @@
       "id": "https://w3id.org/battinfo/organization/xsa9-ke9k-e8d2-0nrn"
     },
     "cell_format": "cylindrical",
-    "chemistry": "unknown",
+    "chemistry": "Li-ion",
     "size_code": "R18650",
-    "year": 2013
+    "year": 2013,
+    "datasheet_revision": "0",
+    "rechargeable": true
   },
   "properties": {
     "nominal_capacity": {
       "value": 2.5,
-      "unit": "Ah"
-    },
-    "minimum_capacity": {
-      "value": 2.5,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.1 Capacity Std. charge / discharge Nominal 2500 mAh (Cnom)",
+        "page": 4
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.2 Nominal Voltage Average for Std. discharge 3.60V",
+        "page": 4
+      }
     },
-    "continuous_discharging_current": {
-      "value": 3.1,
-      "unit": "A"
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.4 Max. Charge Voltage - 4.20±0.05V",
+        "page": 4
+      }
     },
-    "continuous_charging_current": {
-      "value": 0.0027,
-      "unit": "A"
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.6.1 Standard Discharge End voltage(Cut off) 2.5V",
+        "page": 4
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 1.25,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.3.1 Standard Charge Constant current 1250mA",
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 4.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.5 Max. Charge Current - 4000mA",
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.5,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.6.1 Standard Discharge Constant current 500mA",
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 20.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.7 Max. Discharge Current For continuous discharge 20000mA",
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 20.0,
+      "max_value": 20.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "4.2.1 Initial AC Impedance ≤ 20 mΩ, without PTC",
+        "page": 6
+      }
     },
     "cycle_life": {
-      "value": 300.0,
-      "unit": "count"
+      "value": 300,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "300 cycles(10A) and 200 cycles(20A) ... ≥ 60 % (of Cnom in 2.1)",
+        "page": 6
+      }
     },
     "mass": {
-      "value": 0.047,
-      "unit": "kg"
+      "value": 47.0,
+      "max_value": 47.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.8 Weight Max. 47.0 g",
+        "page": 4
+      }
     },
     "diameter": {
-      "value": 0.0003,
-      "unit": "m"
+      "value": 18.3,
+      "min_value": 18.0,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Diameter : 18.3 + 0.2/-0.3 mm ( Max. 18.5 mm )",
+        "page": 5
+      }
+    },
+    "height": {
+      "value": 65.0,
+      "min_value": 64.8,
+      "max_value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Height : 65.0 ± 0.2 mm ( Max. 65.2 mm )",
+        "page": 5
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.9 Operating Temperature (Cell Surface Temperature) Charge 0 ~ 50℃",
+        "page": 4
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.9 Operating Temperature (Cell Surface Temperature) Charge 0 ~ 50℃",
+        "page": 4
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.9 Operating Temperature (Cell Surface Temperature) Discharge -20 ~ 75℃",
+        "page": 4
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 75,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "2.9 Operating Temperature (Cell Surface Temperature) Discharge -20 ~ 75℃",
+        "page": 4
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
+    "source_name": "LG Chem, Product Specification, Rechargeable Lithium Ion Battery, Model 18650HE4 2500mAh, document BCY-PS-HE4-Rev0, revision 0, 2013-05-30",
     "source_file": "LG__ICR18650-HE4.pdf",
     "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "0fc6d98e148bf30ab469ac426fe2b337432ec3aea4d0a3ac8b83b103a138979f"
+    "retrieved_at": 1796768523,
+    "file_hash": "0fc6d98e148bf30ab469ac426fe2b337432ec3aea4d0a3ac8b83b103a138979f",
+    "comment": "Manufacturer's specification, identified by its document number and revision history. The PDF was obtained again on 2026-12-08 and has the sha256 in file_hash, the same file as earlier versions of this record. raw.page is the PDF page, which equals the sheet's own page numbering (x/10)."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup."
+    "Every value is taken from LG Chem's product specification for the 18650HE4 2500mAh, document BCY-PS-HE4-Rev0, revision 0 of 2013-05-30. raw.text quotes the sheet; raw.page is its page.",
+    "chemistry: the sheet describes a rechargeable lithium ion battery (cover; section 1.3, 'Cylindrical rechargeable lithium ion battery') and names no electrode materials, so chemistry is Li-ion and positive_electrode_basis and negative_electrode_basis are not set. Earlier versions of this record gave chemistry as 'unknown'. chemistry is one of the fields a cell-spec IRI is minted from; this record keeps its IRI.",
+    "The sheet names the model '18650HE4' (cover) and '18650 HE4' (section 1.4) and does not use the prefix ICR. name and model are kept from earlier versions.",
+    "Limits stated as maxima carry the maximum as both value and max_value: mass at most 47.0 g, initial AC impedance at most 20 mΩ at 1 kHz without PTC. Diameter (18.3 +0.2/-0.3 mm, maximum 18.5 mm) and height (65.0 ± 0.2 mm, maximum 65.2 mm) carry their tolerance limits. The maximum charge voltage is 4.20 ± 0.05 V.",
+    "Standard charge is 1250 mA CC to 4.2 V with a 50 mA cut-off; fast charge is 4000 mA CC to 4.2 V with a 100 mA cut-off (sections 2.3.1, 2.3.2). Standard discharge is 500 mA to 2.5 V; fast discharge is 10 A or 20 A to 2.5 V (2.6.1, 2.6.2).",
+    "cycle_life: 300 cycles of fast charge and 10 A discharge, after which the capacity is at least 60% of the nominal 2500 mAh; under 20 A discharge the sheet gives 200 cycles (section 4.2.3).",
+    "Operating temperatures are cell surface temperatures (section 2.9). Storage temperatures for the shipping state, about 40% charge, are -20 to 60 °C for 1 month, -20 to 45 °C for 3 months and -20 to 20 °C for 1 year (section 2.10); they are not recorded as properties.",
+    "Versions of this record published before this one were built from the same file. They gave chemistry 'unknown', the diameter as 0.0003 m (the diameter's tolerance), a continuous charging current of 0.0027 A, a continuous discharging current of 3.1 A and a minimum capacity of 2.5 Ah, which the sheet does not state apart from the nominal capacity."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against LG Chem's product specification BCY-PS-HE4-Rev0 (2013-05-30)."
   }
 }

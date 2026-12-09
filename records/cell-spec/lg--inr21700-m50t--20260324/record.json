@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/kxvq-z6n3-tmjb-39mj",
     "short_id": "kxvqz6",
@@ -13,76 +13,143 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
-    "positive_electrode_basis": "NMC",
-    "negative_electrode_basis": "unknown",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
-      "value": 4.8,
-      "unit": "Ah"
+    "nominal_capacity": {
+      "value": 4.85,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity (Qnom) 4.85Ah"
+      }
     },
-    "cycle_life": {
-      "value": 300.0,
-      "unit": "count"
+    "nominal_energy": {
+      "value": 18.2,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "This cell utilizes a SiOx-doped graphite negative electrode alongside an NMC811 positive electrode and has a nominal capacity of 18.2 W h (5 A h)."
+      }
     },
     "nominal_voltage": {
-      "value": 3.635,
-      "unit": "V"
+      "value": 3.63,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal voltage 3.63V"
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charge cutoff voltage 4.2V"
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge cutoff voltage 2.5V"
+      }
     },
-    "continuous_discharging_current": {
-      "value": 0.96,
-      "unit": "A"
+    "nominal_continuous_charging_current": {
+      "value": 1.455,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Std Charge Current (A) 1.455",
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 3.395,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max Charge Current (A) 3.395",
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.97,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Std Discharge Current (A) 0.97",
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 14.55,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max Discharge Current (A) 14.55",
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 25.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "1 kHz AC IR (mΩ) 25",
+        "page": 4
+      }
     },
     "mass": {
-      "value": 0.069,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
-      "value": 1.455,
-      "unit": "A"
-    },
-    "height": {
-      "value": 0.07,
-      "unit": "m"
+      "value": 69.25,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Weight 69.25g"
+      }
     },
     "diameter": {
-      "value": 0.021,
-      "unit": "m"
+      "value": 21.44,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Size (diameter × length) 21.44 mm × 70.80 mm"
+      }
+    },
+    "height": {
+      "value": 70.8,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Size (diameter × length) 21.44 mm × 70.80 mm"
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "LG_Chem_INR21700_M50T.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/LG_Chem_INR21700_M50T.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "acec84f19bc91d1fdefb1c33e1e59ac2373bb8f5e5342de2fc7789b9a019dac1"
+    "source_type": "literature",
+    "source_name": "G. Pozzato, A. Allam, S. Onori, Lithium-ion battery aging dataset based on electric vehicle real-driving profiles, Data in Brief 41 (2022) 107995",
+    "source_url": "https://doi.org/10.1016/j.dib.2022.107995",
+    "citation": "https://doi.org/10.1016/j.dib.2022.107995",
+    "retrieved_at": 1796370933,
+    "comment": "Peer-reviewed open-access articles, each under CC BY 4.0. Pozzato et al. give the cell's technical specifications in Table 1 and cite LG Chem's product specification (2018). The currents and the AC resistance come from Table 2 ('Datasheet parameters') of M. W. Marzook et al., J. Energy Storage 105 (2025) 114485, https://doi.org/10.1016/j.est.2024.114485. The nominal energy and the electrode materials come from N. Kirkaldy et al., ACS Appl. Energy Mater. 5 (2022) 13367, https://doi.org/10.1021/acsaem.2c02047, and J. A. Kuzhiyil et al., Appl. Energy 382 (2025) 125221, https://doi.org/10.1016/j.apenergy.2024.125221. No value is taken from a manufacturer document directly."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Normalized LG-family manufacturer label to parent company LG."
+    "Values come from four open-access articles on the LG INR21700-M50T. Pozzato et al., Data in Brief 41 (2022) 107995, Table 1: nominal capacity, nominal voltage, charge and discharge cut-off voltages, mass, diameter and height. Marzook et al., J. Energy Storage 105 (2025) 114485, Table 2 on p. 4: standard and maximum charge and discharge currents and the 1 kHz AC resistance. Kirkaldy et al., ACS Appl. Energy Mater. 5 (2022) 13367, Experimental Section: nominal energy and electrode materials. Kuzhiyil et al., Appl. Energy 382 (2025) 125221, Section 4.1 on p. 5: electrode materials. raw.text quotes the article; raw.page is the article page where the copy read has page numbers (Marzook et al.).",
+    "Pozzato et al. title Table 1 'Technical specifications INR21700-M50T NMC cell' and cite LG Chem's product specification for the INR21700 M50T 18.20 Wh (2018). Marzook et al. title Table 2 'Datasheet parameters for six cells'. Neither table gives a temperature range for the currents, and Table 1 does not say whether mass and size are nominal or maximum values.",
+    "Capacity: both tables give 4.85 Ah (4850 mAh). Kirkaldy et al. give 'a nominal capacity of 18.2 W h (5 A h)' and base 1C on 5 A; Marzook et al. give 17.61 Wh and 1C = 4.8 A. nominal_capacity follows the two tables and nominal_energy Kirkaldy et al.; 17.61 Wh equals 4.85 Ah times 3.63 V and is not recorded.",
+    "Electrode materials as the articles state them: an NMC811 positive electrode and a SiOx-doped graphite negative electrode (Kirkaldy et al.); an NMC-811 cathode and a silicon-graphite composite anode with 2% volume fraction of silicon, citing Ai et al., J. Power Sources 527 (2022) (Kuzhiyil et al.); LiNiMnCoO2 and graphite and silicon (Pozzato et al., Table 1). None of these articles reports its own analysis of the electrodes.",
+    "Marzook et al. also give a temperature limit of 55 °C without saying whether it applies to charge or discharge; it is not recorded. No article read gives a cycle life, a minimum capacity or storage temperatures.",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/LG_Chem_INR21700_M50T.json). Their continuous discharging current of 0.96 A was close to the standard (0.2C) discharge current, not a limit, and their continuous charging current of 1.455 A was the standard charge current. Their rated capacity of 4.8 Ah, cycle life of 300, nominal voltage of 3.635 V, mass of 0.069 kg and dimensions of 0.021 m by 0.07 m are not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against Pozzato et al. (2022), Marzook et al. (2025), Kirkaldy et al. (2022) and Kuzhiyil et al. (2025)."
   },
   "bibliography": {
     "subject_of": [

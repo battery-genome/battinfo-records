@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/27p5-216g-0vyc-98he",
     "short_id": "27p521",
@@ -14,119 +14,96 @@
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
     "positive_electrode_basis": "NCA",
-    "negative_electrode_basis": "unknown",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
     "year": 2017,
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
+    "nominal_capacity": {
       "value": 4.9,
-      "unit": "Ah"
-    },
-    "cycle_life": {
-      "value": 500.0,
-      "unit": "count"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity CN 4.9 Ah",
+        "page": 3
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal voltage UN 3.6 V",
+        "page": 3
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Voltage window 2.5–4.2 V",
+        "page": 3
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Voltage window 2.5–4.2 V",
+        "page": 3
+      }
     },
-    "continuous_discharging_current": {
-      "value": 9.8,
-      "unit": "A"
-    },
-    "mass": {
-      "value": 0.069,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
+    "nominal_continuous_charging_current": {
       "value": 2.45,
-      "unit": "A"
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "CC-CV Chg Charge : 0.5C(2.45 A), 4.2 V, 0.02C(0.098 A) cut-off @ RT",
+        "page": 3
+      }
     },
-    "height": {
-      "value": 0.0708,
-      "unit": "m"
+    "maximum_continuous_charging_current": {
+      "value": 4.9,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "a maximum charge current of 4.9 A / 1 C"
+      }
     },
-    "diameter": {
-      "value": 0.02125,
-      "unit": "m"
-    },
-    "nominal_capacity": {
-      "value": 4.753,
-      "unit": "Ah"
-    },
-    "internal_resistance": {
-      "value": 35.0,
-      "unit": "mohm"
-    },
-    "pulse_discharging_current": {
-      "value": 14.7,
-      "unit": "A"
-    },
-    "charging_time": {
-      "value": 3.0,
-      "unit": "h"
-    },
-    "minimum_charging_temperature": {
-      "value": 0.0,
-      "unit": "°C"
-    },
-    "maximum_charging_temperature": {
-      "value": 45.0,
-      "unit": "°C"
-    },
-    "minimum_discharging_temperature": {
-      "value": -20.0,
-      "unit": "°C"
-    },
-    "maximum_discharging_temperature": {
-      "value": 60.0,
-      "unit": "°C"
-    },
-    "minimum_storage_temperature": {
-      "value": -20.0,
-      "unit": "°C"
-    },
-    "maximum_storage_temperature": {
-      "value": 45.0,
-      "unit": "°C"
+    "maximum_continuous_discharging_current": {
+      "value": 9.8,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "a maximum discharge current of 9.8 A / 2 C"
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "Samsung_INR21700-50E.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/Samsung_INR21700-50E.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "48da650756fa13f3a4e02cec7670aee4b387b6c8bc7f9aae0adb8820f5b68f24"
+    "source_type": "literature",
+    "source_name": "C. R. Schmitt, M. Gerle, D. Kopljar, K. A. Friedrich, Full Parameterization Study of a High-Energy and High-Power Li-Ion Cell for Physicochemical Models, J. Electrochem. Soc. 170 (2023) 070509, Table I",
+    "source_url": "https://doi.org/10.1149/1945-7111/ace1a7",
+    "citation": "https://doi.org/10.1149/1945-7111/ace1a7",
+    "retrieved_at": 1796813076,
+    "comment": "Peer-reviewed open-access articles, each under CC BY 4.0. Table I of C. R. Schmitt et al. ('Comparison of the datasheet information') gives the INR21700-50E's datasheet values. The maximum currents come from F. Stroebl et al., Sci. Data 11 (2024) 1020, https://doi.org/10.1038/s41597-024-03859-z, which cites Samsung SDI's cell specification; the standard charge current from S. Ponce-Alcántara et al., Sci. Data (2026), https://doi.org/10.1038/s41597-026-08369-8 (article in press, read on 2026-12-09); electrode materials from H. Popp et al., e&i 137 (2020) 169, Table 3, https://doi.org/10.1007/s00502-020-00814-9, and from C. R. Schmitt et al. No value is taken from a manufacturer document directly."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Skipped DischargingCurrent: numeric value missing or NaN.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Datasheet SAMSUNG__INR21700-50E.PDF reports rated_capacity=3.802 Ah but existing value was kept.",
-    "Datasheet SAMSUNG__INR21700-50E.PDF reports continuous_discharging_current=14.7 A but existing value was kept.",
-    "Datasheet SAMSUNG__INR21700-50E.PDF reports diameter=0.02025 m but existing value was kept.",
-    "Supplemented from datasheet SAMSUNG__INR21700-50E.PDF."
+    "Values come from open-access articles on the Samsung INR21700-50E. C. R. Schmitt et al., J. Electrochem. Soc. 170 (2023) 070509, Table I on p. 3 ('Comparison of the datasheet information of the HE and the HP cell'): nominal capacity, nominal voltage and voltage window. Stroebl et al., Sci. Data 11 (2024) 1020, Methods, Experimental setup: maximum charge and discharge currents. Ponce-Alcántara et al., Sci. Data (2026), doi 10.1038/s41597-026-08369-8, p. 3 and Table 1: standard charge current. raw.text quotes the article; raw.page is the article page where the copy read has page numbers.",
+    "nominal_capacity follows C. R. Schmitt et al. (Table I) and Ponce-Alcántara et al. (p. 1, 'a nominal capacity of 4.9 Ah'). C. R. Schmitt et al. also give the maximum continuous discharge as 2C (Table I), matching the 9.8 A of Stroebl et al.",
+    "Nominal voltage: C. R. Schmitt et al. give 3.6 V (Table I; p. 2, 'a voltage window of 2.5 V to 4.2 V with a nominal voltage of 3.6 V is specified'); Ponce-Alcántara et al. give 3.63 V (p. 1). The published values differ; the record keeps 3.6 V, which earlier versions also held.",
+    "nominal_continuous_charging_current is the 0.5C (2.45 A) CC-CV charge to 4.2 V with a 0.02C cut-off, which Ponce-Alcántara et al. describe as charging 'according to the datasheet' and as the manufacturer's protocol for the rated discharge capacity test (p. 3). C. R. Schmitt et al. give the rated charge as 0.5C CC-CV (Table I).",
+    "Electrode materials: Popp et al., e&i 137 (2020) 169, Table 3 on p. 172 (ante-mortem analysis), give graphite with 1 wt% Si and Li(Ni0.80Co0.15Al0.05)O2. C. R. Schmitt et al. found Ni-rich NCA in the cathode by EDX (p. 5) and Si/SiOx particles besides graphite in the anode (p. 6).",
+    "C. R. Schmitt et al. (Table I) give an energy density of 255.7 Wh/kg and Popp et al. (Table 1 on p. 170) 260.9 Wh/kg, both from the datasheet; the values differ and neither is recorded. No article read gives the cell's mass, dimensions, internal resistance, pulse current, charging time, temperature limits or cycle life as a specification, so these are not set. year 2017 is kept from earlier versions; no article read states it.",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/Samsung_INR21700-50E.json). Values that no article read states are not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against C. R. Schmitt et al. (2023), Stroebl et al. (2024), Ponce-Alcántara et al. (2026) and Popp et al. (2020)."
   },
   "bibliography": {
     "subject_of": [
