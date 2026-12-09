@@ -116,4 +116,4 @@ For the concrete shared review -> promote -> publish loop, see [docs/editorial-c
 
 ## License
 
-Code in this repository is under the MIT License (`LICENSE`). Records curated from primary sources and added on or after 2026-12-09 are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Code in this repository is under the MIT License ([LICENSE](LICENSE)). Records curated from primary sources (a datasheet, label or paper) that are first committed under `records/` outside `_staging/`, or rewritten from such sources, on or after 2026-12-09 are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). A record with its own top-level `license` field is under the licence named there. Source text quoted in a record keeps its source's terms. Other records are not relicensed.
