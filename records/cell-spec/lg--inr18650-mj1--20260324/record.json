@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/9ppa-wmzq-ek22-sm6k",
     "short_id": "9ppawm",
@@ -13,77 +13,183 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
-    "positive_electrode_basis": "NMC",
-    "negative_electrode_basis": "unknown",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R18650",
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
+    "nominal_capacity": {
       "value": 3.5,
-      "unit": "Ah"
-    },
-    "cycle_life": {
-      "value": 400.0,
-      "unit": "count"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Capacity Nominal 3.5 Ah",
+        "page": 2
+      }
     },
     "nominal_voltage": {
       "value": 3.635,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Voltage Avg. nominal 3.635 V",
+        "page": 2
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Top of charge 4.2 V",
+        "page": 2
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Bottom of discharge 2.5 V",
+        "page": 2
+      }
     },
-    "maximum_continuous_discharging_current": {
-      "value": 0.7,
-      "unit": "A"
-    },
-    "mass": {
-      "value": 0.049,
-      "unit": "kg"
+    "nominal_continuous_charging_current": {
+      "value": 1.7,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charging currents Standard current 0.5 C (ca. 1.7 A)",
+        "page": 2
+      }
     },
     "maximum_continuous_charging_current": {
-      "value": 0.96,
-      "unit": "A"
+      "value": 3.4,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max. current 1.0 C (ca. 3.4 A)",
+        "page": 2
+      }
     },
-    "height": {
-      "value": 0.065,
-      "unit": "m"
+    "nominal_continuous_discharging_current": {
+      "value": 0.68,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharging currents Standard current 0.2 C (ca. 0.68 A)",
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 10.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max. current 3.0 C (ca. 10 A)",
+        "page": 2
+      }
+    },
+    "specific_energy": {
+      "value": 259.0,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Gravimetric energy density 259 Wh/kg",
+        "page": 20
+      }
+    },
+    "mass": {
+      "value": 49.0,
+      "max_value": 49.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Weight Max. 49.0 g",
+        "page": 2
+      }
     },
     "diameter": {
-      "value": 0.018,
-      "unit": "m"
+      "value": 18.4,
+      "min_value": 18.1,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Diameter Avg. 18.4 +0.1 – 0.3 mm Max. 18.5 mm",
+        "page": 2
+      }
+    },
+    "height": {
+      "value": 65.0,
+      "min_value": 64.8,
+      "max_value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Height Avg. 65 +-0.2 mm Max. 65.2 mm",
+        "page": 2
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Operating temperatures Charge range 0 ~45 °C",
+        "page": 2
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Operating temperatures Charge range 0 ~45 °C",
+        "page": 2
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge range -20 ~60 °C",
+        "page": 2
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge range -20 ~60 °C",
+        "page": 2
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "LG_Chem_INR18650_MJ1.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/LG_Chem_INR18650_MJ1.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "b2ec7d52c9383a7c972e96466d94b6c5ccd094ba520a9aff38f3cfeff34a4df0"
+    "source_type": "literature",
+    "source_name": "T. M. M. Heenan, A. Jnawali, M. D. R. Kok, T. G. Tranter, C. Tan, A. Dimitrijevic, R. Jervis, D. J. L. Brett, P. R. Shearing, An Advanced Microstructural and Electrochemical Datasheet on 18650 Li-Ion Batteries with Nickel-Rich NMC811 Cathodes and Graphite-Silicon Anodes, J. Electrochem. Soc. 167 (2020) 140530, Supplementary Table S1",
+    "source_url": "https://doi.org/10.1149/1945-7111/abc4c1",
+    "citation": "https://doi.org/10.1149/1945-7111/abc4c1",
+    "retrieved_at": 1796813040,
+    "comment": "Peer-reviewed open-access articles, each under CC BY 4.0. Supplementary Table S1 of Heenan et al. reproduces the manufacturer's nominal specifications for INR18650 MJ1 cells; the article names no document revision. specific_energy and confirmations come from K. Frenander et al., npj Clean Energy 2 (2026) 4, Supplementary Table 2, https://doi.org/10.1038/s44406-025-00013-5, and J. Schmitt et al., J. Energy Storage 59 (2023) 106517, Section 2.1, https://doi.org/10.1016/j.est.2022.106517. Electrode materials also from H. Popp et al., e&i 137 (2020) 169, Table 3, https://doi.org/10.1007/s00502-020-00814-9. No value is taken from a manufacturer document directly."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to maximum_continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> maximum_continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to maximum_continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> maximum_continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Normalized LG-family manufacturer label to parent company LG.",
-    "Preferred canonical LG-family record for MJ1; merge overlapping datasheet evidence from lg-inr18650-mj1.json before curation if needed."
+    "Values come from open-access articles on the LG INR18650 MJ1. Heenan et al., J. Electrochem. Soc. 167 (2020) 140530, Supplementary Table S1 ('Manufacturer's nominal specifications for INR18650 MJ1 cells', p. 2 of the supplementary material): capacity, voltages, currents, operating temperatures, mass, diameter and height. Frenander et al., npj Clean Energy 2 (2026) 4, Supplementary Table 2 ('Specifications of the tested battery cell', p. 20 of the supplementary information): specific energy. raw.text quotes the table; raw.page is the page of the supplementary document.",
+    "Frenander et al., Supplementary Table 2, agree with Table S1 on the nominal capacity (3.5 Ah), the voltage limits (4.2 and 2.5 V) and the weight (49 g), give the nominal voltage rounded to 3.64 V and the size as 18 x 65 mm, and cite LG Chem's product specification for the INR18650 MJ1 3500mAh. J. Schmitt et al., J. Energy Storage 59 (2023) 106517, use 4.2 V as the upper cut-off 'according to the specifications of the cell manufacturer' (p. 4).",
+    "Minimum capacity: Table S1 gives 3.4 Ah; J. Schmitt et al. (Section 2.1, p. 2) give 'a nominal minimum capacity (Cnom) of 3.35 Ah'. The two published values differ, so minimum_capacity is not set.",
+    "Electrode materials: Popp et al., e&i 137 (2020) 169, Table 3 on p. 172 (ante-mortem analysis), give graphite with 1 wt% Si and Li(Ni0.84Co0.11Mn0.05)O2. Heenan et al. (Experimental, p. 2) state a silicon-carbon composite and NMC811 as previously confirmed; J. Schmitt et al. (Section 2.1) a blend of silicon-based compounds and graphite with NMC-811; Frenander et al. NMC/Gr-SiOx.",
+    "Table S1 also gives a 50 mA charge cut-off current and storage temperatures by duration (-20 to 60 °C for 1 month, -20 to 45 °C for 3 months, -20 to 20 °C for 1 year); they are not recorded as properties. Mass is the maximum of Table S1 (49.0 g), carried as both value and max_value; diameter and height carry their tolerance limits. Popp et al., Table 1 on p. 170, give 259.6 Wh/kg from the datasheet against the 259 Wh/kg recorded. No article read gives a cycle life as a specification.",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/LG_Chem_INR18650_MJ1.json). Their maximum continuous discharging current of 0.7 A and maximum continuous charging current of 0.96 A were not the cell's limits. Their rated capacity of 3.5 Ah is now nominal_capacity, and their cycle life of 400 is not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against Heenan et al. (2020), Frenander et al. (2026), J. Schmitt et al. (2023) and Popp et al. (2020)."
   },
   "bibliography": {
     "subject_of": [

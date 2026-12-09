@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/9bx9-2skj-he83-5448",
     "short_id": "9bx92s",
@@ -21,31 +21,149 @@
   "properties": {
     "nominal_capacity": {
       "value": 1.1,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "continuous_discharging_current": {
-      "value": 30.0,
-      "unit": "A"
+    "nominal_voltage": {
+      "value": 3.3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "continuous_charging_current": {
+    "charging_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_continuous_charging_current": {
       "value": 1.5,
-      "unit": "A"
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 30.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 12.0,
+      "typical_value": 12.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "mass": {
+      "value": 39.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 18.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 65.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "cycle_life": {
+      "value": 1000,
+      "min_value": 1000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_min": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_max": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
-    "source_file": "A123__APR18650M1A.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "669547a4afe03bfc964317580d23c0d2a716303b4aa4b8dc31957f8db6be8d3e"
+    "source_name": "A123 Systems, 18650 Cylindrical Cell, Nanophosphate Lithium-Ion, Product Specifications (two-page sheet, PDF of 2017-02-14), as posted on a123systems.com",
+    "source_file": "18650_2017_2 page.pdf",
+    "source_url": "https://web.archive.org/web/20170809195734/http://www.a123systems.com:80/Collateral/Documents/English-US/18650_2017_2%20page.pdf",
+    "citation": "https://web.archive.org/web/20170809195734/http://www.a123systems.com:80/Collateral/Documents/English-US/18650_2017_2%20page.pdf",
+    "retrieved_at": 1796768095,
+    "file_hash": "4ef848f73d799ddcab6109a7bce6e5f090ec6a72cdf794631b4d15880991ec18",
+    "comment": "Manufacturer's sheet from A123's own website, read from the Internet Archive's capture of 2017-08-09. The sheet gives no model designation; the model name rests on A123's product page of 2011 (notes)."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup."
+    "Every value is taken from A123's two-page '18650 Cylindrical Cell' product specification (PDF of 2017-02-14) as archived from a123systems.com on 2017-08-09. raw.page is its page; no text of the sheet is quoted.",
+    "Model name: A123's product page for the 'APR18650 Cylindrical Cell', archived on 2011-01-23 (https://web.archive.org/web/20110123062734/http://www.a123systems.com:80/products-cells-18650-cylindrical-cell.htm), names the product 'Nanophosphate APR18650M1-A' and gives 3.3 V and 1.1 Ah. The 2017 sheet gives 1.1 Ah, 3.3 V, 39 g and 18 x 65 mm for A123's 18650 cell without a model designation. A later revision, APR18650M1B, exists and has its own record (https://w3id.org/battinfo/spec/vd6r-wc7h-adat-h4y7). No sheet found lists M1A and M1B side by side, so a cell that matches these values cannot be assigned to M1A rather than M1B from its values alone.",
+    "Recommended fast charge: 4 A to 3.6 V CC-CV, 15 min (data sheet). Kept as a note: the sheet gives no maximum continuous or pulse charging current.",
+    "ac_internal_resistance is the sheet's typical value at 1 kHz, carried as both value and typical_value. cycle_life is stated as more than 1,000 cycles at 5C discharge and 100% depth of discharge and is recorded as value and min_value 1000.",
+    "The sheet names lithium iron phosphate (Nanophosphate) for the positive electrode and no negative electrode material. year 2009 is kept from earlier versions; neither A123 source states a year.",
+    "Versions of this record published before this one gave the 1.5 A standard charge as continuous_charging_current and the 30 A maximum as continuous_discharging_current, and cited a local file (sha256 669547a4…) that could not be obtained again. Their values agree with the 2017 sheet."
   ],
   "editorial": {
     "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Individually reviewed against a primary source before publication."
+    "reviewed_at": "2026-12-09",
+    "note": "Each value and the provenance checked against A123's 18650 product specification (2017) and A123's APR18650 product page (2011)."
   }
 }
