@@ -1,9 +1,15 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/yxk7-669c-bevp-mj3e",
     "short_id": "yxk766",
-    "identifier": "cell-spec:yxk7-669c-bevp-mj3e",
+    "identifier": [
+      "cell-spec:yxk7-669c-bevp-mj3e",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "P/PR03/PB-D-N21700CG-50-ZZ-SP"
+      }
+    ],
     "name": "BAK N21700CG-50",
     "model": "N21700CG-50",
     "manufacturer": {
@@ -13,79 +19,198 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
-    "positive_electrode_basis": "nmc811",
-    "negative_electrode_basis": "graphite",
+    "positive_electrode_basis": "NCA",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
+    "year": 2020,
+    "datasheet_revision": "A/01",
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
-      "value": 4.86,
-      "unit": "Ah"
-    },
     "nominal_capacity": {
       "value": 5.0,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
-    "cycle_life": {
-      "value": 800.0,
-      "unit": "count"
+    "minimum_capacity": {
+      "value": 4.9,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
-    "maximum_continuous_discharging_current": {
+    "nominal_continuous_charging_current": {
       "value": 2.5,
-      "unit": "A"
-    },
-    "mass": {
-      "value": 0.07,
-      "unit": "kg"
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
     },
     "maximum_continuous_charging_current": {
-      "value": 2.5,
-      "unit": "A"
+      "value": 5.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
     },
-    "height": {
-      "value": 0.07,
-      "unit": "m"
+    "nominal_continuous_discharging_current": {
+      "value": 1.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 15.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 30.0,
+      "max_value": 30.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "mass": {
+      "value": 70.0,
+      "max_value": 70.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "diameter": {
-      "value": 0.021,
-      "unit": "m"
+      "value": 21.4,
+      "max_value": 21.4,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "height": {
+      "value": 70.75,
+      "max_value": 70.75,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "cycle_life": {
+      "value": 800,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "BAK_N21700CG-50.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/BAK_N21700CG-50.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "33bd18c33a2abf25a510907f480e8a46bc1118bf70f5c815302f0e3134bbe40b"
+    "source_type": "datasheet",
+    "source_name": "Zhengzhou BAK Battery Co., Ltd., Specification for Lithium-ion Rechargeable Cell, cell type N21700CG-50, document P/PR03/PB-D-N21700CG-50-ZZ-SP, version A/01, 2020-04-22",
+    "source_file": "N21700CG_Datenblatt__datasheet.pdf",
+    "source_url": null,
+    "retrieved_at": 1797265208,
+    "file_hash": "739d202437d91293a241fe449435cd3b5ca3d5cd5c2ee62644e23b2a45eec6ac",
+    "comment": "Manufacturer's specification, identified by its document number, version and approval page, read from a distributor's copy with the sha256 in file_hash. raw.page is the PDF page: PDF page 3 is the document's page 1/13, page 4 its page 2/13. Electrode materials are not from this document (notes)."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to maximum_continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> maximum_continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to maximum_continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> maximum_continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format."
+    "Every property value is taken from BAK's specification for the N21700CG-50, document P/PR03/PB-D-N21700CG-50-ZZ-SP, version A/01 of 2020-04-22. raw.page is the PDF page; no text of the document is quoted.",
+    "Electrode materials: the specification names none. BAK's one-page product data sheet (https://www.bakpower.com/uploads/cpxl_table1_en/N21700CG-50_en.pdf) gives only a high-nickel material. NCA and silicon-graphite follow the German Aerospace Center (DLR), which opened cells it names N21700-BAK-CG50 (BAK Battery, 5 Ah) and states NCA (nickel cobalt aluminium oxide) for the positive and graphite with silicon oxide for the negative electrode (https://doi.org/10.5281/zenodo.20323533, version 0.2.0). That dataset holds SEM images of the electrodes but no elemental analysis, and does not say how the materials were identified.",
+    "Other sources give an NMC positive electrode. arXiv:2410.05326v2, Table 1, lists a BAK N21700CG of 5 Ah with an NMC positive and a graphite-silicon negative electrode and cites no source for it. The article https://doi.org/10.1016/j.energy.2021.120072 is linked to this cell by CellInfoRepository; its abstract describes an NCM811 cell and names neither maker nor model. Its full text was not consulted.",
+    "Limits stated as maxima carry the maximum as both value and max_value: mass at most 70 g, AC internal resistance at most 30 mΩ at 1 kHz, diameter at most 21.40 mm and height at most 70.75 mm, both with tube. The data sheet's upper tolerance limits equal these dimensions: it gives a diameter of 21.25 ± 0.15 mm and a height of 70.50 ± 0.25 mm. It gives a weight of 69 g and an internal resistance of 13 mΩ.",
+    "Maximum charge current is 1C (5 A) and maximum discharge current 3C (15 A) at 25 °C, both stated as not for cycle life. The document gives these limits as C-rates; the ampere values use 1C = 5000 mA, as its section 2.1 does (0.5C = 2500 mA). nominal_continuous_charging_current and nominal_continuous_discharging_current are the standard charge (0.5C CC to 4.2 V, CV to 0.01C) and standard discharge (0.2C to 2.5 V), sections 2.1 and 2.2.",
+    "cycle_life: 800 cycles of 0.5C CC-CV charge to 4.2 V (cut-off 0.01C) and 1C discharge to 2.75 V at 25 °C, after which the 801st discharge gives at least 80% of the initial capacity (section 5.4.2, PDF page 6). For 4.15 V to 3.00 V the document states 1000 cycles.",
+    "Versions of this record published before this one cited the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/BAK_N21700CG-50.json). They gave the catalogue's standard charge and discharge currents, 2.5 A each, as maximum currents; the catalogue's own maxima are 5 A charge and 15 A discharge. The positive electrode NMC811, the negative electrode graphite and the rated capacity of 4.86 Ah are in neither the catalogue, which gives only 'Nickel rich', nor the CellInfoRepository file, and are not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-14",
+    "note": "Each property value and the provenance checked against BAK's specification P/PR03/PB-D-N21700CG-50-ZZ-SP, version A/01 (2020-04-22); electrode materials against DLR's dataset, doi 10.5281/zenodo.20323533."
   },
   "bibliography": {
     "subject_of": [
