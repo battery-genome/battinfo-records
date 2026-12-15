@@ -1,0 +1,107 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/p912-76zr-terp-6epk",
+    "short_id": "p91276",
+    "identifier": "cell-spec:p912-76zr-terp-6epk",
+    "name": "Unidentified prismatic LFP/C 180 Ah cell",
+    "model": "unidentified LFP/C prismatic 180 Ah (Vilsen 2023)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "negative_electrode_basis": "graphite",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 180.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity: 180 Ah"
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal voltage: 3.2 V"
+      }
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Maximum voltage: 3.65 V"
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Minimum voltage: 2.5 V"
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 180.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 10,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "10 to 45 °C"
+        }
+      },
+      "raw": {
+        "text": "Maximum continuous charging current: 18 A (between 0°C and 5°C) 90 A (between 5°C and 10°C) 180 A (between 10°C and 45°C)"
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 180.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": -20,
+          "max_value": 55,
+          "unit": "°C",
+          "value_text": "−20 to 55 °C"
+        }
+      },
+      "raw": {
+        "text": "Maximum continuous discharging current: 180 A (between -20°C and 55°C)"
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Dataset of lithium-ion battery degradation based on a forklift mission profile for state-of-health estimation and lifetime prediction, Data in Brief 52 (2024) 109861, Table 3",
+    "source_url": "https://doi.org/10.1016/j.dib.2023.109861",
+    "citation": "https://doi.org/10.1016/j.dib.2023.109861",
+    "retrieved_at": 1797292800,
+    "comment": "Peer-reviewed open-access data article under CC BY 4.0. Every property value is from its Table 3, 'Main parameters of the tested Lithium-ion battery cell'.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every property value is taken from Table 3 of Data in Brief 52 (2024) 109861. raw.text gives the table row as 'parameter: value'; the copy read has no page numbers. Maximum and minimum voltage are recorded as charging_voltage and discharging_cutoff_voltage.",
+    "Table 3 limits the continuous charging current by temperature: 18 A from 0 to 5 °C, 90 A from 5 to 10 °C and 180 A from 10 to 45 °C. maximum_continuous_charging_current holds the 10 to 45 °C value with that range as a condition.",
+    "Manufacturer and model are not known. They are not given in the article, in the dataset it describes (https://doi.org/10.17632/yz4pttm73n.2), in that dataset's file names and column headers, or in an earlier article that uses part of the same data (https://doi.org/10.1109/ACCESS.2022.3156657). manufacturer.name is therefore 'unknown', without an organization record, and model is a description, not a manufacturer's designation; 'Vilsen 2023' in it refers to the dataset (Mendeley Data, 2023). The record describes the cells of that dataset only.",
+    "Format and electrode materials: Table 3 gives 'Prismatic' and 'LFP/C', and Section 3 of the article gives lithium iron phosphate and graphite as the cathode and anode active materials.",
+    "The earlier article gives the nominal voltage of the 180 Ah cells as 3.3 V (Section II.A); the record keeps the 3.2 V of Table 3. Dimensions and mass are not stated in either article."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-15",
+    "reviewed_at": "2026-12-15",
+    "note": "Each value checked against Table 3 of Data in Brief 52 (2024) 109861."
+  }
+}

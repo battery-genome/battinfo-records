@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/e9a0-eqxy-9ex0-g1c2",
+    "short_id": "e9a0eq",
+    "identifier": [
+      "cell-spec:e9a0-eqxy-9ex0-g1c2",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "ZJQM-RD-SPC-A11569"
+      }
+    ],
+    "name": "EEMB LIR2025H",
+    "model": "LIR2025H",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "EEMB",
+      "id": "https://w3id.org/battinfo/organization/61eg-epnz-8kk2-hxrk"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R2025",
+    "year": 2016,
+    "rechargeable": true,
+    "datasheet_revision": "0.0"
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 48,
+      "value_basis": "Nominal",
+      "unit": "mAh",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_capacity": {
+      "value": 45,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.75,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "internal_resistance": {
+      "value": 800,
+      "max_value": 800,
+      "unit": "mohm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "diameter": {
+      "value": 20.2,
+      "min_value": 20.0,
+      "max_value": 20.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "height": {
+      "value": 2.5,
+      "min_value": 2.5,
+      "max_value": 2.7,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "mass": {
+      "value": 2.48,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "operating_temperature_min": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "operating_temperature_max": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "cycle_life": {
+      "value": 500,
+      "min_value": 500,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "self_discharge_rate": {
+      "value": 5,
+      "max_value": 5,
+      "unit": "%/month",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "EEMB Co., Ltd., LIR2025H Specification, document ZJQM-RD-SPC-A11569, version 0.0, 2016-05-16",
+    "source_file": "bb799e5be4ed2907b1875af18377b85f.pdf",
+    "source_url": "https://eemb.oss-accelerate.aliyuncs.com//uploads/20230301/bb799e5be4ed2907b1875af18377b85f.pdf",
+    "comment": "Linked from the manufacturer's product page https://www.eemb.com/product-46.",
+    "retrieved_at": 1796342400,
+    "battinfo_version": "0.8.1",
+    "file_hash": "5a28143780e3ebf11302d5c4d7778a7fe8f1de88b1c13aed760cfb7f9f2d8928"
+  },
+  "notes": [
+    "raw.page is the page of the datasheet. Datasheet section 2.2: nominal capacity 48 +/- 3 mAh and minimum capacity 45 mAh at 0.2C5A; 2.3 nominal voltage 3.7 V; 2.4 internal resistance at most 800 mOhm (method not stated); 2.5 diameter 20.2 mm (-0.2), height 2.5 mm (+0.2); 2.6 weight 2.48 +/- 0.2 g; 2.7 working temperature -20 to +60 degC.",
+    "Section 5.1.1 standard charge CC 0.2C5A to 4.20 V then CV, standard discharge 0.2C5A to 2.75 V (recorded as charging_voltage and discharging_cutoff_voltage). Section 5.2.1: cycle life at least 500 cycles under normal usage. Section 5.2.6: self-discharge at most 5% per month.",
+    "Limits stated as bounds carry the bound as value as well: internal resistance at most 800 mOhm, self-discharge at most 5% per month, cycle life at least 500 cycles.",
+    "Electrodes: NMC positive and graphite negative electrodes are stated in the description of the dataset doi 10.17632/m8w8sjk3vm.2, which used these cells; the datasheet states only a rechargeable lithium-ion coin battery.",
+    "Size code R2025 follows the IEC coin-cell convention from the datasheet's diameter (20.2 mm) and height (2.5 mm); the datasheet does not print it."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-07",
+    "note": "Each value and the provenance checked against EEMB's specification ZJQM-RD-SPC-A11569, version 0.0 (2016-05-16).",
+    "reviewed_at": "2026-12-15"
+  }
+}
