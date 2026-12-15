@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/fhd2-5pk9-62b2-6qj0",
+    "short_id": "fhd25p",
+    "identifier": "cell-spec:fhd2-5pk9-62b2-6qj0",
+    "name": "Lishen LP27148134",
+    "model": "LP27148134",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Lishen",
+      "id": "https://w3id.org/battinfo/organization/0xka-61sk-0kyq-85nj"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 40.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Capacity Rating: 40Ah",
+        "page": 3
+      }
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Cutoff Voltage: 2.0V–3.65 V",
+        "page": 3
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Cutoff Voltage: 2.0V–3.65 V",
+        "page": 3
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Smart Health Evaluation for Lithium-Ion Battery With Super-Short-Segment Charging, Adv. Sci. 12 (2025) e03583, Table 1",
+    "source_url": "https://doi.org/10.1002/advs.202503583",
+    "citation": "https://doi.org/10.1002/advs.202503583",
+    "retrieved_at": 1797292800,
+    "comment": "Peer-reviewed open-access article under CC BY. Every property value is from its Table 1.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every property value is taken from Table 1 of Adv. Sci. 12 (2025) e03583 (article page 3), which lists the cell as type LP27148134 from LISHEN, an LFP battery with a capacity rating of 40 Ah and cut-off voltages of 2.0 V and 3.65 V.",
+    "nominal_capacity is the table's capacity rating; the table's footnote refers to the same 40 Ah as the nominal capacity. charging_voltage and discharging_cutoff_voltage are the two ends of the table's cut-off voltage range.",
+    "cell_format: Table 1 gives no format for this cell. Supplementary Table S1 of the same article lists it as a prismatic LFP cell.",
+    "Table 1 gives no nominal voltage, dimensions, mass, current limits or negative electrode material; these fields are not set. Supplementary Table S1 lists further values for this cell, which are not used here."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-15",
+    "reviewed_at": "2026-12-15",
+    "note": "Each value checked against Table 1 and the cell format against Supplementary Table S1 of Adv. Sci. 12 (2025) e03583."
+  }
+}
