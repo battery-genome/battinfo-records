@@ -1,0 +1,112 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/15gh-w72m-bhtj-af9w",
+    "short_id": "15ghw7",
+    "identifier": "cell-spec:15gh-w72m-bhtj-af9w",
+    "name": "Lishen LR1865LA",
+    "model": "LR1865LA",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Lishen",
+      "id": "https://w3id.org/battinfo/organization/0xka-61sk-0kyq-85nj"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC532",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The nominal capacity of the battery is 2000 mAh",
+        "page": 1
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "the nominal voltage is 3.6 V",
+        "page": 1
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The charging cut-off voltage and discharging cut-off voltage are 4.2 V and 2.5 V, respectively.",
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The charging cut-off voltage and discharging cut-off voltage are 4.2 V and 2.5 V, respectively.",
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 18.3,
+      "min_value": 18.1,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Size: Φ18.3 +0.2/−0.2 × 64.9 +0.3/−0.3 mm",
+        "page": 2
+      }
+    },
+    "height": {
+      "value": 64.9,
+      "min_value": 64.6,
+      "max_value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Size: Φ18.3 +0.2/−0.2 × 64.9 +0.3/−0.3 mm",
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 46.0,
+      "max_value": 46.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Weight: < 46g",
+        "page": 2
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Data Introduction-English.pdf, Battery Introduction, in the dataset doi 10.5281/zenodo.10963339; Physics-informed neural network for lithium-ion battery degradation stable modeling and prognosis, Nat. Commun. 15 (2024) 4332, Data generation, Table 1 and Supplementary Figure S.1",
+    "source_url": "https://doi.org/10.5281/zenodo.10963339",
+    "citation": "https://doi.org/10.1038/s41467-024-48779-z",
+    "retrieved_at": 1797292800,
+    "comment": "The dataset and the article are both under CC BY 4.0. Supplementary Figure S.1 is on page 2 of the article's Supplementary Information (https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-024-48779-z/MediaObjects/41467_2024_48779_MOESM1_ESM.pdf).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Nominal capacity, nominal voltage and cut-off voltages are taken from the section 'Battery Introduction' (page 1) of the file Data Introduction-English.pdf in the dataset https://doi.org/10.5281/zenodo.10963339; raw.text quotes it. The article on the dataset, Nat. Commun. 15 (2024) 4332 (page 4, Data generation and Table 1), and its Supplementary Figure S.1 give the same values.",
+    "Diameter, height and mass are taken from the list 'Battery Parameters' in Supplementary Figure S.1 (Supplementary Information, page 2); for these three, raw.page is the page of the Supplementary Information. The tolerances of 0.2 mm and 0.3 mm are recorded as min_value and max_value. The weight is stated only as less than 46 g, so mass carries 46 g as value and as max_value.",
+    "Model: LR1865LA is read from the print on the cells in the photograph of Supplementary Figure S.1. The line above the barcode reads 'LS LR1865LA 02' on all four cells shown, and the barcode covers the lower part of that line. The photograph is small, so the characters are read from their upper parts. It shows four of the dataset's 55 cells; the record assumes that the others are the same model. The figure does not explain 'LS' and '02', and they are not included in the model. The text of the article, of its Supplementary Information and of the dataset names no model.",
+    "Manufacturer: the introduction says the cell is an 18650 nickel-cobalt-manganese lithium-ion battery manufactured by 'LISHEN' with the composition LiNi0.5Co0.2Mn0.3O2, recorded as NMC532. cell_format and size_code follow from '18650'.",
+    "The negative electrode material and the current limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-15",
+    "reviewed_at": "2026-12-15",
+    "note": "Each value checked against the dataset's Data Introduction-English.pdf (page 1), Nat. Commun. 15 (2024) 4332 (page 4) and its Supplementary Figure S.1 (page 2). The model is read from the photograph in that figure."
+  }
+}
