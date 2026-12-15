@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/7tm6-x0xd-f4pf-nb8c",
     "short_id": "7tm6x0",
@@ -13,75 +13,142 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC532",
+    "negative_electrode_basis": "graphite",
     "size_code": "R18650",
-    "year": 2011,
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
-      "value": 2.0,
-      "unit": "Ah"
-    },
     "nominal_capacity": {
       "value": 2.0,
-      "unit": "Ah"
-    },
-    "minimum_capacity": {
-      "value": 1.95,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal"
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal"
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charge cut-off voltage 4.2 V"
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge cut-off voltage 2.5 V"
+      }
     },
-    "internal_resistance": {
-      "value": 50.0,
-      "unit": "mohm"
+    "nominal_continuous_charging_current": {
+      "value": 1.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "CC-CV, 1A, 4.2 ± 0.05 V, 100 mA cut-off"
+      }
     },
-    "continuous_discharging_current": {
-      "value": 1.2,
-      "unit": "A"
+    "maximum_continuous_charging_current": {
+      "value": 4.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max. charge current 4 A",
+        "page": 238
+      }
     },
-    "charging_time": {
-      "value": 180.0,
-      "unit": "min"
-    },
-    "cycle_life": {
-      "value": 250.0,
-      "unit": "count"
+    "maximum_continuous_discharging_current": {
+      "value": 22.0,
+      "unit": "A",
+      "value_basis": "Nominal"
     },
     "mass": {
-      "value": 0.045,
-      "unit": "kg"
+      "value": 45.0,
+      "max_value": 45.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Cell weight 45.0 g max"
+      }
     },
     "diameter": {
-      "value": 7.000000000000001e-05,
-      "unit": "m"
+      "value": 18.33,
+      "min_value": 18.26,
+      "max_value": 18.4,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Diameter: 18.33 ± 0.07 mm"
+      }
+    },
+    "height": {
+      "value": 64.85,
+      "min_value": 64.7,
+      "max_value": 65.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Height: 64.85 ± 0.15 mm"
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "during charge was 0°C to 50°C"
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "during charge was 0°C to 50°C"
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "−20°C to 75°C during discharge"
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 75,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "−20°C to 75°C during discharge"
+      }
     }
   },
   "provenance": {
-    "source_type": "datasheet",
-    "source_file": "SAMSUNG__INR18650-20R.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "9ee967363a989d72be0061e5aa3897c5c231820b380c851f35d804ec0ff068c5"
+    "source_type": "manufacturer",
+    "source_name": "Samsung SDI, Power Tool product page, cylindrical cell table (INR18650-20R), as archived on 2022-12-04",
+    "source_url": "https://web.archive.org/web/20221204020027/https://www.samsungsdi.com/lithium-ion-battery/power-devices/power-tool.html",
+    "citation": "https://web.archive.org/web/20221204020027/https://www.samsungsdi.com/lithium-ion-battery/power-devices/power-tool.html",
+    "retrieved_at": 1796769037,
+    "comment": "The manufacturer's page, read from the Internet Archive's capture of 2022-12-04, gives the capacity, nominal voltage, maximum continuous discharge current and rounded dimensions. All other values come from three open-access articles: M. Tekin and M. I. Karamangil, Heliyon 10 (2024) e28454, Table 1, https://doi.org/10.1016/j.heliyon.2024.e28454; Y. Li et al., J. Energy Chem. 80 (2023) 237, p. 238, https://doi.org/10.1016/j.jechem.2023.01.016; M. Lagnoni et al., Adv. Sci. 13 (2026) e75306, Section 4.1, https://doi.org/10.1002/advs.75306. No Samsung SDI specification document was used."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup.",
-    "QA correction: charging_voltage 0.05 V was physically implausible (datasheet-extraction error); set to 4.2 V (NCA 18650 standard charge voltage)."
+    "Samsung SDI's Power Tool product page, archived on 2022-12-04, lists the INR18650-20R as a cylindrical cell of 18 mm diameter and 65 mm height with 2,000 mAh, 3.60 V and a maximum continuous discharge current of 22 A. nominal_capacity, nominal_voltage and maximum_continuous_discharging_current follow this page. raw.text quotes the articles named below and raw.page is the article page; the Samsung SDI page is not quoted.",
+    "Tekin and Karamangil, Heliyon 10 (2024) e28454, Table 1 (characteristics of the battery cell), give the charge and discharge cut-off voltages, the standard charge (1 A CC-CV to 4.2 ± 0.05 V, 100 mA cut-off), the mass and the dimensions, and repeat 2000 mAh and 3.6 V. Their 2000 mAh is for a 0.2C discharge to 2.5 V.",
+    "Mass is stated as a maximum (45.0 g) and carries the maximum as both value and max_value. Diameter (18.33 ± 0.07 mm) and height (64.85 ± 0.15 mm) carry their tolerance limits. The battery data page of the CALCE group at the University of Maryland (https://calce.umd.edu/battery-data, read on 2026-12-15) gives the same dimensions and 45 g for the INR 18650-20R.",
+    "maximum_continuous_charging_current: Li et al., J. Energy Chem. 80 (2023) 237, p. 238, give 4 A for the Samsung INR18650-20R and state that 2C is the highest rate in the manufacturer's datasheet. Lagnoni et al., Adv. Sci. 13 (2026) e75306, Section 4.1, also give 4 A (2C) to 4.2 V from the manufacturer's datasheet. The charging and discharging temperature limits come from the same section of Lagnoni et al., which does not say whether they apply to the cell surface or the surroundings.",
+    "Electrode materials: Li et al. (p. 238) give LiNi0.5Co0.2Mn0.3O2 and synthetic graphite, and Lagnoni et al. give NMC532 and graphite.",
+    "Earlier versions of this record gave the diameter as 0.00007 m, which is the diameter's tolerance, and a continuous discharging current of 1.2 A. Their charging voltage of 4.2 V had been set by a correction that named it the standard value of an NCA cell; the value is now taken from the articles, and the cell is NMC. Minimum capacity (1.95 Ah), internal resistance (50 mΩ), charging time (180 min), cycle life (250) and year (2011) are in none of the sources read and are not carried over. Those versions were built from a local file (sha256 9ee96736…) that could not be obtained again."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each value and the provenance checked against Samsung SDI's archived product page (2022-12-04), Tekin and Karamangil (2024), Li et al. (2023) and Lagnoni et al. (2026)."
   }
 }

@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/7cbc-zf95-3m3n-tkze",
     "short_id": "7cbczf",
@@ -11,34 +11,294 @@
       "name": "CALB",
       "id": "https://w3id.org/battinfo/organization/tmqg-3g69-sf8d-yb36"
     },
-    "cell_format": "unknown",
+    "cell_format": "prismatic",
     "chemistry": "Li-ion",
-    "year": 2015,
+    "positive_electrode_basis": "NMC",
+    "negative_electrode_basis": "graphite",
+    "year": 2019,
+    "datasheet_revision": "A/0",
     "rechargeable": true
   },
   "properties": {
+    "nominal_capacity": {
+      "value": 58.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "minimum_capacity": {
+      "value": 58.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.67,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
+    },
     "charging_voltage": {
-      "value": 2.0,
-      "unit": "V"
+      "value": 4.35,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.75,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 0,
+          "max_value": 55,
+          "unit": "°C",
+          "value_text": "0 to 55 °C"
+        }
+      },
+      "raw": {
+        "page": 10
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 58.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 69.6,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 20,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "20 to 45 °C"
+        }
+      },
+      "raw": {
+        "page": 9
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 58.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 9
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 58.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 10,
+          "max_value": 40,
+          "unit": "°C",
+          "value_text": "10 to 40 °C"
+        }
+      },
+      "raw": {
+        "page": 10
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 348.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        },
+        "temperature": {
+          "min_value": 20,
+          "max_value": 40,
+          "unit": "°C",
+          "value_text": "20 to 40 °C"
+        },
+        "state_of_charge": {
+          "max_value": 65,
+          "unit": "%",
+          "value_text": "up to 65%"
+        }
+      },
+      "raw": {
+        "page": 10
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 450.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        },
+        "temperature": {
+          "min_value": 20,
+          "max_value": 40,
+          "unit": "°C",
+          "value_text": "20 to 40 °C"
+        },
+        "state_of_charge": {
+          "min_value": 20,
+          "unit": "%",
+          "value_text": "20% and above"
+        }
+      },
+      "raw": {
+        "page": 9
+      }
+    },
+    "charging_time": {
+      "value": 4.0,
+      "unit": "h",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 0.8,
+      "min_value": 0.6,
+      "max_value": 0.8,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
     },
     "mass": {
-      "value": 0.06,
-      "unit": "kg"
+      "value": 926.0,
+      "min_value": 906.0,
+      "max_value": 946.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "width": {
+      "value": 148.24,
+      "min_value": 148.09,
+      "max_value": 148.39,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
+    },
+    "length": {
+      "value": 105.9,
+      "min_value": 105.7,
+      "max_value": 106.1,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 7
+      }
+    },
+    "thickness": {
+      "value": 26.66,
+      "min_value": 26.51,
+      "max_value": 26.81,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 8
+      }
+    },
+    "cycle_life": {
+      "value": 2000,
+      "min_value": 2000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 13
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
-    "source_file": "CALB__L148N58A.pdf",
+    "source_name": "China Aviation Lithium Battery (Jiangsu) Co., Ltd. (CALB), Product Specification, Prismatic Lithium Ion Battery, model L148N58A, version A/0, issue date 2019-09-18",
+    "source_file": "CALB-58AH-Datasheet.pdf",
     "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "93f8ad62f4fb8d34bd526ebefebb0e22ac373ce37ed63cfdafcce8ad2ee5fea8"
+    "retrieved_at": 1797352921,
+    "file_hash": "d5af80352ee31867538182af0c4d9820aa9ccef042a5fe67168344bffad4fe9e",
+    "comment": "Manufacturer's specification in Chinese and English, identified by its model, version and issue date; it has no document number. Read from a distributor's copy with the sha256 in file_hash, which carries a reseller's address stamp on its first two pages. The negative electrode material is not from this document (notes). The document agrees with Table 1 of S. Fasolato et al., Data in Brief 58 (2025) 111301, https://doi.org/10.1016/j.dib.2025.111301, in capacity, mass, width and thickness."
   },
   "notes": [
-    "Created from local datasheet intake."
+    "Every property value is taken from CALB's Product Specification for the L148N58A, version A/0, issue date 2019-09-18 (its revision table gives 2019-12-10 for the same version). raw.page is the PDF page; PDF page 8 is the document's page 5.",
+    "nominal_capacity and minimum_capacity are both 58 Ah at 1C. nominal_voltage is the 3.67 V at 1C and room temperature with which the document designates the cell (section 1).",
+    "discharging_cutoff_voltage is 2.75 V at cell temperatures from 0 °C. From -30 °C to below 0 °C the document allows 2.2 V (sections 4.1 and 4.3). Its maximum charging voltage is 4.35 V at every temperature.",
+    "Current limits depend on the cell temperature and are stated as C-rates; the ampere values use 1C = 58 A. Charge: 1.2C from 20 to 45 °C, 0.8C from 15 to 20 °C and from 45 to 55 °C, 0.5C from 10 to 15 °C, 0.2C from 0 to 10 °C, 0.1C from -10 to 0 °C and 0.05C from -20 to -10 °C. Discharge: 1C from 10 to 40 °C, 0.8C from 0 to 10 °C and from 40 to 55 °C, 0.3C from -20 to 0 °C and 0.2C from -30 to -20 °C. The properties hold the highest limit with its temperature range as a condition. The English label of the discharge row reads charging current; its Chinese label and the section title read discharging current.",
+    "nominal_continuous_charging_current and nominal_continuous_discharging_current are the standard charge (58 A CC to 4.35 V, CV to 2.9 ± 0.5 A) and standard discharge (58 A to 2.75 V) at room temperature. charging_time is stated as about 4 h for the standard charge.",
+    "Pulse discharge limits for 10 s from 50% state of charge (section 4.5.2, PDF page 11) are 2C from -30 to -10 °C, 4C from -10 to 0 °C, 5C from 0 to 10 °C, 6C from 10 to 20 °C, 8C from 20 to 40 °C and 5C from 40 to 55 °C. At lower states of charge they are the same or lower, for example 3C from 20 to 40 °C between 5 and 20%; below 5% no pulse is allowed, and from -30 to -10 °C none below 20%. Section 4.4.2 (PDF page 9) gives 450 A for at most 10 s below 50 °C. Together the two sections allow 450 A only from 20 to 40 °C and from 20% state of charge, which maximum_pulse_discharging_current carries as conditions.",
+    "Pulse charge limits for 10 s up to 50% state of charge (section 4.4, PDF page 10) are 0.8C from -20 to -10 °C, 1.5C from -10 to 0 °C, 5C from 0 to 10 °C, 3.3C from 10 to 20 °C, 6C from 20 to 40 °C and 4C from 40 to 55 °C. At higher states of charge they are the same or lower; above 95% and below -20 °C no pulse is allowed. maximum_pulse_charging_current is the highest limit, 6C (348 A), which applies from 20 to 40 °C up to 65%. The document heads the first of these ranges -20 to 0 °C; it is read here as -20 to -10 °C, because the next range is -10 to 0 °C. The 5C for 0 to 10 °C is as printed, but it is higher than the 3.3C for 10 to 20 °C and the rows for higher states of charge give 3C or less there, so it may be a misprint.",
+    "AC internal resistance is stated as the range 0.60 to 0.80 mΩ (1 kHz, fresh cell, 70% state of charge); value holds its upper limit. Mass (926 ± 20 g), width, length and thickness carry their tolerance limits. length is the document's height including the terminals (105.9 ± 0.2 mm); the drawing gives 102.8 ± 0.3 mm for the body (PDF page 6). Thickness applies at 70% state of charge under 100 ± 10 kgf.",
+    "cycle_life is stated as at least 2000 cycles and carries the minimum as both value and min_value. The test charges in steps (1.2C, 0.85C, 0.33C) to 4.3 V, not 4.35 V, and discharges at 58 A to 2.75 V at room temperature (25 ± 2 °C) until 80% of the rated capacity (PDF page 13).",
+    "Storage temperature is -20 to 25 °C, and up to 45 °C within one month (PDF page 16).",
+    "Electrode materials: the document names lithium nickel manganese cobalt oxide and no negative electrode material. Graphite follows Fasolato et al., Data in Brief 58 (2025) 111301 (https://doi.org/10.1016/j.dib.2025.111301), who characterised eleven L148N58A cells and give a graphite-based negative and an NMC-based positive electrode. A reseller's page that specifies NMC811 names no source and is not followed.",
+    "cell_format is one of the fields a cell-spec IRI is minted from; it was 'unknown' in earlier versions and this record keeps its IRI. Earlier versions also gave a charging voltage of 2.0 V, a mass of 0.06 kg and the year 2015, which no source read supports, from a local file (sha256 93f8ad62…) that could not be obtained again."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each property value and the provenance checked against CALB's Product Specification for the L148N58A, version A/0 (2019-09-18); negative electrode against Fasolato et al. (2025)."
   }
 }
