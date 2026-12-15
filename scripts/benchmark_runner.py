@@ -37,7 +37,6 @@ def main() -> int:
     args = parser.parse_args()
 
     started = time.perf_counter()
-    import numpy as np
     import pybamm
 
     import simulation_protocol as protocol
@@ -78,9 +77,7 @@ def main() -> int:
                 outcome[spec["id"]] = {**about, "status": "failed", "error": first_line(exc)}
                 print(f"  {spec['id']}: failed ({first_line(exc)})", flush=True)
                 continue
-            t = np.asarray(solution["Time [s]"].entries)
-            capacity = np.asarray(solution["Discharge capacity [A.h]"].entries)
-            voltage = np.asarray(solution["Voltage [V]"].entries)
+            t, capacity, voltage, _ = protocol.voltage_curve(solution)
             entry = {**about, "status": "ran", "median_s": round(statistics.median(times), 4),
                      "runs_s": [round(x, 4) for x in times], "capacity_Ah": round(float(capacity[-1]), 6)}
             if case is not None:

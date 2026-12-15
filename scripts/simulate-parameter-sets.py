@@ -55,9 +55,11 @@ import pybamm  # noqa: E402
 import simulation_protocol as protocol  # noqa: E402
 from simulation_files import PREFIX, Bucket, dumps, fetch, find_records, sha256  # noqa: E402
 
-GENERATOR_VERSION = 3  # 2: one standard protocol for every file, no temperature grid, measured replays;
-# 3: no 24 h limit on a discharge, measured current read with either sign
+GENERATOR_VERSION = 4  # 2: one standard protocol for every file, no temperature grid, measured replays;
+# 3: no 24 h limit on a discharge, measured current read with either sign;
+# 4: curves, energy and agreement on dense times, not on the solver's own steps
 CURVE_POINTS = 200
+MIN_PROFILE_TIME_POINTS = 200  # a solution with fewer steps gets even time points in between
 MAX_PROFILE_TIME_POINTS = 1000
 
 # Through-cell profiles and scalars, (PyBaMM variable, coordinate). Temperature only for thermal runs.
@@ -122,11 +124,18 @@ def write_arrays(path: Path, arrays: list[tuple[str, str | list, np.ndarray]]) -
     return layout, sha256(blob)
 
 
+def profile_times(solution) -> np.ndarray:
+    """The solver's own steps, thinned when there are many and filled in when there are few."""
+    stored = np.asarray(solution["Time [s]"].entries)
+    if len(stored) < MIN_PROFILE_TIME_POINTS:
+        return protocol.dense_times(solution, MIN_PROFILE_TIME_POINTS)
+    return stored[sample(len(stored), MAX_PROFILE_TIME_POINTS)]
+
+
 def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
     run_dir.mkdir(parents=True, exist_ok=True)
-    time_all = np.asarray(solution["Time [s]"].entries)
-    keep = sample(len(time_all), MAX_PROFILE_TIME_POINTS)
-    coordinates = {"time_s": rounded(time_all[keep], 3)}
+    times = profile_times(solution)
+    coordinates = {"time_s": rounded(times, 3)}
     for key, variable in COORDINATES.items():
         entries = np.asarray(solution[variable].entries)
         first = entries[:, 0] if entries.ndim == 2 else entries[:, 0, 0]
@@ -137,18 +146,18 @@ def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
         if name in THERMAL_ONLY and not thermal:
             continue
         try:
-            entries = np.asarray(solution[name].entries)
+            values = np.asarray(solution[name](t=times))
         except KeyError:
             unavailable.append(name)
             continue
-        profile_arrays.append((name, domain, entries[:, keep].T if domain else entries[keep]))  # (time, x) or (time,)
+        profile_arrays.append((name, domain, values.T if domain else values))  # (time, x) or (time,)
     for name, radial, through in PARTICLE_VARIABLES:
         try:
-            entries = np.asarray(solution[name].entries)  # (r, x, time)
+            values = np.asarray(solution[name](t=times))  # (r, x, time)
         except KeyError:
             unavailable.append(name)
             continue
-        particle_arrays.append((name, [through, radial], entries[:, :, keep].transpose(2, 1, 0)))  # (time, x, r)
+        particle_arrays.append((name, [through, radial], values.transpose(2, 1, 0)))  # (time, x, r)
 
     files = {}
     for filename, arrays in (("profiles.f32", profile_arrays), ("particles.f32", particle_arrays)):
@@ -158,7 +167,7 @@ def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
         files[filename] = {"sha256": digest, "variables": layout}
     manifest = {
         "dtype": "float32", "byte_order": "little", "layout": "row-major, time first",
-        "time_points": int(len(keep)), "coordinates": coordinates, "files": files,
+        "time_points": int(len(times)), "coordinates": coordinates, "files": files,
         "unavailable": unavailable,
     }
     (run_dir / "manifest.json").write_bytes(dumps(manifest))
@@ -196,12 +205,10 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
             runs.append(entry)
             continue
         numerics = numerics or protocol.mesh_and_solver(sim)
-        t = np.asarray(solution["Time [s]"].entries)
-        capacity = np.asarray(solution["Discharge capacity [A.h]"].entries)
-        voltage = np.asarray(solution["Voltage [V]"].entries)
+        t, capacity, voltage, current = protocol.voltage_curve(solution)
         solutions[spec["id"]] = (t, capacity, voltage)
         # PyBaMM reports discharge energy only when asked to; integrate V*I here instead.
-        power = voltage * np.asarray(solution["Current [A]"].entries)
+        power = voltage * current
         energy = round(float(np.sum(np.diff(t) * (power[1:] + power[:-1]) / 2)) / 3600, 5)
         entry.update(
             status="ok", curve=curve(t, capacity, voltage),
