@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/0ank-3b0h-5px9-zm27",
     "short_id": "0ank3b",
@@ -13,77 +13,214 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
-    "negative_electrode_basis": "unknown",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
-    "year": 2000,
+    "datasheet_revision": "1.7",
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
+    "nominal_capacity": {
       "value": 4.2,
-      "unit": "Ah"
+      "typical_value": 4.2,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "cycle_life": {
-      "value": 800.0,
-      "unit": "count"
+    "minimum_capacity": {
+      "value": 4.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_energy": {
+      "value": 15.5,
+      "typical_value": 15.5,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "continuous_discharging_current": {
+    "nominal_continuous_charging_current": {
       "value": 4.2,
-      "unit": "A"
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 45.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "charging_time": {
+      "value": 1.5,
+      "unit": "h",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 10.0,
+      "typical_value": 10.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "dc_internal_resistance": {
+      "value": 16.0,
+      "typical_value": 16.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "conditions": {
+        "current": {
+          "value": 10,
+          "unit": "A"
+        },
+        "duration": {
+          "value": 1,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "specific_energy": {
+      "value": 230.0,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "energy_density": {
+      "value": 615.0,
+      "unit": "Wh/L",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "mass": {
-      "value": 0.07,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
-      "value": 4.2,
-      "unit": "A"
-    },
-    "height": {
-      "value": 0.07,
-      "unit": "m"
+      "value": 70.0,
+      "max_value": 70.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "diameter": {
-      "value": 0.021,
-      "unit": "m"
+      "value": 21.55,
+      "max_value": 21.55,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 70.15,
+      "max_value": 70.15,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -40,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "Molicel_INR-21700-P42A.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/Molicel_INR-21700-P42A.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "5447886544929d6a50387bb7e936f65f64d7e12870a9352d18a9ef360d38ec99"
+    "source_type": "datasheet",
+    "source_name": "Molicel (E-One Moli Energy), Product Data Sheet, Model INR-21700-P42A, version 1.7 (PDF of 2023-06-14)",
+    "source_file": "INR21700P42A_1.7_Product-Data-Sheet-of-INR-21700-P42A-80092.pdf",
+    "source_url": "https://www.molicel.com/wp-content/uploads/INR21700P42A_1.7_Product-Data-Sheet-of-INR-21700-P42A-80092.pdf",
+    "citation": "https://www.molicel.com/wp-content/uploads/INR21700P42A_1.7_Product-Data-Sheet-of-INR-21700-P42A-80092.pdf",
+    "retrieved_at": 1796769486,
+    "file_hash": "dca433d5bba5c3b10d157fc3ab22ddaaa1b9d4162de70c7d76a347d925fe4db5",
+    "comment": "Manufacturer's data sheet from Molicel's own website, one page. The negative electrode material is not from this document (notes)."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Datasheet Molicel__INR21700-P42A.html reports diameter=0.0217 m but existing value was kept.",
-    "Supplemented from datasheet Molicel__INR21700-P42A.html."
+    "Every property value is taken from Molicel's Product Data Sheet for the INR-21700-P42A, version 1.7, which has one page. It prints no issue date; the PDF was created on 2023-06-14.",
+    "nominal_capacity (4200 mAh) and nominal_energy (15.5 Wh) are the sheet's typical values and carry them as both value and typical_value. The minimum energy is 14.7 Wh.",
+    "Limits stated as maxima carry the maximum as both value and max_value: mass 70 g, diameter 21.55 mm, height 70.15 mm. The AC (1 kHz) and DC (10 A, 1 s) impedances are typical values.",
+    "nominal_continuous_charging_current and charging_time are the sheet's standard charge. maximum_continuous_discharging_current is its continuous discharge current of 45 A. The sheet states no maximum charge current; its charge curves are for 4.2 and 8.4 A. Marzook et al., J. Energy Storage 105 (2025) 114485 (https://doi.org/10.1016/j.est.2024.114485), Table 2, list 8.4 A as maximum charge current, which is not recorded because the sheet does not give it as a limit.",
+    "The sheet states no cycle life, only a curve to 500 cycles at 10 and 20 A discharge.",
+    "Electrode materials: the sheet names none. Khan et al., Sci. Data 12 (2025) 1506 (https://doi.org/10.1038/s41597-025-05725-y), Table 2, give a silicon-graphite negative electrode. The positive electrode is NMC in Khan et al. and 'NCA (M)' in Marzook et al.; the two differ, so positive_electrode_basis is not set.",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/Molicel_INR-21700-P42A.json). They gave the standard charge current of 4.2 A as the continuous discharging current. The cycle life of 800 and the year 2000 are in no source read and are not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each property value and the provenance checked against Molicel's Product Data Sheet for the INR-21700-P42A, version 1.7; negative electrode against Khan et al. (2025)."
   },
   "bibliography": {
     "subject_of": [

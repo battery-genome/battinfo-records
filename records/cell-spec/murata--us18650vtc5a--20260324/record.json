@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/gwpw-564f-yeax-058a",
     "short_id": "gwpw56",
@@ -13,37 +13,108 @@
     },
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
+    "positive_electrode_basis": "NCA",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R18650",
+    "datasheet_revision": "001",
     "rechargeable": true
   },
   "properties": {
     "nominal_capacity": {
       "value": 2.6,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "rated_capacity": {
+      "value": 2.5,
+      "unit": "Ah",
+      "value_basis": "Rated",
+      "raw": {
+        "page": 1
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 35.0,
+      "unit": "A",
+      "value_basis": "Nominal"
     },
     "mass": {
-      "value": 0.044899999999999995,
-      "unit": "kg"
+      "value": 44.9,
+      "typical_value": 44.9,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 18.5,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 65.2,
+      "max_value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
+    "source_name": "Murata Manufacturing Co., Ltd., Cylindrical Type Lithium Ion Secondary Battery US18650VTC5A, product datasheet, version 001 (PDF of 2025-03-10)",
     "source_file": "MURATA__US18650VTC5A.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "14bc22eca63ad8ab88379ccbbadad3f62c2a9075a4f8555ff23debbe727ea7a4"
+    "source_url": "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us18650vtc5a-product-datasheet.ashx?la=en&cvid=20250324010000000000",
+    "citation": "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us18650vtc5a-product-datasheet.ashx?la=en&cvid=20250324010000000000",
+    "retrieved_at": 1796769168,
+    "file_hash": "14bc22eca63ad8ab88379ccbbadad3f62c2a9075a4f8555ff23debbe727ea7a4",
+    "comment": "Manufacturer's datasheet from Murata's own website, one page, with typical values; the same file as earlier versions of this record. The maximum continuous discharge current and the electrode materials come from Murata's lineup table, https://www.murata.com/products/batteries/cylindrical (read on 2026-12-08)."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup."
+    "Values come from two Murata sources: the US18650VTC5A product datasheet, version 001 (one page), and the lineup table of cylindrical cells at https://www.murata.com/products/batteries/cylindrical, read on 2026-12-08.",
+    "rated_capacity is the datasheet's rated (minimum) capacity. Both capacities are for a 2.5 A CC-CV charge to 4.2 V for 2.5 h and a 0.2C (500 mA) discharge to 2.0 V at 23 °C. charging_voltage and discharging_cutoff_voltage are the limits of this measurement. The datasheet's discharge curves from 2.5 to 35 A end at 2.5 V or at a cell temperature of 80 °C.",
+    "maximum_continuous_discharging_current (35 A) is from the lineup table, which gives no temperature limit. The datasheet states no charge current limit.",
+    "Mass is the datasheet's typical value, carried as both value and typical_value. Diameter and height are maxima with tube and carry the maximum as both value and max_value.",
+    "Electrode materials follow the lineup table: NCA for the positive electrode, and graphite and SiO for the negative electrode (silicon-graphite).",
+    "Versions of this record published before this one were built from the same datasheet file and held only the nominal capacity, the nominal voltage and the mass; these values are unchanged."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each value and the provenance checked against Murata's US18650VTC5A datasheet (version 001) and lineup table."
   }
 }

@@ -1,9 +1,15 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/cmcy-cyp8-ajxx-27rg",
     "short_id": "cmcycy",
-    "identifier": "cell-spec:cmcy-cyp8-ajxx-27rg",
+    "identifier": [
+      "cell-spec:cmcy-cyp8-ajxx-27rg",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "LF280K-72174"
+      }
+    ],
     "name": "EVE Energy LF280K-72174",
     "model": "LF280K-72174",
     "manufacturer": {
@@ -14,77 +20,224 @@
     "cell_format": "prismatic",
     "chemistry": "Li-ion",
     "positive_electrode_basis": "LFP",
-    "negative_electrode_basis": "unknown",
+    "year": 2021,
+    "datasheet_revision": "B",
     "rechargeable": true
   },
   "properties": {
-    "rated_capacity": {
+    "nominal_capacity": {
       "value": 280.0,
-      "unit": "Ah"
-    },
-    "cycle_life": {
-      "value": 2500.0,
-      "unit": "count"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "nominal_voltage": {
       "value": 3.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "charging_voltage": {
       "value": 3.65,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.5,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
-    "continuous_discharging_current": {
+    "nominal_continuous_charging_current": {
       "value": 140.0,
-      "unit": "A"
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 280.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 560.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 30,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 140.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 280.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 560.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 30,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 0.25,
+      "max_value": 0.25,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
     },
     "mass": {
-      "value": 5.42,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
-      "value": 140.0,
-      "unit": "A"
-    },
-    "thickness": {
-      "value": 0.072,
-      "unit": "m"
+      "value": 5420.0,
+      "min_value": 5120.0,
+      "max_value": 5720.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
     },
     "width": {
-      "value": 0.174,
-      "unit": "m"
+      "value": 173.7,
+      "min_value": 173.2,
+      "max_value": 174.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
     },
     "length": {
-      "value": 0.205,
-      "unit": "m"
+      "value": 207.5,
+      "min_value": 207.0,
+      "max_value": 208.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "thickness": {
+      "value": 72.0,
+      "min_value": 71.0,
+      "max_value": 73.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "cycle_life": {
+      "value": 6000,
+      "min_value": 6000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 6
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "EVE_Energy_LF280K-72174.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/EVE_Energy_LF280K-72174.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "7bef08913ef10021f3e3d796ae16dbf24bc710dfec6e2b58080ecce515948660"
+    "source_type": "datasheet",
+    "source_name": "EVE Power Co., Ltd. (EVE Energy), Product Specification, LFP Power Battery, model LF280K, 3.2V 280Ah, File No. LF280K-72174, version B, effective 2021-03-23",
+    "source_file": "LF280K-280Ah-Product-Specification-Version-B.pdf",
+    "source_url": null,
+    "retrieved_at": 1797358704,
+    "file_hash": "0c2ecae80b7461d4f263b5819e41ca89d2a059bdff175dd9cb0e7e1be332706d",
+    "comment": "Manufacturer's specification, identified by its file number, version and effective date, read from a third party's copy with the sha256 in file_hash. The cover names EVE Power Co., Ltd.; the scope names EVE Energy Co., Ltd. as the maker. The sign-off fields are blank. raw.page is the PDF page: PDF page 4 is the document's page 1, page 5 its page 2 and page 6 its page 3."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Mapped Height to thickness for non-cylindrical cell format.",
-    "Converted from CellInfoRepository BatteryTypeJson format."
+    "Every value is taken from EVE's Product Specification, File No. LF280K-72174, version B, effective 2021-03-23. raw.page is the PDF page. The document gives the model as LF280K; LF280K-72174 is its file number. name and model of this record are kept from earlier versions.",
+    "nominal_capacity is 280.0 Ah for standard charge and discharge at 25 ± 2 °C. The document states no separate minimum capacity; its rate test requires at least 100% of the nominal capacity at 0.5C and 98% at 1C. discharging_cutoff_voltage is the cut-off of the standard discharge; the capacity test at -20 °C discharges to 2.0 V and requires at least 70% of the nominal capacity (PDF page 6).",
+    "Currents are stated as C-rates; the ampere values use 1C = 280 A. nominal_continuous_charging_current and nominal_continuous_discharging_current are the standard charge (0.5C to 3.65 V, 0.05C cut-off) and standard discharge (0.5C to 2.5 V) at 25 ± 2 °C, sections 4.2 and 4.3. The maximum currents are 1C continuous and 2C for 30 s, each for charge and discharge. For these limits the document refers to separate continuous and pulse current tables, which it does not contain.",
+    "AC internal resistance is a maximum (0.25 mΩ at 1 kHz) and carries the maximum as both value and max_value. Mass (stated as 5.42 ± 0.3 kg), width (173.7 ± 0.5 mm), length and thickness carry their tolerance limits.",
+    "length is the document's total height including the terminals (207.5 ± 0.5 mm); the height of the body is 204.6 ± 0.5 mm. thickness is 72.0 ± 1.0 mm for one cell under 300 ± 20 kgf at 30 to 40% state of charge; the average of 200 cells is 72.0 ± 0.5 mm.",
+    "cycle_life is stated as at least 6000 cycles at 25 ± 2 °C and carries the minimum as both value and min_value. The test is 0.5C charge and 0.5C discharge to 2.5 V in a 300 kgf clamp, to 80% of the initial capacity. At 45 ± 2 °C the document states at least 2500 cycles (PDF page 7).",
+    "Storage temperature is -20 to 45 °C within one month and 0 to 35 °C within one year. Self-discharge is at most 3% per month at 25 ± 2 °C and 30 to 50% state of charge. The document names no negative electrode material, so negative_electrode_basis is not set.",
+    "Version A of the same file number, effective 2021-01-16, came first. It gives a mass of 5220 ± 200 g, a width of 173.6 ± 0.3 mm, a minimum capacity of 280 Ah and the 1C charge limit for 0 to 45 °C, and no pulse currents; the other values held here are the same in both. Version A describes terminals with an M6 thread, version B terminals for welded busbars (section 4.4). Version B gives a name change as the reason for the new version.",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/EVE_Energy_LF280K-72174.json). They gave the standard 140 A as the maximum discharging current, the 45 °C figure of 2500 as cycle life and the height of the body as length. Their mass of 5.42 kg agrees with version B."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each value and the provenance checked against EVE's Product Specification, File No. LF280K-72174, version B (2021-03-23)."
   }
 }

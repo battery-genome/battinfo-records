@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/v4jf-c81p-g67k-1pnx",
     "short_id": "v4jfc8",
@@ -14,80 +14,114 @@
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
     "positive_electrode_basis": "NCA",
-    "negative_electrode_basis": "unknown",
+    "negative_electrode_basis": "silicon-graphite",
     "size_code": "R21700",
+    "datasheet_revision": "001",
     "rechargeable": true
   },
   "properties": {
+    "nominal_capacity": {
+      "value": 4.1,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
     "rated_capacity": {
       "value": 4.0,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Rated",
+      "raw": {
+        "page": 1
+      }
     },
-    "cycle_life": {
-      "value": 500.0,
-      "unit": "count"
+    "rated_energy": {
+      "value": 14.4,
+      "unit": "Wh",
+      "value_basis": "Rated"
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "discharging_cutoff_voltage": {
       "value": 2.0,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "continuous_discharging_current": {
-      "value": 0.8,
-      "unit": "A"
+    "maximum_continuous_discharging_current": {
+      "value": 40.0,
+      "unit": "A",
+      "value_basis": "Nominal"
     },
     "mass": {
-      "value": 0.0727,
-      "unit": "kg"
-    },
-    "continuous_charging_current": {
-      "value": 3.0,
-      "unit": "A"
-    },
-    "height": {
-      "value": 0.07,
-      "unit": "m"
+      "value": 67.5,
+      "typical_value": 67.5,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "diameter": {
-      "value": 0.02155,
-      "unit": "m"
+      "value": 21.55,
+      "max_value": 21.55,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "nominal_capacity": {
-      "value": 4.1,
-      "unit": "Ah"
+    "height": {
+      "value": 70.0,
+      "max_value": 70.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
-    "source_type": "catalog",
-    "source_file": "Murata_US21700VTC6A.json",
-    "source_url": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "comment": "Source file in CellInfoRepository: https://github.com/phdechent/CellInfoRepository/blob/e3bb6f5cf5855f5abc66961cecccbb39f4ece494/BatteryTypeJson/Murata_US21700VTC6A.json",
-    "retrieved_at": 1774380439,
-    "citation": "https://github.com/TUMFTM/TruckBatteryDesign/raw/main/Step1_cell_selection/inputs/CellDatabase_v6.xlsx",
-    "file_hash": "5a779311c7cbc17486f5fb43e24cc051b1b540eed24a2d0105eac60435285e8a"
+    "source_type": "datasheet",
+    "source_name": "Murata Manufacturing Co., Ltd., Cylindrical Type Lithium Ion Secondary Battery US21700VTC6A, product datasheet, version 001 (PDF of 2025-03-10)",
+    "source_file": "us21700vtc6a-product-datasheet.pdf",
+    "source_url": "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us21700vtc6a-product-datasheet.ashx?la=en&cvid=20250324010000000000",
+    "citation": "https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/datasheet/us21700vtc6a-product-datasheet.ashx?la=en&cvid=20250324010000000000",
+    "retrieved_at": 1796769164,
+    "file_hash": "91efca65f107ca4aed6b9dac2043d4ed109ea74c437aed527dcda8a54feb03b2",
+    "comment": "Manufacturer's datasheet from Murata's own website, one page, with typical values. The maximum continuous discharge current and the electrode materials come from Murata's lineup table, https://www.murata.com/products/batteries/cylindrical (read on 2026-12-08), and the watt-hour rating from Murata's UN 38.3 test summary for this model, https://www.murata.com/-/media/webrenewal/products/batteries/cylindrical/pdf/us21700vtc6a.ashx?la=en&cvid=20220830075206000000."
   },
   "notes": [
-    "Mapped UpperVoltageLimit to charging_voltage.",
-    "Mapped LowerVoltageLimit to discharging_cutoff_voltage.",
-    "Mapped MaximumContinuousDischargingCurrent to continuous_discharging_current.",
-    "Skipped duplicate mapping for MaximumContinuousDischargingCurrent -> continuous_discharging_current.",
-    "Mapped MaximumContinuousChargingCurrent to continuous_charging_current.",
-    "Skipped duplicate mapping for MaximumContinuousChargingCurrent -> continuous_charging_current.",
-    "Converted from CellInfoRepository BatteryTypeJson format.",
-    "Datasheet MURATA__US21700VTC6A.pdf reports mass=0.0675 kg but existing value was kept.",
-    "Supplemented from datasheet MURATA__US21700VTC6A.pdf."
+    "Values come from three Murata sources: the US21700VTC6A product datasheet, version 001 (one page); the lineup table of cylindrical cells at https://www.murata.com/products/batteries/cylindrical, read on 2026-12-08; and the UN 38.3 test summary of the US21700VTC6A (test report QA-9136 of 2019-10-28).",
+    "rated_capacity is the datasheet's rated (minimum) capacity. Both capacities are for a 4.0 A CC-CV charge to 4.2 V for 2.5 h and a 0.2C (800 mA) discharge to 2.0 V at 23 °C. charging_voltage and discharging_cutoff_voltage are the limits of this measurement. The datasheet sets a 2.5 V cut-off for its discharge curves from 4 to 40 A; the plotted 30 and 40 A curves stop earlier, at about 2.6 and 3.0 V, with the cell near 90 °C.",
+    "maximum_continuous_discharging_current (40 A) is from the lineup table, which gives no temperature limit.",
+    "Mass is the datasheet's typical value, carried as both value and typical_value; the test summary gives 67.5 ± 1.5 g. Diameter and height are maxima with tube and carry the maximum as both value and max_value. rated_energy is the test summary's watt-hour rating.",
+    "The datasheet states no charge current limit. Marzook et al., J. Energy Storage 105 (2025) 114485 (https://doi.org/10.1016/j.est.2024.114485), Table 2, list 4.5 A as standard and 9.0 A as maximum charge current from a datasheet that was not available here; they are not recorded.",
+    "Electrode materials follow the lineup table: NCA for the positive electrode, and graphite and SiO for the negative electrode (silicon-graphite).",
+    "Versions of this record published before this one took their values from the TUM FTM CellDatabase_v6 catalogue via CellInfoRepository (BatteryTypeJson/Murata_US21700VTC6A.json). They gave the 0.8 A of the capacity measurement as the continuous discharging current and a mass of 72.7 g. The continuous charging current of 3.0 A and the cycle life of 500 are in no source read and are not carried over."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-15",
+    "note": "Each value and the provenance checked against Murata's US21700VTC6A datasheet (version 001), lineup table and UN 38.3 test summary."
   },
   "bibliography": {
     "subject_of": [
