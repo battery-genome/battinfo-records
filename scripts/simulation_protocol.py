@@ -28,6 +28,7 @@ DEFAULT_MODEL = "DFN"
 MODELS = {"SPM": "SPM", "SPME": "SPMe", "DFN": "DFN", "P2D": "DFN"}
 CONSTANT_CURRENT_TOLERANCE = 0.02  # relative spread below which a measured current counts as constant
 MAX_REPLAY_POINTS = 5000  # a measured current profile is resampled to at most this many points
+DENSE_POINTS = 4000  # even time points a solution is evaluated at, besides the solver's own steps
 TIME_LIMIT_FACTOR = 5  # a constant-current run stops at the cut-off, or after five times its nominal duration
 MESH_DOMAINS = ("x_n", "x_s", "x_p", "r_n", "r_p")
 # Top-level keys a BPX file may carry that are not model parameters. bpx 1.1 refuses both.
@@ -182,6 +183,23 @@ def solve(raw: bytes, spec: dict, model: str, options: dict, thermal: bool, lowe
     return sim, sim.solve()
 
 
+def dense_times(solution, points: int = DENSE_POINTS) -> np.ndarray:
+    """The solver's own time steps together with an even grid.
+
+    The solver takes long steps where the solution is smooth, hours apart for an SPM at a low rate.
+    A straight line between two such steps is far from the solution, so results are evaluated here.
+    """
+    stored = np.asarray(solution["Time [s]"].entries, dtype=float)
+    return np.union1d(stored, np.linspace(stored[0], stored[-1], points))
+
+
+def voltage_curve(solution) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
+    """(time, discharge capacity, voltage, current) of a run, on the dense times."""
+    t = dense_times(solution)
+    names = ("Discharge capacity [A.h]", "Voltage [V]", "Current [A]")
+    return t, *(np.asarray(solution[name](t=t), dtype=float) for name in names)
+
+
 def mesh_and_solver(sim) -> dict:
     points = {getattr(k, "name", str(k)): int(v) for k, v in (getattr(sim, "var_pts", None) or {}).items()}
     return {
@@ -193,7 +211,10 @@ def mesh_and_solver(sim) -> dict:
 
 
 def agreement(case: dict, t_sim, voltage_sim, capacity_sim) -> dict:
-    """Voltage difference over the time both curves cover, and the capacity difference at the end."""
+    """Voltage difference over the time both curves cover, and the capacity difference at the end.
+
+    The simulated curve is read with straight lines between its points, so pass it on dense times.
+    """
     t, voltage = case["t"], case["voltage"]
     covered = t <= t_sim[-1]
     if covered.sum() < 2:

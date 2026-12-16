@@ -55,9 +55,11 @@ import pybamm  # noqa: E402
 import simulation_protocol as protocol  # noqa: E402
 from simulation_files import PREFIX, Bucket, dumps, fetch, find_records, sha256  # noqa: E402
 
-GENERATOR_VERSION = 3  # 2: one standard protocol for every file, no temperature grid, measured replays;
-# 3: no 24 h limit on a discharge, measured current read with either sign
+GENERATOR_VERSION = 4  # 2: one standard protocol for every file, no temperature grid, measured replays;
+# 3: no 24 h limit on a discharge, measured current read with either sign;
+# 4: curves, energy and agreement on dense times, not on the solver's own steps; curve points where the line needs them
 CURVE_POINTS = 200
+MIN_PROFILE_TIME_POINTS = 200  # a solution with fewer steps gets even time points in between
 MAX_PROFILE_TIME_POINTS = 1000
 
 # Through-cell profiles and scalars, (PyBaMM variable, coordinate). Temperature only for thermal runs.
@@ -96,8 +98,26 @@ def split_unit(name: str) -> tuple[str, str]:
     return (match.group(1), match.group(2)) if match else (name, "")
 
 
-def curve(t, capacity, voltage) -> dict:
-    idx = sample(len(t))
+def sample_by_shape(t, capacity, voltage, points: int = CURVE_POINTS) -> np.ndarray:
+    """Indices of at most ``points`` samples whose straight lines follow the solution closely.
+
+    Starts with both ends and keeps adding the sample that the lines miss most. Even steps in time leave a
+    few points for the voltage drop at the end of a discharge, where the lines then miss the solution by up
+    to hundreds of millivolts.
+    """
+    t = np.asarray(t, dtype=float)
+    scaled = [np.asarray(values, dtype=float) / (np.ptp(values) or 1.0) for values in (capacity, voltage)]
+    keep = np.array([0, len(t) - 1])
+    while len(keep) < min(points, len(t)):
+        miss = np.max([np.abs(np.interp(t, t[keep], values[keep]) - values) for values in scaled], axis=0)
+        worst = int(np.argmax(miss))
+        if miss[worst] < 1e-6:
+            break
+        keep = np.sort(np.append(keep, worst))
+    return np.unique(keep)
+
+
+def curve(t, capacity, voltage, idx: np.ndarray) -> dict:
     return {
         "time_s": rounded(np.asarray(t)[idx], 1),
         "capacity_Ah": rounded(np.asarray(capacity)[idx], 6),
@@ -122,11 +142,31 @@ def write_arrays(path: Path, arrays: list[tuple[str, str | list, np.ndarray]]) -
     return layout, sha256(blob)
 
 
+def profile_times(solution) -> tuple[np.ndarray, np.ndarray | None]:
+    """The times of the profiles, and the solver steps they are, or None when they lie between steps too.
+
+    They are the solver's own steps, thinned when there are many and filled in when there are few.
+    """
+    stored = np.asarray(solution["Time [s]"].entries)
+    if len(stored) < MIN_PROFILE_TIME_POINTS:
+        return protocol.dense_times(solution, MIN_PROFILE_TIME_POINTS), None
+    keep = sample(len(stored), MAX_PROFILE_TIME_POINTS)
+    return stored[keep], keep
+
+
+def values_at(variable, times: np.ndarray, steps: np.ndarray | None) -> np.ndarray:
+    """A variable at the profile times, time last.
+
+    At the solver's own steps the stored values are read. PyBaMM, called with exactly those times, returns its
+    plotting array instead, which has extra nodes at the edges of the domain.
+    """
+    return np.asarray(variable(t=times) if steps is None else variable.entries[..., steps])
+
+
 def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
     run_dir.mkdir(parents=True, exist_ok=True)
-    time_all = np.asarray(solution["Time [s]"].entries)
-    keep = sample(len(time_all), MAX_PROFILE_TIME_POINTS)
-    coordinates = {"time_s": rounded(time_all[keep], 3)}
+    times, steps = profile_times(solution)
+    coordinates = {"time_s": rounded(times, 3)}
     for key, variable in COORDINATES.items():
         entries = np.asarray(solution[variable].entries)
         first = entries[:, 0] if entries.ndim == 2 else entries[:, 0, 0]
@@ -137,18 +177,24 @@ def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
         if name in THERMAL_ONLY and not thermal:
             continue
         try:
-            entries = np.asarray(solution[name].entries)
+            values = values_at(solution[name], times, steps)
         except KeyError:
             unavailable.append(name)
             continue
-        profile_arrays.append((name, domain, entries[:, keep].T if domain else entries[keep]))  # (time, x) or (time,)
+        profile_arrays.append((name, domain, values.T if domain else values))  # (time, x) or (time,)
     for name, radial, through in PARTICLE_VARIABLES:
         try:
-            entries = np.asarray(solution[name].entries)  # (r, x, time)
+            values = values_at(solution[name], times, steps)  # (r, x, time)
         except KeyError:
             unavailable.append(name)
             continue
-        particle_arrays.append((name, [through, radial], entries[:, :, keep].transpose(2, 1, 0)))  # (time, x, r)
+        particle_arrays.append((name, [through, radial], values.transpose(2, 1, 0)))  # (time, x, r)
+
+    for name, domain, array in profile_arrays + particle_arrays:
+        axes = [domain] if isinstance(domain, str) else domain or []
+        expected = (len(times), *(len(coordinates[f"{axis}_m"]) for axis in axes))
+        if array.shape != expected:
+            raise ValueError(f"{name} has the shape {array.shape}, and its coordinates have {expected}")
 
     files = {}
     for filename, arrays in (("profiles.f32", profile_arrays), ("particles.f32", particle_arrays)):
@@ -158,7 +204,7 @@ def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
         files[filename] = {"sha256": digest, "variables": layout}
     manifest = {
         "dtype": "float32", "byte_order": "little", "layout": "row-major, time first",
-        "time_points": int(len(keep)), "coordinates": coordinates, "files": files,
+        "time_points": int(len(times)), "coordinates": coordinates, "files": files,
         "unavailable": unavailable,
     }
     (run_dir / "manifest.json").write_bytes(dumps(manifest))
@@ -196,15 +242,13 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
             runs.append(entry)
             continue
         numerics = numerics or protocol.mesh_and_solver(sim)
-        t = np.asarray(solution["Time [s]"].entries)
-        capacity = np.asarray(solution["Discharge capacity [A.h]"].entries)
-        voltage = np.asarray(solution["Voltage [V]"].entries)
+        t, capacity, voltage, current = protocol.voltage_curve(solution)
         solutions[spec["id"]] = (t, capacity, voltage)
         # PyBaMM reports discharge energy only when asked to; integrate V*I here instead.
-        power = voltage * np.asarray(solution["Current [A]"].entries)
+        power = voltage * current
         energy = round(float(np.sum(np.diff(t) * (power[1:] + power[:-1]) / 2)) / 3600, 5)
         entry.update(
-            status="ok", curve=curve(t, capacity, voltage),
+            status="ok", curve=curve(t, capacity, voltage, sample_by_shape(t, capacity, voltage)),
             end={"capacity_Ah": round(float(capacity[-1]), 6), "energy_Wh": energy,
                  "duration_s": round(float(t[-1]), 1), "voltage_V": round(float(voltage[-1]), 5)},
         )
@@ -225,7 +269,7 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
         item = {"key": case["key"], "run": spec["id"], "constant_current": case["constant"],
                 "current_A": round(case["current_A"], 6) if case["current_A"] else None,
                 "current_sign_reversed": case["reversed_sign"],
-                "temperature_C": ambient_c, "curve": curve(case["t"], case["capacity"], case["voltage"])}
+                "temperature_C": ambient_c, "curve": curve(case["t"], case["capacity"], case["voltage"], sample(len(case["t"])))}
         if spec["id"] in solutions:
             t, capacity, voltage = solutions[spec["id"]]
             item["agreement"] = protocol.agreement(case, t, voltage, capacity)

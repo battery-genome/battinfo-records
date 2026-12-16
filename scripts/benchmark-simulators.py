@@ -32,7 +32,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from simulation_files import PREFIX, USER_AGENT, Bucket, dumps, fetch, find_records, sha256  # noqa: E402
 
-BENCHMARK_VERSION = 1
+BENCHMARK_VERSION = 2  # 2: agreement on dense times, not on the solver's own steps
 RUNNER = Path(__file__).resolve().parent / "benchmark_runner.py"
 DEFAULT_PINNED = os.environ.get("PYBAMM_VERSION", "26.10.1.1")
 
