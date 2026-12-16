@@ -144,20 +144,31 @@ def run_battmo(rev: str, label: str, julia: str, python: str, files_json: Path, 
     return {**entry, "status": "ran", **json.loads(out.read_text(encoding="utf-8"))}
 
 
-def publish(key: str, body: bytes, partial: bool) -> None:
-    """Write the benchmark to the bucket and, unless it covers only some files, make it current."""
+def without_result(benchmark: dict) -> list[str]:
+    """The simulators of a benchmark of which no version ran."""
+    rows = {"PyBaMM": benchmark["versions"], **{s["name"]: s["versions"] for s in benchmark["simulators"].values()}}
+    return [name for name, versions in rows.items() if versions and not any(v["status"] == "ran" for v in versions)]
+
+
+def publish(key: str, body: bytes, partial: bool) -> int:
+    """Write the benchmark to the bucket and make it current, unless it covers only some files or a simulator gave
+    no result. The exit code is 1 in the second case."""
     bucket = Bucket()
     if bucket.exists(key):
         raise SystemExit(f"{key} already exists; use another --stamp")
     bucket.put(key, body)
     if partial:
         print(f"{PREFIX}/latest.json not moved: --only selects some records")
-        return
+        return 0
+    if lost := without_result(json.loads(body)):
+        print(f"{PREFIX}/latest.json not moved: no result from {', '.join(lost)}")
+        return 1
     _, current = bucket.current_index()
     stamp = key.rsplit("/", 1)[-1].removesuffix(".json")
     index = {**(current or {"generated": stamp, "run_sets": []}),
              "benchmark": {"key": key, "sha256": sha256(body), "generated": stamp}}
     bucket.publish_index(f"{PREFIX}/indexes/{stamp}-benchmark.json", index)
+    return 0
 
 
 def main() -> int:
@@ -184,8 +195,7 @@ def main() -> int:
         stamp = benchmark.get("generated", "")
         if not STAMP.fullmatch(stamp) or args.publish.name != f"{stamp}.json":
             raise SystemExit(f"{args.publish} is not a benchmark file named after its stamp")
-        publish(f"{PREFIX}/benchmark/{stamp}.json", body, bool(benchmark.get("only")))
-        return 0
+        return publish(f"{PREFIX}/benchmark/{stamp}.json", body, bool(benchmark.get("only")))
 
     if not args.out:
         parser.error("--out is needed unless --publish is given")
@@ -245,7 +255,7 @@ def main() -> int:
     print(f"wrote {key} under {out_root}", flush=True)
 
     if args.upload:
-        publish(key, body, bool(args.only))
+        return publish(key, body, bool(args.only))
     return 0
 
 

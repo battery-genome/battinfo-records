@@ -14,7 +14,7 @@ Two differences in how the codes end a run are evened out here, both within one 
   curve and the capacity are extended to the cut-off along a parabola through the last three points
   (a line through the last two if the parabola doesn't reach it), never by more than that one step
   (``cutoff_extrapolated_s`` says by how much). On the benchmark files this puts BattMo's capacity
-  within 0.05 % of PyBaMM's, where without it BattMo reads up to one step (0.33 %) low.
+  within 0.3 % of PyBaMM's, and within 0.15 % in all but one case. Without it BattMo reads up to one step (0.33 %) low.
 - BattMo follows a measured current profile at constant voltage once it reaches the cut-off, where
   PyBaMM stops. The curve is cut where it first reaches the cut-off.
 
@@ -98,7 +98,8 @@ def case_result(case: dict, got: dict, cutoff: float, max_steps: int, measured: 
         entry["cutoff_extrapolated_s"] = round(extra, 2)
     measured_case = measured.get(case["case"] or "")
     if measured_case is not None:
-        entry["agreement"] = protocol.agreement(measured_case, t, voltage, capacity)
+        start = protocol.first_step_end(case, measured_case)
+        entry["agreement"] = protocol.agreement(measured_case, t, voltage, capacity, start)
     return entry
 
 

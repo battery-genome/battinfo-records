@@ -50,8 +50,8 @@ NON_PARAMETER_KEYS = ("Metadata", "@context")
 MESH_POINTS = 20  # finite volumes in every domain in the benchmark (PyBaMM's default)
 STEPS_PER_DISCHARGE = 300  # the benchmark's time step is the run's nominal duration over this
 # PyBaMM's solver in the benchmark. At its default rtol (1e-4) IDA's error test cuts backward Euler
-# to 1.6 to 2.7 times the common steps; at 1e-3 to 1.0 to 1.4 times, with capacities unchanged to
-# five digits on the benchmark files (at 1e-2 they move by up to 0.3 %).
+# to 1.4 to 2.7 times the common steps; at 1e-3 to 1.1 to 1.5 times, with capacities within 0.006 %
+# on the benchmark files (at 1e-2 they move by up to 0.3 %).
 SOLVER_RTOL = 1e-3
 SOLVER_ATOL = 1e-6
 
@@ -298,13 +298,19 @@ def mesh_and_solver(sim) -> dict:
     }
 
 
-def agreement(case: dict, t_sim, voltage_sim, capacity_sim) -> dict:
-    """Voltage difference over the time both curves cover, and the capacity difference at the end.
+def first_step_end(spec: dict, case: dict) -> float:
+    """When the benchmark's first time step of a replay ends. Before that, the simulators do not state the same voltage:
+    the first point is the cell under load in PyBaMM and at rest in BattMo.jl."""
+    return time_step(spec) or float(case["t"][1])
+
+
+def agreement(case: dict, t_sim, voltage_sim, capacity_sim, start: float = 0.0) -> dict:
+    """Voltage difference from ``start`` over the time both curves cover, and the capacity difference at the end.
 
     The simulated curve is read with straight lines between its points, so pass it on dense times.
     """
     t, voltage = case["t"], case["voltage"]
-    covered = t <= t_sim[-1]
+    covered = (t >= start) & (t <= t_sim[-1])
     if covered.sum() < 2:
         return {"compared_points": int(covered.sum())}
     difference = np.interp(t[covered], t_sim, voltage_sim) - voltage[covered]

@@ -38,11 +38,11 @@ jobs:
   run:
     runs-on: ubuntu-latest
     # PyBaMM took 17 to 19 minutes for eight files; BattMo.jl adds its install (cached after the
-    # first run) and one to three minutes of compiling per file given as function strings.
-    timeout-minutes: 180
+    # first run) and one to seven minutes of compiling per file given as function strings.
+    timeout-minutes: 240
     env:
       PYBAMM_VERSION: "26.10.1.1"
-      # BattMo.jl main with BPX support (BattMoTeam/BattMo.jl#171), not yet in a release
+      # The BattMo.jl commit that added BPX (BattMoTeam/BattMo.jl#171); releases have it from v0.2.10
       BATTMO_REV: "a70890891b1708d13d0caf57b858bc0444a8e0ff"
     outputs:
       stamp: ${{ steps.stamp.outputs.stamp }}
@@ -98,6 +98,8 @@ jobs:
 
       - name: Install uv
         uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6.8.0
+        with:
+          enable-cache: false # the run job, which executes third-party code, writes the same cache
 
       - name: Fetch the benchmark file
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v8.0.2

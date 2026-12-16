@@ -64,7 +64,7 @@ def run_cases(protocol, raw: bytes, bpx: dict, model: str, options: dict, therma
                  "runs_s": [round(x, 4) for x in times], "capacity_Ah": round(float(capacity[-1]), 6),
                  "steps": protocol.solver_steps(solution)}
         if case is not None:
-            entry["agreement"] = protocol.agreement(case, t, voltage, capacity)
+            entry["agreement"] = protocol.agreement(case, t, voltage, capacity, protocol.first_step_end(spec, case))
         outcome[spec["id"]] = entry
         print(f"  {spec['id']}{'' if thermal else ' (isothermal)'}: {entry['median_s']:.3f} s, "
               f"{entry['capacity_Ah']:.4f} Ah", flush=True)
