@@ -7,6 +7,7 @@ The tests need PyBaMM with bpx, as the scripts do:
 from __future__ import annotations
 
 import importlib.util
+import json
 import sys
 from pathlib import Path
 
@@ -136,3 +137,18 @@ def test_short_and_constant_curves(n) -> None:
     t = np.arange(n, dtype=float)
     idx = simulate.sample_by_shape(t, np.zeros(n), np.ones(n))
     assert list(idx) == ([0] if n == 1 else [0, n - 1])
+
+
+def test_the_run_summary_uses_those_points(monkeypatch, tmp_path) -> None:
+    monkeypatch.setattr(simulate, "sample_by_shape", lambda t, *_values: np.array([0, len(t) // 2, len(t) - 1]))
+    monkeypatch.setattr(protocol, "STANDARD_C_RATES", (1.0,))
+    export = importlib.util.spec_from_file_location("export_pybamm_bpx", SCRIPTS / "export-pybamm-bpx.py")
+    module = importlib.util.module_from_spec(export)
+    export.loader.exec_module(module)
+    raw = json.dumps(module.export("Chen2020")[0]).encode("utf-8")
+    body = {"id": "https://example.org/set", "name": "Example", "parameters_sha256": "0" * 64}
+    dist = {"content_url": "https://example.org/set.json", "checksum": {"value": "0" * 64}}
+    simulate.simulate_file("example", body, dist, raw, tmp_path)
+    (run,) = json.loads(next(tmp_path.rglob("summary.json")).read_text(encoding="utf-8"))["runs"]
+    assert run["status"] == "ok"
+    assert len(run["curve"]["voltage_V"]) == 3
