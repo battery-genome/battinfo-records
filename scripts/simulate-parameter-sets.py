@@ -53,6 +53,7 @@ import numpy as np  # noqa: E402
 import pybamm  # noqa: E402
 
 import simulation_protocol as protocol  # noqa: E402
+from benchmark_runner import first_line  # noqa: E402
 from simulation_files import PREFIX, Bucket, dumps, fetch, find_records, sha256  # noqa: E402
 
 GENERATOR_VERSION = 5  # 2: one standard protocol for every file, no temperature grid, measured replays;
@@ -232,7 +233,7 @@ def other_models(raw: bytes, specs: list[dict], cases: dict[str, dict], model: s
                 t, capacity, voltage, _ = protocol.voltage_curve(solution)
                 result = protocol.agreement(case, t, voltage, capacity)
             except Exception as exc:  # noqa: BLE001 - a model that does not run is a result
-                result = {"error": f"{type(exc).__name__}: {str(exc).splitlines()[0][:300]}"}
+                result = {"error": first_line(exc)}
             results.setdefault(spec["id"], {})[name] = result
             print(f"  {spec['id']} with {name}: {result.get('rmse_mV', result.get('error'))}")
     return results
@@ -264,7 +265,7 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
         try:
             sim, solution = protocol.solve(raw, spec, model, options, thermal, lower, case)
         except Exception as exc:  # noqa: BLE001 - a failed run is a result, not a crash
-            entry.update(status="failed", error=f"{type(exc).__name__}: {str(exc).splitlines()[0][:300]}")
+            entry.update(status="failed", error=first_line(exc))
             print(f"  {spec['id']}: failed ({entry['error']})")
             runs.append(entry)
             continue

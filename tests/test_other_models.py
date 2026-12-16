@@ -65,11 +65,27 @@ def test_the_other_models_agree_like_the_files_own(summary) -> None:
         assert result["compared_points"] == item["agreement"]["compared_points"]
 
 
-def test_a_model_that_does_not_run_says_why(monkeypatch) -> None:
+def test_only_the_model_differs_from_the_files_own_run(monkeypatch) -> None:
+    calls = []
+
+    def solve(*args):
+        calls.append(args)
+        raise ValueError
+
+    monkeypatch.setattr(protocol, "solve", solve)
+    spec, case, options = {"id": "measured_1c", "kind": "measured_replay", "case": "1C"}, {"key": "1C"}, {"a": "b"}
+    simulate.other_models(b"file", [spec], {"1C": case}, "DFN", options, True, 2.5)
+    assert calls == [(b"file", spec, model, options, True, 2.5, case) for model in ("SPM", "SPMe")]
+
+
+@pytest.mark.parametrize(
+    ("message", "error"), [("no such model\nsecond line", "ValueError: no such model"), ("", "ValueError: ")]
+)
+def test_a_model_that_does_not_run_says_why(monkeypatch, message, error) -> None:
     def fail(*_args, **_kwargs):
-        raise ValueError("no such model\nsecond line")
+        raise ValueError(message)
 
     monkeypatch.setattr(protocol, "solve", fail)
     specs = [{"id": "measured_1c", "kind": "measured_replay", "case": "1C"}, {"id": "standard_1C", "kind": "standard"}]
     results = simulate.other_models(b"", specs, {"1C": {}}, "DFN", {}, False, 2.5)
-    assert results == {"measured_1c": {m: {"error": "ValueError: no such model"} for m in ("SPM", "SPMe")}}
+    assert results == {"measured_1c": {m: {"error": error} for m in ("SPM", "SPMe")}}
