@@ -66,16 +66,73 @@ def test_voltage_curve_keeps_the_solver_steps_and_the_end(spm):
     assert len(t) == len(q) == len(v) == len(current)
 
 
-def test_profiles_have_enough_time_points(spm, tmp_path):
-    assert len(spm["Time [s]"].entries) < simulate.MIN_PROFILE_TIME_POINTS
-    manifest = simulate.write_profiles(spm, tmp_path, thermal=False)
-    assert manifest["time_points"] >= simulate.MIN_PROFILE_TIME_POINTS
-    for entry in manifest["files"]["profiles.f32"]["variables"] + manifest["files"]["particles.f32"]["variables"]:
-        assert entry["shape"][0] == manifest["time_points"]
+@pytest.fixture(scope="module")
+def fine():
+    """A run that stores more steps than the profiles need, so the profiles are its own steps."""
+    return discharge("SPM", period="5 minutes")
 
 
-def test_profiles_of_a_finely_stored_run_are_its_own_steps(tmp_path):
-    solution = discharge("SPM", period="5 minutes")
-    stored = np.asarray(solution["Time [s]"].entries)
-    assert len(stored) >= simulate.MIN_PROFILE_TIME_POINTS
-    assert np.array_equal(simulate.profile_times(solution), stored[simulate.sample(len(stored), simulate.MAX_PROFILE_TIME_POINTS)])
+def test_profiles_have_enough_time_points(spm, fine) -> None:
+    assert len(spm["Time [s]"].entries) < simulate.MIN_PROFILE_TIME_POINTS <= len(fine["Time [s]"].entries)
+    filled, steps = simulate.profile_times(spm)
+    assert len(filled) >= simulate.MIN_PROFILE_TIME_POINTS
+    assert steps is None
+    own, steps = simulate.profile_times(fine)
+    assert np.array_equal(own, np.asarray(fine["Time [s]"].entries)[steps])
+
+
+@pytest.mark.parametrize("run", ["spm", "fine"])
+def test_profiles_have_the_shape_and_the_values_of_the_solution(run, request, tmp_path) -> None:
+    solution = request.getfixturevalue(run)
+    manifest = simulate.write_profiles(solution, tmp_path, thermal=False)
+    lengths = {key.removesuffix("_m"): len(values) for key, values in manifest["coordinates"].items()}
+    for filename, entry in manifest["files"].items():
+        data = np.fromfile(tmp_path / filename, dtype="<f4")
+        for variable in entry["variables"]:
+            axes = variable["domain"] if isinstance(variable["domain"], list) else [variable["domain"]] if variable["domain"] else []
+            assert variable["shape"] == [manifest["time_points"], *(lengths[axis] for axis in axes)], variable["name"]
+            array = data[variable["offset_bytes"] // 4:][:variable["length"]].reshape(variable["shape"])
+            stored = np.asarray(solution[variable["name"]].entries).T      # time first; particles as (time, x, r)
+            assert np.allclose(array[0], stored[0], rtol=1e-5), variable["name"]
+            assert np.allclose(array[-1], stored[-1], rtol=1e-5), variable["name"]
+
+
+def test_a_profile_of_another_shape_is_refused(fine, tmp_path, monkeypatch) -> None:
+    monkeypatch.setattr(simulate, "values_at", lambda variable, times, _steps: np.asarray(variable(t=times)))
+    with pytest.raises(ValueError, match="its coordinates have"):
+        simulate.write_profiles(fine, tmp_path, thermal=False)
+
+
+@pytest.mark.parametrize("model", ["SPM", "DFN"])
+def test_the_drawn_curve_follows_the_solution(model) -> None:
+    t, capacity, voltage, _ = protocol.voltage_curve(discharge(model))
+    drawn = simulate.curve(t, capacity, voltage, simulate.sample_by_shape(t, capacity, voltage))
+    assert 100 < len(drawn["time_s"]) <= simulate.CURVE_POINTS
+    assert (drawn["capacity_Ah"][0], drawn["voltage_V"][-1]) == (round(capacity[0], 6), round(voltage[-1], 5))
+    assert np.abs(np.interp(capacity, drawn["capacity_Ah"], drawn["voltage_V"]) - voltage).max() < 0.002
+
+
+def test_a_sharp_drop_keeps_its_points() -> None:
+    """Half of the voltage range lies in the last thousandth of the capacity."""
+    t = np.linspace(0, 1, 4001)
+    voltage = 4 - 0.5 * t - 0.5 * np.clip((t - 0.999) / 0.001, 0, 1)
+    idx = simulate.sample_by_shape(t, t, voltage)
+    assert np.abs(np.interp(t, t[idx], voltage[idx]) - voltage).max() < 1e-5
+    even = simulate.sample(len(t))
+    assert np.abs(np.interp(t, t[even], voltage[even]) - voltage).max() > 0.1
+
+
+def test_a_current_that_changes_sign_is_followed() -> None:
+    t = np.linspace(0, 100, 4001)
+    capacity, voltage = np.sin(t / 8), 3.7 + 0.2 * np.sin(t / 8 + 0.4)
+    idx = simulate.sample_by_shape(t, capacity, voltage)
+    assert len(idx) <= simulate.CURVE_POINTS and np.all(np.diff(idx) > 0)
+    for values in (capacity, voltage):
+        assert np.abs(np.interp(t, t[idx], values[idx]) - values).max() < 0.002
+
+
+@pytest.mark.parametrize("n", [1, 2, 5])
+def test_short_and_constant_curves(n) -> None:
+    t = np.arange(n, dtype=float)
+    idx = simulate.sample_by_shape(t, np.zeros(n), np.ones(n))
+    assert list(idx) == ([0] if n == 1 else [0, n - 1])
