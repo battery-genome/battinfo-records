@@ -95,7 +95,7 @@ Example:
 
 ## Precomputed simulations
 
-Every parameter-set record whose BPX file passed its PyBaMM smoke run is simulated with one standard protocol (`scripts/simulation_protocol.py`): constant-current discharges at 0.05C, 0.1C, 0.2C, 0.5C, 1C and 2C of the file's nominal capacity, with the model, initial state, ambient temperature and cut-off voltage the file itself states. When the file carries measured data in its own `Validation` section, each measured discharge is also replayed with its own current and compared. Through-cell and particle profiles are stored for the standard runs.
+Every parameter-set record whose BPX file passed its PyBaMM smoke run is simulated with one standard protocol (`scripts/simulation_protocol.py`): constant-current discharges at 0.05C, 0.1C, 0.2C, 0.5C, 1C and 2C of the file's nominal capacity, with the model, initial state, ambient temperature and cut-off voltage the file itself states. When the file carries measured data in its own `Validation` section, each measured discharge is also replayed with its own current and compared, with the model the file names and with the other two. Through-cell and particle profiles are stored for the standard runs.
 
 - `scripts/simulate-parameter-sets.py` makes the runs. The `Simulations` workflow runs it on changes to `records/parameter-set/` or the scripts, weekly, and on demand.
 - `scripts/benchmark-simulators.py` applies the same protocol under each PyBaMM release line of the last 12 months, on one machine, and records whether each release reads each file, how long each case takes, and how the replays compare with the measured data. The `Simulator benchmark` workflow runs it weekly, on demand, and when the protocol changes.

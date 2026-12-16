@@ -55,9 +55,10 @@ import pybamm  # noqa: E402
 import simulation_protocol as protocol  # noqa: E402
 from simulation_files import PREFIX, Bucket, dumps, fetch, find_records, sha256  # noqa: E402
 
-GENERATOR_VERSION = 4  # 2: one standard protocol for every file, no temperature grid, measured replays;
+GENERATOR_VERSION = 5  # 2: one standard protocol for every file, no temperature grid, measured replays;
 # 3: no 24 h limit on a discharge, measured current read with either sign;
-# 4: curves, energy and agreement on dense times, not on the solver's own steps; curve points where the line needs them
+# 4: curves, energy and agreement on dense times, not on the solver's own steps; curve points where the line needs them;
+# 5: the other models on the measured discharges
 CURVE_POINTS = 200
 MIN_PROFILE_TIME_POINTS = 200  # a solution with fewer steps gets even time points in between
 MAX_PROFILE_TIME_POINTS = 1000
@@ -211,6 +212,32 @@ def write_profiles(solution, run_dir: Path, thermal: bool) -> dict:
     return manifest
 
 
+def other_models(raw: bytes, specs: list[dict], cases: dict[str, dict], model: str, options: dict, thermal: bool,
+                 lower: float) -> dict[str, dict[str, dict]]:
+    """How the models the file does not name agree with each measured discharge: {run id: {model: agreement}}.
+
+    The same file, options, thermal model and cut-off as the file's own runs, so only the model differs.
+    A model that does not run on the file says why.
+    """
+    results: dict[str, dict[str, dict]] = {}
+    for name in dict.fromkeys(protocol.MODELS.values()):
+        if name == model:
+            continue
+        for spec in specs:
+            if spec["kind"] != "measured_replay":
+                continue
+            case = cases[spec["case"]]
+            try:
+                _, solution = protocol.solve(raw, spec, name, options, thermal, lower, case)
+                t, capacity, voltage, _ = protocol.voltage_curve(solution)
+                result = protocol.agreement(case, t, voltage, capacity)
+            except Exception as exc:  # noqa: BLE001 - a model that does not run is a result
+                result = {"error": f"{type(exc).__name__}: {str(exc).splitlines()[0][:300]}"}
+            results.setdefault(spec["id"], {})[name] = result
+            print(f"  {spec['id']} with {name}: {result.get('rmse_mV', result.get('error'))}")
+    return results
+
+
 def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Path) -> dict:
     bpx = json.loads(raw)
     cell = bpx.get("Parameterisation", {}).get("Cell", {})
@@ -263,6 +290,7 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
         print(f"  {spec['id']}: {entry['end']['capacity_Ah']:.4f} Ah")
         runs.append(entry)
 
+    compared = other_models(raw, specs, cases_by_key, model, options, thermal, lower)
     measured = []
     for spec in (s for s in specs if s["kind"] == "measured_replay"):
         case = cases_by_key[spec["case"]]
@@ -273,6 +301,7 @@ def simulate_file(folder: str, body: dict, dist: dict, raw: bytes, out_root: Pat
         if spec["id"] in solutions:
             t, capacity, voltage = solutions[spec["id"]]
             item["agreement"] = protocol.agreement(case, t, voltage, capacity)
+        item["other_models"] = compared[spec["id"]]
         measured.append(item)
 
     beyond = max_measured is not None and any(rate > max_measured * 1.001 for rate in protocol.STANDARD_C_RATES)
