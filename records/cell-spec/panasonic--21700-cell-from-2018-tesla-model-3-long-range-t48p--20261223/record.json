@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/b3dz-h95a-a5q6-gcdv",
+    "short_id": "b3dzh9",
+    "identifier": "cell-spec:b3dz-h95a-a5q6-gcdv",
+    "name": "Panasonic 21700 cell from 2018 Tesla Model 3 Long Range (T48P)",
+    "model": "21700 cell from 2018 Tesla Model 3 Long Range (T48P)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Panasonic",
+      "id": "https://w3id.org/battinfo/organization/en1a-v2t1-0qt5-n6w8"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "size_code": "R21700",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 4.8,
+      "unit": "Ah",
+      "value_basis": "Conventional",
+      "raw": {
+        "text": "Capacity (mAh): 4800",
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "M. W. Marzook, J. Eaton, M. A. Samieian, Y. Patel, G. Offer, M. Marinescu, The effect of test conditions on the relative performance of cylindrical lithium-ion cells, J. Energy Storage 105 (2025) 114485, Section 3.2 and Table 2",
+    "source_url": "https://doi.org/10.1016/j.est.2024.114485",
+    "citation": "https://doi.org/10.1016/j.est.2024.114485",
+    "retrieved_at": 1797984000,
+    "comment": "Peer-reviewed open-access article under CC BY 4.0, read in the published version from Imperial College London's repository (https://spiral.imperial.ac.uk/bitstreams/15fad8e7-f716-490e-b389-43d57b959f11/download). The authors state that they could not obtain a datasheet for this cell. The manufacturer also rests on Tesla's annual report on Form 10-K for 2018 (notes).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every value is taken from Section 3.2 (page 3) and Table 2 (page 4) of Marzook et al., J. Energy Storage 105 (2025) 114485. raw.text gives the Table 2 row as 'parameter: value'; raw.page is the page of the article.",
+    "Section 3.2 says: 'The T48P, as it has been named in this work (Tesla-4.8 Ah-Panasonic), was taken from a 2018 Tesla Model 3 Long Range with approximately 3000 miles driven'. T48P is the authors' label, not a product designation. The article gives no Panasonic or Tesla model number, so model is a description of the cell that keeps the label in parentheses.",
+    "Manufacturer: Table 2 gives 'Tesla', the maker of the vehicle the cell was taken from. The authors' expansion of their label names Panasonic, and Tesla's annual report on Form 10-K for the fiscal year 2018 (SEC accession 0001564590-19-003165, Item 1A, https://ir.tesla.com/_flysystem/s3/sec/000156459019003165/tsla-10k_20181231.html) states that the battery modules of the Model 3 incorporate lithium-ion cells produced by Panasonic. manufacturer is therefore Panasonic.",
+    "nominal_capacity is neither a manufacturer's value nor a measurement. Section 3.2 says that no datasheet could be obtained for this cell and that, for setting C-rates, its capacity was estimated as that of the nearest equivalent cell, the 48X (Samsung INR21700-48X); Table 2 lists 4800 mAh for both. value_basis is Conventional for that reason. The BioLogic settings files in the authors' dataset (https://doi.org/10.5281/zenodo.7385979) set a battery capacity of 4.8 Ah for this cell.",
+    "Section 3.2 says that the six cells studied are 21700 cylindrical cells, which gives cell_format and size_code. Table 2 gives no energy, chemistry, current limits, temperature limit or resistance for this cell, and the article states no electrode materials, dimensions or mass; these fields are not set. All tests in the article use 4.2 V and 2.5 V as voltage limits (Table 1, page 3); these are test limits and are not recorded as the cell's charging or cut-off voltage.",
+    "The record describes the cell type tested in the article, which was taken from one vehicle. No source links it to a Panasonic product designation, so it is not merged with a record of a Panasonic 21700 product."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
+    "note": "Each value checked against Section 3.2 and Table 2 of Marzook et al., J. Energy Storage 105 (2025) 114485; the manufacturer also against Item 1A of Tesla's Form 10-K for 2018."
+  }
+}
