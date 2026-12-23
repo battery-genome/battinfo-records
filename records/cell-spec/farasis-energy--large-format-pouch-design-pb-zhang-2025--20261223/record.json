@@ -1,0 +1,73 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/t5dr-fg56-n63k-4n76",
+    "short_id": "t5drfg",
+    "identifier": "cell-spec:t5dr-fg56-n63k-4n76",
+    "name": "Farasis Energy large-format pouch cell, design PB (Zhang 2025)",
+    "model": "large-format pouch, design PB (Zhang 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Farasis Energy",
+      "id": "https://w3id.org/battinfo/id/1001/organization/b1ma-fnp1-gmec-ny39"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "graphite",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 76.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 74
+      }
+    },
+    "specific_energy": {
+      "value": 286.0,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "conditions": {
+        "c_rate": {
+          "value": 0.333,
+          "unit": "C",
+          "value_text": "C/3"
+        },
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 74
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Zhang et al., Discovery Learning predicts battery cycle life from minimal experiments, Nature 650 (2026) 110–115, Supplementary Information, Tables S1 and S2",
+    "source_url": "https://doi.org/10.1038/s41586-025-09951-7",
+    "citation": "https://doi.org/10.1038/s41586-025-09951-7",
+    "retrieved_at": 1797984000,
+    "comment": "The Supplementary Information is freely available from the article page (https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-09951-7/MediaObjects/41586_2025_9951_MOESM1_ESM.pdf); the article itself is not open access. Every property value is from Supplementary Table S1, and nothing is quoted. The dataset (https://doi.org/10.5281/zenodo.17654407, CC BY 4.0) names the cell types.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every property value is taken from Supplementary Table S1 of Zhang et al., Nature 650 (2026) 110–115, https://doi.org/10.1038/s41586-025-09951-7. raw.page is the page number printed in the Supplementary Information (Table S1 is on page 74, page 75 of the PDF). The table gives cell types PB-b1 and PB-b2 the pouch form factor, a nominal capacity of 76 Ah and an energy density of 286 Wh/kg at C/3 and 25 °C, which is recorded as specific_energy because the table states it per kilogram. No text is quoted from the article or its Supplementary Information.",
+    "The model is a description, not a product designation of the maker. Design PB is the code name the article and its Supplementary Information give this cell design (P stands for pouch cell and the letter is an arbitrary code, Supplementary Information page 13). 'Zhang 2025' in the model refers to the dataset the article describes (Zenodo, 2025, https://doi.org/10.5281/zenodo.17654407).",
+    "The dataset's cell types PB-b1 and PB-b2 (14 cells) are manufacturing batches of this design. The preprint of the article (arXiv 2508.06985v2, Methods, page 16) says that batches of one design share the same chemistry and basic cell design, and Supplementary Tables S1 and S2 give both batches identical values. The record covers all of them; the batch belongs to the cell, not to the spec.",
+    "The article's Acknowledgements, on its public landing page, say that Farasis Energy USA provided the large-format pouch cells and all relevant data, and three of the authors are affiliated with Farasis Energy USA, Inc. in Hayward, California. The Supplementary Information calls the tested cells Farasis's cells (page 12). manufacturer.id links the Farasis Energy organization record, which lists Farasis Energy USA, Inc. as an alternate name.",
+    "The positive electrode is NMC811 (LiNi0.8Mn0.1Co0.1O2) and the negative electrode graphite (Supplementary Table S2, page 75, and Supplementary Information page 13). The column headings of Table S2 name the anode chemistry first and the cathode chemistry second, while its rows give the cathode material first; the record follows the materials.",
+    "Designs PB and PC have the same capacity, energy density, electrode materials and relative design values in Supplementary Tables S1 and S2. The Supplementary Information says that they differ mainly in their conductive additives (page 2). They are separate specs because the article and the dataset treat them as separate designs.",
+    "The Supplementary Information and the article's preprint give no voltage limits, dimensions, mass or current limits for these cells, so those fields are not set. The relative thickness, particle size and porosity in Table S2 are rankings, not values, and are not recorded.",
+    "In the dataset's files the cells of this design are charged to 4.2 V and discharged to 2.75 V, and some files hold a few readings outside that window. These are test limits seen in the data, not limits stated by the maker or the article, so they are not recorded as properties."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against Supplementary Tables S1 and S2 of Nature 650 (2026) 110–115."
+  }
+}
