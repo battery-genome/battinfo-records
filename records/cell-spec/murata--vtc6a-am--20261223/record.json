@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/x8x1-zh45-7sbf-nqvb",
+    "short_id": "x8x1zh",
+    "identifier": "cell-spec:x8x1-zh45-7sbf-nqvb",
+    "name": "Murata VTC6A-AM",
+    "model": "VTC6A-AM",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Murata",
+      "id": "https://w3id.org/battinfo/organization/6nzg-2gay-cksk-gjm4"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "size_code": "R21700",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 4.1,
+      "unit": "Ah",
+      "value_basis": "Conventional",
+      "raw": {
+        "text": "Capacity (mAh): 4100",
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "M. W. Marzook, J. Eaton, M. A. Samieian, Y. Patel, G. Offer, M. Marinescu, The effect of test conditions on the relative performance of cylindrical lithium-ion cells, J. Energy Storage 105 (2025) 114485, Section 3.2 and Table 2",
+    "source_url": "https://doi.org/10.1016/j.est.2024.114485",
+    "citation": "https://doi.org/10.1016/j.est.2024.114485",
+    "retrieved_at": 1797984000,
+    "comment": "Peer-reviewed open-access article under CC BY 4.0, read in the published version from Imperial College London's repository (https://spiral.imperial.ac.uk/bitstreams/15fad8e7-f716-490e-b389-43d57b959f11/download). The authors state that they could not obtain a datasheet for this cell.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every value is taken from Section 3.2 (page 3) and Table 2 (page 4) of Marzook et al., J. Energy Storage 105 (2025) 114485. raw.text gives the Table 2 row as 'parameter: value'; raw.page is the page of the article.",
+    "The article tests a 'Murata VTC6A-AM' beside the Murata VTC6A (US21700VTC6A, https://w3id.org/battinfo/spec/v4jf-c81p-g67k-1pnx). Table 2 lists the VTC6A-AM in a column of its own with manufacturer Murata, and Section 3.2 says that no datasheet could be obtained for it, while the VTC6A column carries datasheet values. model is the designation the article uses. The article does not explain the suffix '-AM', and no Murata document found names a VTC6A-AM. Murata's page of cylindrical cells, with its UN 38.3 and safety data sheet lists, names the US21700VTC6A and no VTC6A-AM (read 2026-12-23).",
+    "The record is kept apart from the US21700VTC6A because the article treats the two as different cells and reports different behaviour. The VTC6A-AM's DC resistance is 5 % below that of the P42A, the power cell predicted best from datasheets (Section 4.1), and in the drive cycles under natural convection it delivers slightly less usable energy than the VTC6A at significantly lower maximum temperatures (Section 4.3.1). No document shows that the two are the same cell.",
+    "nominal_capacity is neither a manufacturer's value nor a measurement. Section 3.2 says that, for setting C-rates, the capacity of this cell was estimated as that of the nearest equivalent cell, the VTC6A; Table 2 lists 4100 mAh for both. value_basis is Conventional for that reason. The BioLogic settings files in the authors' dataset (https://doi.org/10.5281/zenodo.7385979) set a battery capacity of 4.0 Ah for this cell, as for the VTC6A.",
+    "Section 3.2 says that the six cells studied are 21700 cylindrical cells, which gives cell_format and size_code. Table 2 gives no energy, chemistry, current limits, temperature limit or resistance for this cell, and the article states no electrode materials, dimensions or mass; these fields are not set. All tests in the article use 4.2 V and 2.5 V as voltage limits (Table 1, page 3); these are test limits and are not recorded as the cell's charging or cut-off voltage."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
+    "note": "Each value checked against Section 3.2 and Table 2 of Marzook et al., J. Energy Storage 105 (2025) 114485."
+  }
+}
