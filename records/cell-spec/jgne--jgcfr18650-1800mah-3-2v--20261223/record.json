@@ -119,8 +119,9 @@
     "The product page gives a charging current of 1C (1.8 A) without saying whether it is the standard or the maximum charging current, so no charging current is set. Neither source states charge or discharge voltage limits, a minimum capacity or the negative electrode material; these fields are not set."
   ],
   "editorial": {
-    "review_status": "draft",
+    "review_status": "reviewed",
     "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
     "note": "Each value checked against the manufacturer's product page (read 2026-12-23) and Section 4.1.2 and Table 4.1 of the thesis."
   }
 }
