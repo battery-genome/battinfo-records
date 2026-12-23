@@ -65,8 +65,9 @@
     "In the dataset's files the cells of this design are charged to 4.15 V and discharged to 2.5 V, and some files hold a few readings outside that window. These are test limits seen in the data, not limits stated by the maker or the article, so they are not recorded as properties."
   ],
   "editorial": {
-    "review_status": "draft",
+    "review_status": "reviewed",
     "promoted_at": "2026-12-23",
-    "note": "Each value checked against Supplementary Tables S1 and S2 of Nature 650 (2026) 110–115."
+    "note": "Each value checked against Supplementary Tables S1 and S2 of Nature 650 (2026) 110–115.",
+    "reviewed_at": "2026-12-23"
   }
 }
