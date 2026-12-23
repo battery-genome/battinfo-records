@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/b1ma-fnp1-gmec-ny39",
+    "short_id": "b1mafn",
+    "name": "Farasis Energy",
+    "type": "Manufacturer",
+    "legal_name": "Farasis Energy (Ganzhou) Co., Ltd.",
+    "alternate_name": [
+      "Farasis Energy USA, Inc.",
+      "孚能科技"
+    ],
+    "url": "https://www.farasis.com",
+    "location": {
+      "address_country": "CN",
+      "address_region": "Jiangxi",
+      "address_locality": "Ganzhou"
+    },
+    "founding_date": "2002",
+    "description": "Lithium-ion pouch cell maker, listed on the Shanghai Stock Exchange (688567.SH)."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1797986721,
+    "battinfo_version": "0.8.2",
+    "source_url": "http://en.farasis.com/index/about-course/index.html"
+  },
+  "notes": [
+    "Legal name, location, founding year and stock listing are taken from the About us page (http://en.farasis.com/index/about/index.html) and the Milestones page (http://en.farasis.com/index/about-course/index.html) of the maker's English website, read on 2026-12-23. The site footer gives the legal name as 'Farasis Energy(GanZhou)Co.,Ltd.', written here with standard spacing. The Milestones page dates the founding of Farasis Energy in Silicon Valley, California, to 2002, the founding of Farasis Energy (Ganzhou) in Ganzhou, Jiangxi, to 2009, and the listing on the Shanghai Stock Exchange (688567.SH) to 2020.",
+    "The location is the seat of the legal entity named on the website. The Chinese name is the brand name on the maker's Chinese home page (https://www.farasis.com/).",
+    "Farasis Energy USA, Inc. in Hayward, California, is the affiliation of the Farasis authors of Zhang et al., Nature 650 (2026) 110–115 (https://doi.org/10.1038/s41586-025-09951-7), and the company that provided that study's cells; it is listed as an alternate name. Wikidata item Q30256567 and ROR https://ror.org/004fhx245 describe that US company, so neither is given as same_as."
+  ]
+}
