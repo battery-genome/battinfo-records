@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/nk1p-3jfe-583j-6sks",
+    "short_id": "nk1p3j",
+    "identifier": "cell-spec:nk1p-3jfe-583j-6sks",
+    "name": "JGNE JGCFR18650-1800mAh-3.2V",
+    "model": "JGCFR18650-1800mAh-3.2V",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "JGNE",
+      "id": "https://w3id.org/battinfo/organization/q7cf-3x8c-98m7-1sfs"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.8,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "It uses commercially available JGCFR18650-1800mAh-3.2V LFP cells with a nominal capacity of 1,8 Ah and a nominal voltage of 3,2 V.",
+        "page": 52
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "It uses commercially available JGCFR18650-1800mAh-3.2V LFP cells with a nominal capacity of 1,8 Ah and a nominal voltage of 3,2 V.",
+        "page": 52
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 5.4,
+      "unit": "A",
+      "value_basis": "Nominal"
+    },
+    "internal_resistance": {
+      "value": 25,
+      "max_value": 25,
+      "unit": "mΩ",
+      "value_basis": "Nominal"
+    },
+    "cycle_life": {
+      "value": 4000,
+      "min_value": 4000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        },
+        "depth_of_discharge": {
+          "value": 80,
+          "unit": "%"
+        }
+      }
+    },
+    "mass": {
+      "value": 41.5,
+      "unit": "g",
+      "value_basis": "Nominal"
+    },
+    "diameter": {
+      "value": 18.6,
+      "max_value": 18.6,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "height": {
+      "value": 65.2,
+      "min_value": 64.9,
+      "max_value": 65.5,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "maximum_charging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "minimum_discharging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "maximum_discharging_temperature": {
+      "value": 65,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    }
+  },
+  "provenance": {
+    "source_type": "manufacturer",
+    "source_name": "JGNE (Shandong Goldencell Electronics Technology Co., Ltd.), product page 'JGCFR18650-1800mAh-3.2V LiFePO4 Battery Cells', read on 2026-12-23; F. Rzepka, Deployment-oriented neural network state-estimation methods for battery management systems, doctoral thesis, Technische Universität Berlin, 2026, Section 4.1.2 and Table 4.1",
+    "source_url": "https://www.goldencellpower.com/product-item/18650-1800mah-3-2v-lifepo4-cells/",
+    "citation": "https://doi.org/10.14279/depositonce-26876",
+    "retrieved_at": 1797984000,
+    "comment": "The manufacturer's product page gives the values listed in the notes. It carries a plain copyright notice and is not quoted. The thesis is under CC BY 4.0; raw.text quotes it and raw.page is its printed page number. The thesis is the work that the dataset https://doi.org/10.14279/depositonce-24800 supplements, and it names the model of that dataset's cells.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Model and manufacturer: Section 4.1.2 (page 52) of the doctoral thesis https://doi.org/10.14279/depositonce-26876 states that the LFP DoE cycle ageing dataset recorded at Technische Universität Berlin (https://doi.org/10.14279/depositonce-24800) uses commercially available JGCFR18650-1800mAh-3.2V LFP cells. Table 4.1 (page 50) gives the cell type as JGCFR18650 LFP, and reference 125 of the thesis cites JGNE's product specification for the JGCFR18650-1800mAh-3.2V at the product page in source_url. The dataset's readme, metadata and file names name neither maker nor model. manufacturer links the existing JGNE organization record. The product page names the company Shandong Goldencell Electronics Technology Co., Ltd., uses the brand Goldencell and gives JGNE as the copyright holder.",
+    "Nominal capacity (1.8 Ah) and nominal voltage (3.2 V) are given by the thesis, in Section 4.1.2 and Table 4.1, and by the product page. The dataset's readme gives the nominal capacity as about 1.8 Ah. raw.text quotes the thesis and raw.page is its printed page number (PDF page 82).",
+    "The other values come from the product page: its header (41.5 g, cylindrical LiFePO4, a cycle life of at least 4,000 at 1C and 80 % depth of discharge) and its table row for the model, which carries the designation JGCFR18650-1800mAh-3.2V(18FC-5.76Wh). That row gives a maximum discharge current of 3C (5.4 A), an internal resistance of at most 25 mΩ, a cycle life at 25 °C of 2000 cycles at 100 %, 4000 at 80 % and 7000 at 50 % depth of discharge, a height of 65.2 ± 0.3 mm, a diameter of at most 18.60 mm, and temperature ranges of 0 to 60 °C for charge and −30 to 65 °C for discharge. The descriptive text on the same page puts the cycle life above 3,000 cycles, without conditions.",
+    "Bounds: internal_resistance (at most 25 mΩ) and diameter (at most 18.60 mm) carry the bound as value and as max_value, and cycle_life (at least 4000) carries it as value and as min_value, with 25 °C and 80 % depth of discharge as conditions. height carries its tolerance limits. The page does not say whether the 5.4 A is a continuous or a pulse limit; it is recorded as maximum_continuous_discharging_current. It does not say whether the resistance is an AC or a DC value.",
+    "The product page gives a charging current of 1C (1.8 A) without saying whether it is the standard or the maximum charging current, so no charging current is set. Neither source states charge or discharge voltage limits, a minimum capacity or the negative electrode material; these fields are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against the manufacturer's product page (read 2026-12-23) and Section 4.1.2 and Table 4.1 of the thesis."
+  }
+}
