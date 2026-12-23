@@ -1,0 +1,143 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/rv4d-fxe3-m1n8-rb31",
+    "short_id": "rv4dfx",
+    "identifier": "cell-spec:rv4d-fxe3-m1n8-rb31",
+    "name": "Lishen LR1865SZ",
+    "model": "LR1865SZ",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Lishen",
+      "id": "https://w3id.org/battinfo/organization/0xka-61sk-0kyq-85nj"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.4,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "offering a nominal capacity of 2.4 Ah at 0.2C and a nominal voltage of 3.6 V.",
+        "page": 8
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "offering a nominal capacity of 2.4 Ah at 0.2C and a nominal voltage of 3.6 V.",
+        "page": 8
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charging is performed up to 4.2 V at rates of 0.5C to 1C, while discharging occurs down to 3.0 V and supports higher rates of up to 3C.",
+        "page": 8
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charging is performed up to 4.2 V at rates of 0.5C to 1C, while discharging occurs down to 3.0 V and supports higher rates of up to 3C.",
+        "page": 8
+      }
+    },
+    "diameter": {
+      "value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "This cylindrical cell follows the 18650 format, with a diameter of 18.5 mm, a height of 65.2 mm, and a weight of 48 g.",
+        "page": 7
+      }
+    },
+    "height": {
+      "value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "This cylindrical cell follows the 18650 format, with a diameter of 18.5 mm, a height of 65.2 mm, and a weight of 48 g.",
+        "page": 7
+      }
+    },
+    "mass": {
+      "value": 48,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "This cylindrical cell follows the 18650 format, with a diameter of 18.5 mm, a height of 65.2 mm, and a weight of 48 g.",
+        "page": 7
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cell is designed to operate safely within a temperature range of 0 °C to 45 °C during charging and −20 °C to 60 °C during discharging.",
+        "page": 8
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cell is designed to operate safely within a temperature range of 0 °C to 45 °C during charging and −20 °C to 60 °C during discharging.",
+        "page": 8
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cell is designed to operate safely within a temperature range of 0 °C to 45 °C during charging and −20 °C to 60 °C during discharging.",
+        "page": 8
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cell is designed to operate safely within a temperature range of 0 °C to 45 °C during charging and −20 °C to 60 °C during discharging.",
+        "page": 8
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "V. Olivero-Ortiz, I. Oliveros Pantoja and C. Robles-Algarín, Data-Driven Capacity Modeling of 18650 Lithium-Ion Cells from Experimental Electrical Measurements, Sustainability 17 (2025) 4718, Sections 2.2 and 2.3 and Table 4",
+    "source_url": "https://doi.org/10.3390/su17104718",
+    "citation": "https://doi.org/10.3390/su17104718",
+    "retrieved_at": 1797984000,
+    "comment": "The article is under CC BY 4.0. raw.text quotes it and raw.page is its page number. It analyses the dataset https://doi.org/10.17632/kw34hhw7xg.3, whose file names carry the model.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Model: the name of every data file of the dataset https://doi.org/10.17632/kw34hhw7xg.3 (Mendeley Data, version 3, CC BY 4.0) begins with 'LR1865SZ_', for example 'LR1865SZ_cycle201214_002_1.xlsx'. The dataset's description calls the cells 77 nominally identical high-energy 18650 lithium-ion batteries and names neither maker nor model.",
+    "Manufacturer and values: Olivero-Ortiz et al., Sustainability 17 (2025) 4718, analyse this dataset (Section 2.2) and give the specifications of the 'LISHEN LR1865SZ' cell in Section 2.3 and Table 4 (pages 7 and 8), stating that all cells of the dataset are of this model. The article does not say where the values of Table 4 come from. The two articles that the dataset asks to be cited (Energy Storage Mater. 50 (2022) 139 and Joule 5 (2021) 1521) could not be opened to check whether they name the cell. manufacturer links the existing Lishen organization record; the registered Lishen LR1865LA has the same LR1865 prefix.",
+    "Nominal capacity (2.4 Ah at 0.2C) and nominal voltage (3.6 V at 1C) are the values of Table 4 and Section 2.3. Section 2.2 (page 6) gives the nominal voltage as 3.7 V; the record follows Table 4.",
+    "Electrodes: the article gives the positive electrode as a blend of LiCoO2 and LiNi0.5Co0.2Mn0.3O2 (NMC532) and the negative electrode as graphite (Section 2.2, page 6, and Table 4). positive_electrode_basis is not set because the blend has no single basis label.",
+    "Currents: the article says that charging is performed at 0.5C to 1C and that discharge rates of up to 3C (7.2 A at 2.4 Ah) are supported. It does not call these standard or maximum continuous currents, so no current property is set.",
+    "Diameter, height and mass are stated without tolerances and are recorded as stated. Minimum capacity, internal resistance and cycle life are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against Sections 2.2 and 2.3 and Table 4 of Sustainability 17 (2025) 4718 and the file names of the dataset doi 10.17632/kw34hhw7xg.3 (read 2026-12-23)."
+  }
+}

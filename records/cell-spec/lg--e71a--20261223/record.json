@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/7bha-gvbs-swzc-xkrn",
+    "short_id": "7bhagv",
+    "identifier": "cell-spec:7bha-gvbs-swzc-xkrn",
+    "name": "LG E71A",
+    "model": "E71A",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "LG",
+      "id": "https://w3id.org/battinfo/organization/xsa9-ke9k-e8d2-0nrn"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 69.5,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "During both charge and discharge, the constant-current phase was applied at the same C-rate of 0.5C, 1C, or 1.44C, based on a nominal cell capacity of 69.5 Ah."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "R. Pavlov and G. Busteros, Five ageing datasets for NMC lithium-ion pouch cells, version 1, Zenodo, 2026, record description, section 'General information'",
+    "source_url": "https://doi.org/10.5281/zenodo.19387650",
+    "citation": "https://doi.org/10.5281/zenodo.19387650",
+    "retrieved_at": 1797984000,
+    "comment": "The dataset record is under CC BY 4.0. raw.text quotes its description, which has no page numbers.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Manufacturer, model, format and chemistry: the description of the dataset https://doi.org/10.5281/zenodo.19387650 says that it comprises five datasets obtained from ageing tests on 'LG Chem E71A lithium-ion pouch cells with NMC chemistry'. LG Chem's battery business has been LG Energy Solution since 2020. manufacturer links the existing LG organization record, whose alternate names include LG Chem, and its name is written LG as in the repository's other LG cell specs.",
+    "Nominal capacity: the description sets the C-rates of the ageing tests on a nominal cell capacity of 69.5 Ah; raw.text quotes that sentence. The table in the same description gives capacities before cycling of 69.91 to 71.39 Ah for the five tested cells. These are measured values of those cells and are not recorded here.",
+    "positive_electrode_basis NMC follows 'NMC chemistry'. The description gives neither the NMC composition nor the negative electrode material.",
+    "No manufacturer's datasheet for the E71A was found; LG Energy Solution's published cell specification sheets of 2022 and December 2023 do not list it. The dataset record states no voltage limits, dimensions, mass, current or temperature limits, so these are not set, and size_code is not set for lack of dimensions. The clamping pressure, C-rates and 100 A pulse in the description are conditions of the ageing tests, not cell specifications."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against the description of the dataset doi 10.5281/zenodo.19387650 (read 2026-12-23)."
+  }
+}

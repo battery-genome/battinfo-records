@@ -1,0 +1,117 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/g38v-d29p-dw09-xe90",
+    "short_id": "g38vd2",
+    "identifier": "cell-spec:g38v-d29p-dw09-xe90",
+    "name": "BAK N18650CNP",
+    "model": "N18650CNP",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "BAK",
+      "id": "https://w3id.org/battinfo/organization/9hkp-kfvx-hawe-fb0e"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.5,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The dataset contains tests carried out on six BAK N18650CNP with 2500 mAh nominal capacity and 4.2 V maximum voltage.",
+        "page": 1
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cells have a charge limit voltage of 4.2 V, a charge cut-off current of 50 mA and discharge cut-off voltage of 2.5 V.",
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cells have a charge limit voltage of 4.2 V, a charge cut-off current of 50 mA and discharge cut-off voltage of 2.5 V.",
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 20,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "According to the datasheet the maximum continuous discharge current is 20 A, while the maximum peak current is 35 A (only pulsed mode).",
+        "page": 1
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 35,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "According to the datasheet the maximum continuous discharge current is 20 A, while the maximum peak current is 35 A (only pulsed mode).",
+        "page": 1
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 16,
+      "max_value": 16,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Furthermore, according to the datasheet, the nominal internal resistance values measured at 1 kHz is lower than 16 mΩ.",
+        "page": 1
+      }
+    },
+    "operating_temperature_min": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Regarding the operating condition, the device can be charged/discharged in the temperature range [−20 ÷ +75] °C.",
+        "page": 1
+      }
+    },
+    "operating_temperature_max": {
+      "value": 75,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Regarding the operating condition, the device can be charged/discharged in the temperature range [−20 ÷ +75] °C.",
+        "page": 1
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "G. Patrizi, Lithium-ion battery dataset with impedance measurements at every cycle under high current conditions, figshare, 2026, file EIS_aging_dataset_info.pdf, section II 'Device Under Test' (page 1) and section V 'Dataset structure' (page 2)",
+    "source_file": "EIS_aging_dataset_info.pdf",
+    "source_url": "https://doi.org/10.6084/m9.figshare.32578461",
+    "citation": "https://doi.org/10.6084/m9.figshare.32578461",
+    "retrieved_at": 1797984000,
+    "file_hash": "dd5b397ce275173b2ffedab81f48c3c45d89d146a3f26c51855e328f724df842",
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes the file EIS_aging_dataset_info.pdf, whose sha256 is file_hash, and raw.page is its page. The file is the same in versions 4 (2026-09-15) and 5 (2026-11-10) of the dataset.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Manufacturer and model: section II 'Device Under Test' of the file EIS_aging_dataset_info.pdf in the dataset https://doi.org/10.6084/m9.figshare.32578461 says that the tests were carried out on six BAK N18650CNP cells, cylindrical 18650 cells. Section V lists the battery information stored in the dataset's MATLAB file, which gives the model as 'BAK N18650' and the format as 'Cylindrical - 18650'. The dataset's description names no maker. manufacturer links the existing BAK organization record.",
+    "Values: section II gives a nominal capacity of 2500 mAh, a charge limit voltage of 4.2 V and a discharge cut-off voltage of 2.5 V, and, citing the datasheet, a maximum continuous discharge current of 20 A, a maximum peak current of 35 A in pulsed mode only and an internal resistance at 1 kHz below 16 mΩ. Section V gives the nominal capacity as '2500 mAh @ 0.2C'. raw.text quotes section II. The document does not say which version of the maker's datasheet it cites.",
+    "Bounds: ac_internal_resistance (below 16 mΩ at 1 kHz) carries the bound as value and as max_value. The duration of the 35 A pulse is not stated. The charge cut-off current of 50 mA in section II has no property here.",
+    "Temperature: section II says the cell can be charged and discharged from −20 to 75 °C, and section V gives '-20 ~ 75 °C' as its temperature range. The range is recorded as operating_temperature_min and operating_temperature_max because the document does not give separate ranges for charge and discharge.",
+    "Not stated in the dataset and not set: nominal voltage, minimum capacity, charging currents, dimensions, mass, cycle life and the electrode materials. The 4 A charge and 10 A discharge of the dataset's ageing test are test conditions, not cell specifications."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against sections II and V of EIS_aging_dataset_info.pdf in the dataset doi 10.6084/m9.figshare.32578461 (read 2026-12-23)."
+  }
+}
