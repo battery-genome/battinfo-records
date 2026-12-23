@@ -1,0 +1,230 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/k3hv-9mpj-haqj-2xf3",
+    "short_id": "k3hv9m",
+    "identifier": "cell-spec:k3hv-9mpj-haqj-2xf3",
+    "name": "Great Power GSP655060Fe",
+    "model": "GSP655060Fe",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Great Power",
+      "id": "https://w3id.org/battinfo/organization/hmjj-hf3s-24d3-agee"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "negative_electrode_basis": "graphite",
+    "year": 2022,
+    "datasheet_revision": "A0",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1600,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_capacity": {
+      "value": 1550,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 0.32,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 0.8,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 15,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "15 to 45 °C"
+        }
+      },
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 1.6,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 0,
+          "max_value": 60,
+          "unit": "°C",
+          "value_text": "0 to 60 °C"
+        }
+      },
+      "raw": {
+        "page": 5
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 85,
+      "max_value": 85,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 25,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "cycle_life": {
+      "value": 300,
+      "min_value": 300,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 20,
+          "max_value": 25,
+          "unit": "°C",
+          "value_text": "20 to 25 °C"
+        }
+      },
+      "raw": {
+        "page": 6
+      }
+    },
+    "thickness": {
+      "value": 6.5,
+      "max_value": 6.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 9
+      }
+    },
+    "width": {
+      "value": 50.0,
+      "max_value": 50.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 9
+      }
+    },
+    "length": {
+      "value": 60.0,
+      "max_value": 60.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 9
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "Guangzhou Great Power Energy & Technology Co., Ltd, Product Specification (Specification Approval Sheet), model GSP655060Fe (1600mAh 3.2V), version A0, 2022-06-30; C. Yan et al., Experimental data simulating lithium battery charging and discharging tests under different external constraint pressure conditions, Data in Brief 55 (2024) 110616",
+    "source_file": "Lithium_battery_dataset/instructions/manufacture_specifications.pdf",
+    "source_url": "https://doi.org/10.17632/dszd9mmd5j.1",
+    "citation": "https://doi.org/10.1016/j.dib.2024.110616",
+    "retrieved_at": 1797984000,
+    "file_hash": "d20cbce4a3dfed144ffe8000260844d4eacbd0c2bf846b464e3dec21782e47db",
+    "comment": "Manufacturer's specification, identified by its model, version A0 and date 2022-06-30; its document number field is empty. The copy read is the file at source_file in the dataset at source_url, with the sha256 in file_hash; no copy was found on the maker's website. It carries no confidentiality line and is cited by page, not quoted; raw.page is its page number (of 17). The article in citation is under CC BY-NC 4.0 and is cited, not quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The data article Data in Brief 55 (2024) 110616 (https://doi.org/10.1016/j.dib.2024.110616) names the cells of its dataset (https://doi.org/10.17632/dszd9mmd5j.1) as the model GSP655060Fe, a soft pack lithium-ion battery of 1600 mAh with a lithium iron phosphate positive and a graphite negative electrode, and says that the file manufacture_specifications.pdf in the dataset's instructions folder holds the manufacturer data for these batteries. That file is the maker's Specification Approval Sheet for the model GSP655060Fe (1600mAh 3.2V), version A0 of 2022-06-30, issued on the letterhead of Guangzhou Great Power Energy & Technology Co., Ltd (Chinese name 广州鹏辉能源科技股份有限公司). Section 2 (page 4) gives GSP655060Fe as the cell model. manufacturer links the existing organization record named Great Power.",
+    "All values come from the specification. Section 3 (pages 4 and 5) gives the nominal capacity (1600 mAh at the 0.2C standard discharge), the minimum capacity (1550 mAh), the nominal voltage (3.2 V), the charge limited voltage (3.65 V), the discharge lower limited voltage (2.0 V, the end of the 0.2C standard discharge), the standard and rapid charge currents (0.2C and 0.5C), the maximum continuous charge and discharge currents (0.5C and 1.0C), the AC internal resistance, the charge, discharge and long-term storage temperature ranges, and a delivery voltage of 3.30 to 3.40 V, which is not recorded. Section 4.3 (page 6) repeats 1550 mAh as the minimum rated capacity at 0.2C. Table 1 of the article gives the same nominal capacity, voltages and maximum currents.",
+    "The specification states currents as C-rates. nominal_continuous_charging_current is its 0.2C standard charge at constant current to 3.65 V, then at constant voltage until the current falls to 0.02C or below. The 0.2C, 0.5C and 1.0C values are converted to 0.32 A, 0.8 A and 1.6 A at the nominal capacity of 1600 mAh. The temperature table of section 3 (page 5) limits charging to 0.2C from 0 to 15 °C and to 0.5C from 15 to 45 °C, and discharging to 0.5C from −20 to 0 °C and to 1.0C from 0 to 60 °C; the maximum continuous currents carry the range in which they hold as a temperature condition. The table's relative humidity is 60 ± 25 %.",
+    "ac_internal_resistance is at most 85 mΩ, measured with AC at 1 kHz at 50 % charge (page 4), and carries the bound as value and as max_value. cycle_life is from section 4.3 (page 6): after 300 cycles of 0.2C standard charge to 3.65 V and 0.2C discharge to 2.0 V, at least 80 % of the initial capacity remains. It carries 300 cycles as value and as min_value, with the test temperature of 20 to 25 °C of section 4.2 as condition. maximum_storage_temperature and minimum_storage_temperature are the long-term storage range of −20 to 25 °C.",
+    "Section 5 (page 9) gives the initial cell dimensions as maximum values, 6.5 mm thickness, 50.0 mm width and 60.0 mm height. They are recorded as thickness, width and length, each with the bound as value and as max_value; length is the dimension the sheet calls the height, as in the repository's other pouch and prismatic records. The drawing measures it on the cell body; the tabs stand out a further 9.0 ± 1.0 mm, sealant included. The specification gives no mass, energy or size code; these fields are not set.",
+    "Sections 6 and 7 and the appended pages of the specification (pages 10 to 13) describe an assembled single-cell battery with a protection circuit module (P-1S4604ACE), wires and connector. The drawing of that assembly on page 11 shows its label as 'LFP655060 3.2V 1600mAh' with the production date 20220630. These pages describe the assembly, not the cell; their values are not used, and the model is the cell model of section 2. Figure 1 of the article shows the tested cell as a bare pouch cell with two tabs.",
+    "positive_electrode_basis LFP and negative_electrode_basis graphite are given by the article (abstract and section 3), and the soft pack format by the same sections. The specification names no electrode materials, apart from the LFP that begins the label of the assembled battery on page 11; its handling notes (section 8, page 14) describe the cell as packed in a soft aluminium foil package and call it a polymer (LIP) cell. year and datasheet_revision are the specification's date and version."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against the maker's Specification Approval Sheet GSP655060Fe, version A0 of 2022-06-30 (pages 4, 5, 6 and 9), read on the rendered pages, and against Table 1 and section 3 of Data in Brief 55 (2024) 110616."
+  }
+}
