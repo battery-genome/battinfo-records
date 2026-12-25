@@ -1,0 +1,50 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/79m3-ckaz-p9s2-tq89",
+    "short_id": "79m3ck",
+    "identifier": "cell-spec:79m3-ckaz-p9s2-tq89",
+    "name": "Unidentified cylindrical NMC cell (Zhao 2026 CC-rest-CV probing)",
+    "model": "unidentified NMC cylindrical cell (Zhao 2026 CC-rest-CV probing)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Four 1.8--2.0 Ah cylindrical cells (two LFP and two NMC) were measured at 15, 25, and 35 degrees C and at 20%, 50%, and 80% SOC."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "C. Zhao, W. Lai, L. Huang and R. An, Data and code for \"Dual-Channel CC–Rest–CV Probing for Rapid State-of-Health Screening of Retired Batteries: Pilot Performance and External Transfer Limits\", version 1.2.0, Zenodo, 2026, raw/README.md and processed/review_analysis/cv_control_audit.csv of the archive battery_screening_data_code_v1.2.0.zip",
+    "source_file": "battery_screening_data_code_v1.2.0/raw/README.md",
+    "source_url": "https://doi.org/10.5281/zenodo.22024268",
+    "citation": "https://doi.org/10.5281/zenodo.22024268",
+    "retrieved_at": 1798156800,
+    "file_hash": "5862cb60c06321703d78f795173e54adaf3263634202622ed1061a91a4ef0d83",
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes raw/README.md of its archive battery_screening_data_code_v1.2.0.zip, whose sha256 is file_hash; the archive's README.md (sha256 103be2bed539289fa3d9440cf85176fc984caf487c4cea314d4742122bf9a461) describes the same four cells as 1.8 to 2.0 Ah cylindrical cells. The capacity of each chemistry is the column rated_capacity_ah of processed/review_analysis/cv_control_audit.csv in the same archive (sha256 4c91ac7ba0fee4b355451103daa3ad334bcb432aafebf3cbed05bec5b1815a28), written by code/analyze_review_revisions.py (sha256 4cf27c8346c28cadbba8637411b19bc84d4c1b3607e6ffffa3afa919684f597f). The dataset cites no article.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The folder raw/operating_conditions of the dataset https://doi.org/10.5281/zenodo.22024268 holds short probe charges (a constant-current step, a rest, then a constant-current or constant-voltage step) and impedance spectra of four cylindrical cells at 15, 25 and 35 °C and 20, 50 and 80 % state of charge; the other folders hold 24 retired cells of two further cohorts. The dataset's raw/README.md describes the four as 1.8 to 2.0 Ah cylindrical cells, two LFP and two NMC, and raw.text quotes it; the archive's README.md describes the folder in the same way. The file names give the two NMC cells as NMC_Cell3 and NMC_Cell4, and this record describes them. cell_format cylindrical and positive_electrode_basis NMC follow from these statements, and chemistry Li-ion from the NMC chemistry and the dataset's keyword 'lithium-ion battery' (CITATION.cff).",
+    "raw/README.md gives 1.8 to 2.0 Ah for the four cells together. The authors' CV-control audit table in the same archive (processed/review_analysis/cv_control_audit.csv) gives rated_capacity_ah 2.0 for all 18 NMC records of this set, and the script that writes it (code/analyze_review_revisions.py) sets the rated capacity to 1.8 Ah for LFP and 2.0 Ah for NMC. nominal_capacity is that 2.0 Ah. The authors use rated_capacity_ah for the value they call nominal elsewhere in the dataset (the cells the READMEs call nominal-20 Ah appear in the same column as 20), and no rating procedure is stated, so the value basis is Nominal.",
+    "The manufacturer and model are not known. No maker or model is named in the dataset's Zenodo and DataCite metadata, its README.md files, DATA_DICTIONARY.md, CHANGELOG.md or CITATION.cff, the file names of raw/operating_conditions (such as LFP_Cell1_25C_SOC50_CCCV.xlsx), the test sheets of its 72 cycler workbooks, whose barcode, remarks, active material and nominal capacity fields hold no value, or the headers of its 36 impedance exports. The dataset names a source only for each of its 16 separately acquired external cells, none for these four. It cites no article: the README names the manuscript it supports by title only, and searches of Crossref, DataCite and arXiv for that title on 25 December 2026 found no published version. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Zhao 2026 CC-rest-CV probing' in it refers to the dataset (Zenodo, 2026). The record describes the NMC cells of that dataset only; the dataset does not say whether its two NMC cells are of one model, and the LFP cells of the same dataset have a record of their own.",
+    "The probe current of 2 A and the constant-voltage set points of 3.7 to 4.08 V in the step plans of the NMC workbooks, the cycler's voltage limits of 2.7 and 4.25 V in their test sheets, and the temperatures and states of charge of the probes are settings of the authors' tests, not cell specifications. Size code, voltages, dimensions, mass, negative electrode material and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-25",
+    "note": "Each value checked against raw/README.md, README.md, processed/review_analysis/cv_control_audit.csv and code/analyze_review_revisions.py in the archive of the dataset doi 10.5281/zenodo.22024268 (read 2026-12-25)."
+  }
+}
