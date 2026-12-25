@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/x4tr-k1hc-6r5x-6g3p",
+    "short_id": "x4trk1",
+    "identifier": "cell-spec:x4tr-k1hc-6r5x-6g3p",
+    "name": "Unidentified 3650 mAh Li-ion cell labelled PL 5545136-2C (Nafis 2026)",
+    "model": "unidentified 3650 mAh labelled PL 5545136-2C (Nafis 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "unknown",
+    "chemistry": "Li-ion",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 3650,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "PL 5545136-2C, 3.7V, 3650 mAh, 13.505 Wh, PO 9976 240914"
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "PL 5545136-2C, 3.7V, 3650 mAh, 13.505 Wh, PO 9976 240914"
+      }
+    },
+    "nominal_energy": {
+      "value": 13.505,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "PL 5545136-2C, 3.7V, 3650 mAh, 13.505 Wh, PO 9976 240914"
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "B. Nafis, Data and Code for \"Koopman-based State of Charge Estimation of Lithium-ion Batteries Using Dynamic Mode Decomposition with Control (DMDc)\", Zenodo, 2026, header comments of the MATLAB scripts DST_Code.m, UDDS_Code.m, US06_Code.m and Voltage_reconstruction.m",
+    "source_file": "LIB-Drive-Cycle-data/Zenodo Template/UDDS data and code/UDDS_Code.m",
+    "source_url": "https://doi.org/10.5281/zenodo.22648518",
+    "citation": "https://doi.org/10.5281/zenodo.22648518",
+    "retrieved_at": 1798156800,
+    "file_hash": "a0d0cfd6464acd3e297a3bb03e68e39a3d1077f0f6cd637fae299131aa2108cd",
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes the cell line in the header comment of UDDS_Code.m, whose sha256 is file_hash; DST_Code.m, US06_Code.m and Voltage_reconstruction.m carry the same line.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The header comments of the MATLAB scripts in the dataset https://doi.org/10.5281/zenodo.22648518 name the tested cell 'PL 5545136-2C, 3.7V, 3650 mAh, 13.505 Wh, PO 9976 240914' and set its nominal capacity Q_nom to 3.65 Ah. nominal_capacity, nominal_voltage and nominal_energy are the 3650 mAh, 3.7 V and 13.505 Wh of that line, which raw.text quotes.",
+    "The manufacturer and model are not known. No maker is named in the dataset's description, its folder and file names, the header comments of its scripts, or the test sheets of its cycler workbooks, whose barcode, active material and nominal capacity fields are empty. The manuscript the dataset supports was not available, and a preprint by the same authors (arXiv:2607.07594) does not name the cell. manufacturer.name is therefore 'unknown', without an organization record. 'PL 5545136-2C' reads like a product code, but no source says whose; the model keeps it as the label the scripts give, and is a description rather than a manufacturer's designation. 'Nafis 2026' refers to the dataset (Zenodo, 2026). The record describes the cell of that dataset only.",
+    "chemistry Li-ion follows the dataset's title and its scripts, which call the cell a 3.65 Ah Li-ion cell. Format, electrode materials, voltage limits, dimensions, mass and current limits are not stated; cell_format is unknown and the other fields are not set. The charges to 4.2 V (4.18 V before the DST test) at 3.65 A, the 0.18 A cut-off and the 3.0 V cycler limit in the workbooks' step plans are settings of the authors' tests, not cell specifications."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-25",
+    "note": "Each value checked against the header comments of DST_Code.m, UDDS_Code.m, US06_Code.m and Voltage_reconstruction.m in the dataset doi 10.5281/zenodo.22648518 (read 2026-12-25)."
+  }
+}

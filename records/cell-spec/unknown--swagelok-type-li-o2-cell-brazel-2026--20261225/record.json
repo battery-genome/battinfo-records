@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/vmmn-pdrz-8e5p-gh7q",
+    "short_id": "vmmnpd",
+    "identifier": "cell-spec:vmmn-pdrz-8e5p-gh7q",
+    "name": "Swagelok-type Li-O2 cell with carbon nanotube air electrode (Brazel 2026)",
+    "model": "Swagelok-type Li-O2 cell (Brazel 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "other",
+    "chemistry": "Li-air",
+    "negative_electrode_basis": "Li-metal",
+    "product_type": "research"
+  },
+  "properties": {
+    "electrode_area": {
+      "value": 0.79,
+      "unit": "cm2",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The air electrode has a diameter 10 mm (area = 0.79 cm2) and a mass of 2.2 ± 0.1 mg (mass loading = 2.8 mg cm−2)."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "L. F. Brazel et al., High-Resolution Mapping of Discharge Product in Li-O2 Batteries, Small Methods 10 (2026) e70699, Section 2.1 (Li-O2 Cell Discharge) and Section 4.1 (Li-O2 Battery Discharge and Air Electrode Recovery)",
+    "source_url": "https://doi.org/10.1002/smtd.70699",
+    "citation": "https://doi.org/10.1002/smtd.70699",
+    "retrieved_at": 1798156800,
+    "comment": "The article is under CC BY 4.0 and was read in the full text served by Europe PMC (PMC13397231), which has no page numbers; raw.text quotes it. Its data are the dataset https://doi.org/10.17863/cam.124547 (CC BY 4.0).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes the cells whose discharges are in the dataset https://doi.org/10.17863/cam.124547 (University of Cambridge repository, 2026), which supports Brazel et al., Small Methods 10 (2026) e70699 (https://doi.org/10.1002/smtd.70699). Section 4.1 of the article describes how they were put together: a lithium disc on a steel spacer, a Whatman glass fibre separator, a binder-free carbon nanotube sheet air electrode (Tortech) of 10 mm diameter and 2.2 ± 0.1 mg (2.8 mg cm−2), 150 µL of 1 M LiTFSI in DMSO, a steel mesh current collector and a hollow top plunger with a quick-connect valve, the cell being attached to a tank of about 100 cm3 filled with 1.5 bar O2.",
+    "The manufacturer is recorded as 'unknown'. Section 4.1 says that cell assembly was performed in an argon-filled glovebox but not who built the cells, and the dataset's description, its README.md and its file names (such as DMSO_0p1mAcm2_echem.xlsx) name no builder either. No organization is linked, and the model is a description rather than a designation; 'Brazel 2026' in it refers to the dataset. The record describes the cells of that dataset only.",
+    "The article calls the cells Li-O2 batteries and feeds them with pure O2; chemistry carries Li-air, the recognised label for lithium-oxygen cells. negative_electrode_basis Li-metal is the lithium disc. The positive side is oxygen reduced on the carbon nanotube air electrode, which has no recognised basis label, so positive_electrode_basis is not set. cell_format is other because a Swagelok-type cell is none of the listed formats, and product_type is research.",
+    "electrode_area is the area of the air electrode, 0.79 cm2 for its 10 mm diameter (Section 4.1); raw.text quotes the sentence.",
+    "The cells were discharged galvanostatically at 0.1, 0.5 and 1.5 mA cm−2 until the cell reached 2 V, on an Arbin BT-2000 (Sections 2.1 and 4.1). These are conditions of the authors' tests, not cell specifications. The article gives no rated capacity, voltage window, dimensions or mass for the cell, and none is set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-25",
+    "note": "Each value checked against Sections 2.1 and 4.1 of Small Methods 10 (2026) e70699 (Europe PMC PMC13397231) and the README.md and file names of the dataset doi 10.17863/cam.124547 (read 2026-12-25)."
+  }
+}
