@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/h9vd-9t42-xbe4-g06q",
+    "short_id": "h9vd9t",
+    "identifier": "cell-spec:h9vd-9t42-xbe4-g06q",
+    "name": "Unidentified prismatic LFP 280 Ah cell (Gray 2026)",
+    "model": "unidentified LFP prismatic 280 Ah (Gray 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 280,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The 'LIC' cell is a 280 Ah LFP prismatic cell."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "R. Gray and C. Vagg, LIC cell characterisation, version 1.0, Zenodo, 2026, description and LIC_characterisation_readme.txt",
+    "source_file": "LIC_characterisation_readme.txt",
+    "source_url": "https://doi.org/10.5281/zenodo.19632939",
+    "citation": "https://doi.org/10.5281/zenodo.19632939",
+    "retrieved_at": 1798156800,
+    "file_hash": "357ecab70571b76a7540b3bb714c1b8c1e0a037af5061c8e967ea436f735273b",
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes its description; the readme, whose sha256 is file_hash, gives the cell as a 280 Ah LFP prismatic cell, the project TEMPEST 'LIC' cell. A later version of the dataset (https://doi.org/10.5281/zenodo.20813753) adds ageing data and describes the same cell without naming a maker.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.19632939 holds capacity and HPPC tests at 15 to 35 °C of the 'LIC' cell of the EU Horizon project TEMPEST, which its description and its LIC_characterisation_readme.txt call a 280 Ah LFP prismatic cell; raw.text quotes the description. nominal_capacity is that 280 Ah. The dataset does not say whether it is a nominal or a rated value.",
+    "The manufacturer and model are not known. No maker is named in the dataset's description, keywords, readme, column headings or file names (15C_capacity.csv to 35C_hppc.csv and three analysis tables), nor in version 2 of the dataset, and the dataset cites no paper. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'LIC' is the project's name for the cell, not a model. 'Gray 2026' refers to the dataset (Zenodo, 2026). The record describes the cell of that dataset only; nothing in these sources ties it to a particular 280 Ah model.",
+    "The dataset's capacity analysis gives 299.0 to 303.7 Ah measured at 15 to 35 °C. These are measurements of the tested cell and are not recorded. The 2.5 to 3.65 V window and the C/10 and C/2 currents of the files are settings of the authors' tests. Voltage limits, dimensions, mass, current and temperature limits and the negative electrode material are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-25",
+    "note": "Each value checked against the description and LIC_characterisation_readme.txt of the dataset doi 10.5281/zenodo.19632939 (read 2026-12-25)."
+  }
+}
