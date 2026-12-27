@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/1yde-apr7-p0a5-avc3",
+    "short_id": "1ydeap",
+    "identifier": "cell-spec:1yde-apr7-p0a5-avc3",
+    "name": "NCM-LPSCl | LPSCl | InLi solid-state press cell (Huang 2026)",
+    "model": "NCM-LPSCl/LPSCl/InLi press cell (Huang 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "University of Münster",
+      "id": "https://w3id.org/battinfo/organization/xk24-685j-c8nc-k6hb"
+    },
+    "cell_format": "other",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "negative_electrode_basis": "InLi",
+    "product_type": "research",
+    "rechargeable": true
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "J. D. Huang and W. G. Zeier, Data and code repository for: Joint-domain impedance spectroscopy for solid-state batteries: enabling accelerated characterization and data-driven insight, University of Münster (2026), README.pdf and data/sample_info.txt",
+    "source_url": "https://doi.org/10.17879/40978460882",
+    "citation": "https://doi.org/10.17879/40978460882",
+    "retrieved_at": 1798329600,
+    "comment": "The dataset is under ODC-By 1.0 and is cited, not quoted. README.pdf (sha256 926063188ffbd507f47add6b1aabf28cea500b890a7ee631c16e6a88102e7ba1) and data/sample_info.txt (sha256 0124b2a0cb8f1cbe3b07d0efce544e2f3ef2927645e54be97deea49de0581ed9) are files of its archive data_and_code_repository.zip. The article it supplements, Huang and Zeier, ACS Energy Letters 11 (2026) 986-994 (https://doi.org/10.1021/acsenergylett.5c03055), is not open access, its copy in the repository of Forschungszentrum Jülich is embargoed until 2027-01-15, and it was not read.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17879/40978460882 holds the electrochemical records of five cells in the configuration Steel|NCM-LPSCl|LPSCl|InLi|Steel (the validation cells CellA, CellB and CellC and the operando cells Cell1 and Cell2, which the article calls Cells 1 and 2) and of one symmetric Steel|InLi|LPSCl|InLi|Steel cell. Its sample_info.txt says that all measurements were made at 25 °C under a stack pressure of 50 MPa, that Cell1 is the base cell, with the cathode mixed by the standard procedure at 20 Hz, and that Cell2 is the optimized cell, with the cathode mixed at 45 Hz. This record describes the five NCM cells. The symmetric cell is not covered.",
+    "The manufacturer is the University of Münster. README.pdf gives the affiliation of both authors as the Institute of Inorganic and Analytical Chemistry, University of Münster, and of the second author also as Forschungszentrum Jülich, Institute of Energy Materials and Devices, Helmholtz-Institute Münster (IMD-4). sample_info.txt describes the positive composite as mixed by the authors' own procedures, compares a base cell with an optimized one, and gives each cell's original data path, which lies in press-cell folders under the Zeier group's directory (AK_Zeier). manufacturer.name is the name that the affiliation uses, and manufacturer links the university's existing organization record, titled Westphalian Wilhelm University of Munster. The model is a description rather than a designation, and 'Huang 2026' in it refers to the dataset. The record describes the cells of that dataset only.",
+    "cell_format is other, because a press cell, a layer stack held between steel current collectors under pressure, is none of the listed formats. chemistry is Li-ion for this solid-state lithium cell with an LPSCl separator layer and a composite NCM-LPSCl positive electrode, as the dataset writes them. positive_electrode_basis NMC is the recognised label for the NCM the dataset names, whose composition it does not state, and negative_electrode_basis InLi is its indium-lithium electrode, which has no recognised label. The original data paths of the five cells lie in a folder named HalfCells, which suggests that the authors count the InLi electrode as counter and reference electrode; because no text states the configuration, cell_configuration is not set. product_type is research.",
+    "The stack pressure of 50 MPa and the temperature of 25 °C are conditions of the authors' tests. The dataset's text states no capacity, areal loading, voltage window, dimensions or mass of the cells, and none is set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against README.pdf and data/sample_info.txt of the dataset doi 10.17879/40978460882 (read 2026-12-27)."
+  }
+}

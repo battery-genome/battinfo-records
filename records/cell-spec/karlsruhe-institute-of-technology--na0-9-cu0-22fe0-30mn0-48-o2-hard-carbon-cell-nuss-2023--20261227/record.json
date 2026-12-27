@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/7mat-9j0q-hths-rv43",
+    "short_id": "7mat9j",
+    "identifier": "cell-spec:7mat-9j0q-hths-rv43",
+    "name": "Na0.9[Cu0.22Fe0.30Mn0.48]O2/hard carbon sodium-ion cell (Nuss 2023)",
+    "model": "Na0.9[Cu0.22Fe0.30Mn0.48]O2/hard carbon cell (Nuss 2023)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Karlsruhe Institute of Technology",
+      "id": "https://w3id.org/battinfo/organization/2ykw-pgtq-a8kj-zgjf"
+    },
+    "cell_format": "unknown",
+    "chemistry": "Na-ion",
+    "positive_electrode_basis": "Na0.9[Cu0.22Fe0.30Mn0.48]O2",
+    "negative_electrode_basis": "hard-carbon",
+    "product_type": "research",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 0.00015,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Theoretical capacity: 1.5 * 10-4 Ah = 0.15 mAh"
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "L. Nuss, L. Merker, B. Zhang and H. Stein, Formation and cycling data for Na-ion batteries from high-throughput synthesis, coating, and assembly, Zenodo (2023), the dataset's description and its notes.docx",
+    "source_url": "https://doi.org/10.5281/zenodo.7981011",
+    "citation": "https://doi.org/10.5281/zenodo.7981011",
+    "retrieved_at": 1798329600,
+    "comment": "The dataset is under CC BY 4.0. raw.text of nominal_capacity quotes notes.docx in its archive Na-upscaling.zip (sha256 ace75d1725ee158cd492d2c71139ee0b27d9678323de4b29ed7fdd6ccb44c76c). The dataset cites no article.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.7981011 holds formation and cycling records of sodium-ion cells from a combinatorial, high-throughput upscaling process, in five folders named after their protocols (C/20 formation, three C/20 formation cycles, pulsed formation, C/20 formation with C2 cycling, and C-rate tests). Its description says that the process involves batch synthesis, screen printing of electrodes, robotic cell assembly and battery cycling, and that the cells used the synthesized Na0.9[Cu0.22Fe0.30Mn0.48]O2 cathode material (made by a solid-state reaction at 850 °C for 15 h), electrodes with sodium carboxymethyl cellulose binder, hard carbon as anode, a glass fibre separator and 1 M NaPF6 in EC:EMC 3:7 with 2 wt% FEC.",
+    "The manufacturer is the Karlsruhe Institute of Technology. The description says that the goal of the study was to test how fast a chemistry new to the group could be introduced into its workflow, which it describes as synthesis, screen printing and robotic assembly of the cells, and all four creators of the dataset give the Karlsruhe Institute of Technology as their affiliation. manufacturer links its organization record. The model is a description rather than a designation, and 'Nuss 2023' in it refers to the dataset. The record describes the cells of that dataset only.",
+    "chemistry is Na-ion. positive_electrode_basis carries the cathode formula as the description writes it, which has no recognised label, and negative_electrode_basis is hard-carbon, the recognised label for hard carbon. cell_format is unknown, because neither the description, notes.docx nor the files say which format the robot assembled. The same group's AutoBASS robot (Zhang et al., Digital Discovery 1 (2022) 755-762) assembles coin cells, but no source ties it or a format to these cells. product_type is research.",
+    "notes.docx gives a theoretical capacity of 0.15 mAh, on which all its protocols base their C-rates (1C = 0.15 mA, C/20 = 7.5 µA), and nominal_capacity carries it (quoted in raw.text). The files confirm 0.15 mA at 1C. The first C/20 discharges of the cells checked delivered about 0.07 to 0.12 mAh (the files log current in steps of 0.01 mA), and the dataset's plot of the C/20-formed cells shows first discharges mostly between 0.08 and 0.14 mAh, falling quickly over the following cycles. The charge to 4.05 V with a constant-voltage step and the discharge to 2.5 V are settings of the authors' tests, not cell specifications. Dimensions, mass, electrode loading, internal resistance and cycle life are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against the DataCite description and notes.docx of the dataset doi 10.5281/zenodo.7981011 and its staged files (read 2026-12-27)."
+  }
+}

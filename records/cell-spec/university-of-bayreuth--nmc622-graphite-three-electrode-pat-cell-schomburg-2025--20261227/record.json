@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/4pcy-czww-60e1-cq5y",
+    "short_id": "4pcycz",
+    "identifier": "cell-spec:4pcy-czww-60e1-cq5y",
+    "name": "NMC622/graphite three-electrode PAT-Cell with lithium reference (Schomburg 2025)",
+    "model": "NMC622/graphite three-electrode PAT-Cell (Schomburg 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "University of Bayreuth",
+      "id": "https://w3id.org/battinfo/id/1001/organization/82ty-r3t9-c3ve-mjsh"
+    },
+    "cell_format": "other",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC622",
+    "negative_electrode_basis": "graphite",
+    "product_type": "research",
+    "rechargeable": true,
+    "cell_configuration": "three_electrode_cell",
+    "reference_electrode": {
+      "material": {
+        "name": "Lithium metal",
+        "property": {}
+      },
+      "property": {},
+      "comment": "Li|Li+ reference ring on the glass fibre separator of the PAT-Cell."
+    }
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 0.0089,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Currents were calculated based on the nominal capacity of 8.9 mAh, calculated using the nominal areal cathode capacity of 3.5 mAh/cm2."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "F. Schomburg, A. Schmidt and F. Röder, Interaction between Formation Protocol and Electrolyte Composition during Solid-Electrolyte Interphase Formation: A Model-Supported Investigation - Dataset, Zenodo (2025), technical information in the dataset's description",
+    "source_url": "https://doi.org/10.5281/zenodo.15688067",
+    "citation": "https://doi.org/10.5281/zenodo.15688067",
+    "retrieved_at": 1798329600,
+    "comment": "The dataset is under CC BY 4.0, and raw.text of nominal_capacity quotes the technical information in its DataCite description. The article it supports, Schomburg et al., Journal of Energy Storage 143 (2026) 119275 (https://doi.org/10.1016/j.est.2025.119275, CC BY 4.0), refused automated access on 27 December 2026 and was not read. Its authors' affiliations were read in the article's OpenAlex record (https://openalex.org/W4416796422).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.15688067 holds formation, capacity, pseudo-OCV, pulse, impedance and ageing records of 19 three-electrode cells, ID_Test_1 to ID_Test_19, tested at 40 °C with four electrolytes and two formation protocols, which its DB.xlsx lists per cell. Its description says that all experiments used PAT-cells of EL-Cell GmbH in a three-electrode configuration with a lithium reference, with high-energy artificial graphite and NMC622 electrodes of CustomCells Holding GmbH punched into 18 mm discs, a Whatman GF/A glass fibre separator with a Li|Li+ reference ring and 200 µL of electrolyte. It bases the currents on a nominal capacity of 8.9 mAh, calculated from a nominal areal cathode capacity of 3.5 mAh/cm2 (quoted in raw.text of nominal_capacity).",
+    "The manufacturer is the University of Bayreuth. The dataset's description says that the cells were assembled in an argon-filled glovebox following EL-Cell's guidelines, from electrodes, separators and electrolytes that it names as products of CustomCells, Whatman and E-Lyte Innovations, and all three creators of the dataset give the Bavarian Center for Battery Technology as their affiliation. The five authors of the article give the Bavarian Center for Battery Technology (BayBatt), University of Bayreuth, as affiliation, and BayBatt's website sits under the university's web domain (https://www.baybatt.uni-bayreuth.de/en/index.html). manufacturer therefore names the university and links its organization record. EL-Cell made the test cell housing and CustomCells the electrodes; neither is the maker of the assembled cells. The model is a description rather than a designation, and 'Schomburg 2025' in it refers to the dataset. The record describes the cells of that dataset only.",
+    "cell_format is other, because a PAT-Cell is a reusable test cell housing and none of the listed formats. cell_configuration three_electrode_cell and reference_electrode follow the description's three-electrode configuration with a lithium reference ring. positive_electrode_basis NMC622 and negative_electrode_basis graphite are the electrode materials it names, and the dataset also holds half-cell reference curves of both. product_type is research. The electrolyte differs between the cells (1 M LiPF6 in EC:DEC, EC:EMC, EC:DMC or EC:EMC:DMC, each with 2 % VC) and is not part of this record.",
+    "The files hold currents of 0.445, 1.78, 2.67, 4.45 and 8.9 mA, which are C/20 to 1C of 8.9 mAh, and the C/20 formation discharges of the five cells checked (ID_Test_1, 5, 10, 15 and 19) delivered 9.2 to 9.8 mAh. The cells were cycled between 2.9 and 4.2 V at 40 °C. These are settings of the authors' tests, not cell specifications. Voltage limits, dimensions, mass, internal resistance and cycle life of the cell are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against the DataCite description of the dataset doi 10.5281/zenodo.15688067 and its staged files, and the maker against the OpenAlex record of doi 10.1016/j.est.2025.119275 and BayBatt's website (read 2026-12-27)."
+  }
+}
