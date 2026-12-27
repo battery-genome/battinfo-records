@@ -1,0 +1,56 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/gppx-4mxe-22vh-hjyr",
+    "short_id": "gppx4m",
+    "identifier": "cell-spec:gppx-4mxe-22vh-hjyr",
+    "name": "BAK LP-503562-IS-3",
+    "model": "LP-503562-IS-3",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "BAK",
+      "id": "https://w3id.org/battinfo/organization/9hkp-kfvx-hawe-fb0e"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.1,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "3.7 V LiPo batteries (model LP-503562-IS-3 manufactured by BAK Technology, nominal capacity 1.1 Ah) have been cycled by means of a source measure unit (SMU)."
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "3.7 V LiPo batteries (model LP-503562-IS-3 manufactured by BAK Technology, nominal capacity 1.1 Ah) have been cycled by means of a source measure unit (SMU)."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "M. Galeotti, L. Cinà, C. Giammanco, A. Di Carlo, F. Santoni, A. De Angelis, A. Moschitta and P. Carbone, LiPo batteries dataset: Capacity, electrochemical impedance spectra, and fit of equivalent circuit model at various states-of-charge and states-of-health, Data Brief 50 (2023) 109561, Abstract, Specifications Table, Value of the Data and Fig. 8",
+    "source_url": "https://doi.org/10.1016/j.dib.2023.109561",
+    "citation": "https://doi.org/10.1016/j.dib.2023.109561",
+    "retrieved_at": 1798329600,
+    "comment": "The article is under CC BY 4.0 and was read in the full text served by Europe PMC (PMC10518458), which has no page numbers; raw.text quotes the row 'How the data were acquired' of its Specifications Table. It describes the dataset https://doi.org/10.17632/stcppt2r68.1 (CC BY 4.0), whose description names the same maker and model. The related article Galeotti et al., Energy 89 (2015) 678-686 (https://doi.org/10.1016/j.energy.2015.05.148) is closed access and was not read.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/stcppt2r68.1 holds capacity, impedance and stress-discharge data of five cells, LiPO_1 to LiPO_5, and its description begins 'BAK Technology LiPo Battery model LP-503562-IS-3'. Its data article (Galeotti et al., Data in Brief 50 (2023) 109561, https://doi.org/10.1016/j.dib.2023.109561) calls the five cells 3.7 V LiPo batteries of model LP-503562-IS-3 manufactured by BAK Technology with a nominal capacity of 1.1 Ah, and says they are of the same manufacturer and model. nominal_capacity and nominal_voltage carry these values (quoted in raw.text). manufacturer links the existing BAK organization record, whose alternate names include BAK and China BAK Battery; the two sources write BAK Technology.",
+    "chemistry Li-ion follows 'LiPo' (lithium-ion polymer) in both sources. cell_format pouch rests on the same word and on the photograph of the test set-up in Fig. 8 of the data article, which shows the cell as a flat rectangular package; neither source uses the word pouch. No source gives the cell's dimensions or mass, so size code, dimensions and mass are not set.",
+    "The standard charge (1 A to 4.2 V, then 4.2 V until the current falls to 0.2 A), the standard discharge at 1 A to 2.75 V, the stress discharge at 3 A to 2.75 V, the cell temperature of 25 °C and the end of life at 70 % of the nominal capacity are settings of the authors' tests, not cell specifications. The first standard discharges (cycle 0 in each cell's Capacity_std.csv) gave 0.99 to 1.04 Ah. Voltage limits, current and temperature limits, electrode materials, internal resistance and cycle life are not stated and are not set.",
+    "No data sheet of BAK for this model was found. A web search on 27 December 2026 found distributor listings and a seller's specification of 2012, issued under the name Dubilier, for a battery 'LP-503562-1S-3' with a protection circuit module; it is not a BAK document and no value is taken from it. The 2015 article that the dataset cites is closed access and was not read; its abstract names no cell."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against the Abstract, Specifications Table, Value of the Data and Fig. 8 of Data Brief 50 (2023) 109561 (Europe PMC PMC10518458) and the description of the dataset doi 10.17632/stcppt2r68.1 (read 2026-12-27)."
+  }
+}
