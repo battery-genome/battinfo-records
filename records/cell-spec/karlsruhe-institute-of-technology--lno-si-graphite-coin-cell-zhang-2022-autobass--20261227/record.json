@@ -1,9 +1,9 @@
 {
   "schema_version": "0.2.0",
   "cell_spec": {
-    "id": "https://w3id.org/battinfo/id/1001/spec/6z4w-2q8f-p7p3-j3xz",
-    "short_id": "6z4w2q",
-    "identifier": "cell-spec:6z4w-2q8f-p7p3-j3xz",
+    "id": "https://w3id.org/battinfo/id/1001/spec/w1xm-sb9n-bpbt-bkdm",
+    "short_id": "w1xmsb",
+    "identifier": "cell-spec:w1xm-sb9n-bpbt-bkdm",
     "name": "LNO/Si-graphite coin cell assembled by the AutoBASS robot (Zhang 2022)",
     "model": "LNO/Si-graphite coin cell (Zhang 2022 AutoBASS)",
     "manufacturer": {
@@ -16,6 +16,7 @@
     "positive_electrode_basis": "LNO",
     "negative_electrode_basis": "silicon-graphite",
     "product_type": "research",
+    "size_code": "R2032",
     "rechargeable": true
   },
   "properties": {
@@ -34,18 +35,18 @@
     "source_url": "https://doi.org/10.1039/D2DD00046F",
     "citation": "https://doi.org/10.1039/D2DD00046F",
     "retrieved_at": 1798329600,
-    "comment": "The published article (CC BY 3.0) refused automated access on 27 December 2026. It was read in the authors' preprint (https://doi.org/10.26434/chemrxiv-2022-vt2n9, copy in the KIT repository https://doi.org/10.5445/IR/1000151884, CC BY-NC-ND 4.0, sha256 13ae594e26bbb9a7bc69c3bb37ba6c62d2ec8265a0f1dbe9749be3607574b6d8), which is cited, not quoted. raw.text of nominal_capacity quotes READMEAutoBassPaperData.txt of the dataset https://doi.org/10.5281/zenodo.7299473 (CC BY 4.0, sha256 9658652c64352eb532aed7d2cc3c959946eabbea45a8ea87b5c569bde2ae06ef).",
+    "comment": "The published article (CC BY 3.0) refused automated access on 27 December 2026. It was read in the authors' preprint (https://doi.org/10.26434/chemrxiv-2022-vt2n9, copy in the KIT repository https://doi.org/10.5445/IR/1000151884, CC BY-NC-ND 4.0, sha256 13ae594e26bbb9a7bc69c3bb37ba6c62d2ec8265a0f1dbe9749be3607574b6d8), which is cited, not quoted. raw.text of nominal_capacity quotes READMEAutoBassPaperData.txt of the dataset https://doi.org/10.5281/zenodo.7299473 (CC BY 4.0, sha256 9658652c64352eb532aed7d2cc3c959946eabbea45a8ea87b5c569bde2ae06ef). size_code follows the README of https://github.com/Helge-Stein-Group/AutoBASS (MIT), read in its versions b88874d (May 2022), 2bf45c0 (October 2022) and the current one. Table 1 of Rahmanian et al., npj Computational Materials 10 (2024) 100 (https://doi.org/10.1038/s41524-024-01286-7, CC BY 4.0), read in the KIT repository copy https://doi.org/10.5445/IR/1000171070, lists the cells as self-made coin cells with their nominal capacity.",
     "battinfo_version": "0.8.2"
   },
   "notes": [
     "The dataset https://doi.org/10.5281/zenodo.7299473 holds the cycling records of the cells that the automatic battery assembly system AutoBASS made for Zhang et al., Digital Discovery 1 (2022) 755-762 (https://doi.org/10.1039/D2DD00046F). Its description calls them cells made for that publication and points to the robot that made them. The authors' preprint of the article describes them as coin cells with LiNiO2 (LNO) cathodes supplied by BASF (14 mm discs, 3.1 mAh/cm2 as specified by the supplier), Si@graphite composite anodes supplied by CIDETEC (15 mm discs, 3.2 mAh/cm2), 16 mm glass fibre separators, coin cell parts from Pi-KEM and two portions of 15.7 µL of 1 M LiPF6 in EC:EMC 3:7 by weight without additives, assembled by the robot in a glovebox and crimped.",
-    "The manufacturer is the Karlsruhe Institute of Technology. The preprint presents AutoBASS as the authors' own robot for assembling cells of in-house developed chemistries, and all four authors give as affiliations the Helmholtz Institute Ulm and the Institute of Physical Chemistry, Karlsruhe Institute of Technology. The Helmholtz Institute Ulm is an institute of the Karlsruhe Institute of Technology (ROR https://ror.org/034rhsb33 names https://ror.org/04t3en479 as its parent), so manufacturer links the Karlsruhe Institute of Technology's organization record. The model is a description rather than a designation, and 'Zhang 2022 AutoBASS' in it refers to the dataset and its robot. The record describes the cells of that dataset only.",
-    "cell_format is coin. The preprint calls the cells CR2023 in its abstract, its methods and the caption of its Fig. 1. The label may be a transposition of CR2032, the common size, and no source settles it, so size_code is not set. positive_electrode_basis LNO (LiNiO2, which has no recognised label) and negative_electrode_basis silicon-graphite follow the preprint. product_type is research.",
-    "The README gives 0.004617 A as the 1C rate and 0.0004617 A as C/10, so nominal_capacity carries the 4.617 mAh on which those C-rates are based (raw.text quotes step 6 of the README); the README's own sentence on the calculated capacity is left blank. The files confirm currents of 4.62 mA and 0.46 mA, and the four C/10 formation discharges of the cells checked delivered 3.85 to 4.40 mAh. The preprint reports a mean discharge capacity of 4.16 mAh in formation cycles at C/20. The charge to 4.2 V with a constant-voltage step and the discharge to 2.5 V are settings of the tests, not cell specifications. The README describes four formation cycles at C/10 and the preprint three at C/20, and the files follow the README. Dimensions, mass, internal resistance and cycle life are not stated and are not set."
+    "The manufacturer is the Karlsruhe Institute of Technology. The preprint presents AutoBASS as the authors' own robot for assembling cells of in-house developed chemistries, and all four authors give as affiliations the Helmholtz Institute Ulm and the Institute of Physical Chemistry, Karlsruhe Institute of Technology. Rahmanian et al. (2024) place the measurements of these cells at the Institute of Physical Chemistry of KIT. The Helmholtz Institute Ulm is an institute of the Karlsruhe Institute of Technology (ROR https://ror.org/034rhsb33 names https://ror.org/04t3en479 as its parent), so manufacturer links the Karlsruhe Institute of Technology's organization record. The model is a description rather than a designation, and 'Zhang 2022 AutoBASS' in it refers to the dataset and its robot. The record describes the cells of that dataset only.",
+    "cell_format is coin. size_code is R2032. The dataset's description points to https://github.com/Helge-Stein-Group/AutoBASS for the robot that made the cells, and that repository's README says that the robot assembles CR2032 coin cells by the standard procedure recommended by BIG-MAP (its versions of May and October 2022 and its current version, read on 2026-12-27). The preprint writes CR2023 in its abstract, its methods and the caption of its Fig. 1, which is not a standard coin cell size and is read here as a transposition of CR2032. positive_electrode_basis LNO (LiNiO2, which has no recognised label) and negative_electrode_basis silicon-graphite follow the preprint. product_type is research.",
+    "The README gives 0.004617 A as the 1C rate and 0.0004617 A as C/10, so nominal_capacity carries the 4.617 mAh on which those C-rates are based (raw.text quotes step 6 of the README); the README's own sentence on the calculated capacity is left blank. The files confirm currents of 4.62 mA and 0.46 mA, and the four C/10 formation discharges of the cells checked delivered 3.85 to 4.40 mAh. The preprint reports a mean discharge capacity of 4.16 mAh in formation cycles at C/20. The charge to 4.2 V with a constant-voltage step and the discharge to 2.5 V are settings of the tests, not cell specifications. The README describes four formation cycles at C/10 and the preprint three at C/20, and the files follow the README. Dimensions, mass, internal resistance and cycle life are not stated and are not set. Table 1 of Rahmanian et al., npj Computational Materials 10 (2024) 100 (https://doi.org/10.1038/s41524-024-01286-7, CC BY 4.0), which cites this dataset, lists 43 of these cells as self-made coin cells with a nominal capacity of 0.004618 Ah and LNO against graphite as chemistry."
   ],
   "editorial": {
     "review_status": "draft",
     "promoted_at": "2026-12-27",
-    "note": "Each value checked against the methods of the preprint of Digital Discovery 1 (2022) 755-762 and the description, README and staged files of the dataset doi 10.5281/zenodo.7299473 (read 2026-12-27)."
+    "note": "Each value checked against the methods of the preprint of Digital Discovery 1 (2022) 755-762 and the description, README and staged files of the dataset doi 10.5281/zenodo.7299473, the README of the AutoBASS repository, and Table 1 of npj Comput. Mater. 10 (2024) 100 (read 2026-12-27)."
   }
 }
