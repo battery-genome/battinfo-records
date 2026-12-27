@@ -1,0 +1,145 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/fmgx-gwj3-y5gf-713t",
+    "short_id": "fmgxgw",
+    "identifier": "cell-spec:fmgx-gwj3-y5gf-713t",
+    "name": "Melasta SLPBB142124",
+    "model": "SLPBB142124",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Melasta",
+      "id": "https://w3id.org/battinfo/organization/7t5k-fzsr-4h6d-2gyr"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LCO",
+    "negative_electrode_basis": "graphite",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 6.8,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity: 6.8 Ah",
+        "page": 2
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Voltage operating range: 3 V–4.2 V",
+        "page": 2
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Voltage operating range: 3 V–4.2 V",
+        "page": 2
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 13.6,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Maximum continuous charge: 2 C",
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 102.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Maximum continuous discharge: 15 C",
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 124.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Weight: 124 g",
+        "page": 2
+      }
+    },
+    "width": {
+      "value": 42.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Dimensions: 42 × 125 × 10.7 mm (W × H × T)",
+        "page": 2
+      }
+    },
+    "length": {
+      "value": 125.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Dimensions: 42 × 125 × 10.7 mm (W × H × T)",
+        "page": 2
+      }
+    },
+    "thickness": {
+      "value": 10.7,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Dimensions: 42 × 125 × 10.7 mm (W × H × T)",
+        "page": 2
+      }
+    },
+    "operating_temperature_min": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Operating temperature: −20–60 °C",
+        "page": 2
+      }
+    },
+    "operating_temperature_max": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Operating temperature: −20–60 °C",
+        "page": 2
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "A. Schommer, D. D. Sciortino, D. Morrey, G. Collier, Experimental investigation of power available in lithium-ion batteries, J. Power Sources 618 (2024) 235168, Table 1; A. Schommer, M. Orozco Corzo, P. Henshall, D. Morrey, G. Collier, Stack pressure on lithium-ion pouch cells: A comparative study of constant pressure and fixed displacement devices, J. Power Sources 629 (2025) 236019, Table 1",
+    "source_url": "https://doi.org/10.1016/j.jpowsour.2024.235168",
+    "citation": "https://doi.org/10.1016/j.jpowsour.2024.235168",
+    "retrieved_at": 1797984000,
+    "comment": "Both are peer-reviewed open-access articles under CC BY 4.0. Every property value is from Table 1 of the first (page 2); raw.text quotes its rows and raw.page is its page number. Table 1 of the second (https://doi.org/10.1016/j.jpowsour.2024.236019, page 3) gives the same values and adds the anode material.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Model and manufacturer: Table 1 ('Cell specifications') of Schommer et al., J. Power Sources 618 (2024) 235168 (https://doi.org/10.1016/j.jpowsour.2024.235168, page 2) and of Schommer et al., J. Power Sources 629 (2025) 236019 (https://doi.org/10.1016/j.jpowsour.2024.236019, page 3) gives the cell as Melasta SLPBB142124. Section 2.1 of the first article describes the tested cells as fresh Melasta 6.8 Ah lithium cobalt oxide (LCO) cells. The datasets of the two articles (https://doi.org/10.5281/zenodo.12543440 and https://doi.org/10.5281/zenodo.13755167) describe the cell as a Melasta LCO 6.8Ah pouch cell and name no model; a third dataset by two of the same authors (https://doi.org/10.5281/zenodo.17334615) describes its cells in the same words. manufacturer links the existing Melasta organization record, whose name is written MELASTA.",
+    "Every property value is taken from Table 1 of the first article (page 2); raw.text quotes its rows and raw.page is its page number. Table 1 of the second article (page 3) gives the same values. No manufacturer datasheet for this model was found on the maker's website, so no value comes from one.",
+    "charging_voltage (4.2 V) and discharging_cutoff_voltage (3.0 V) are the two ends of the table's voltage operating range, 3 V to 4.2 V. operating_temperature_min and operating_temperature_max are the ends of its operating temperature range, −20 to 60 °C; the table gives no separate ranges for charge and discharge.",
+    "The table states the current limits as C-rates, 2C for continuous charge and 15C for continuous discharge. maximum_continuous_charging_current (13.6 A) and maximum_continuous_discharging_current (102 A) are these C-rates at the nominal capacity of 6.8 Ah; the amperes are computed, not stated.",
+    "The table gives the dimensions as 42 × 125 × 10.7 mm (W × H × T), recorded as width, length and thickness; length is the dimension the table calls the height, as in the repository's other pouch and prismatic records. The table does not say whether the 125 mm includes the tabs, and it gives no tolerances. mass is the table's weight of 124 g.",
+    "Electrodes: the positive electrode is lithium cobalt oxide (LiCoO2), recorded as LCO, in Table 1 of both articles. The negative electrode, graphite, is given in Table 1 of the second article only.",
+    "Neither article states a nominal voltage, nominal energy, minimum capacity, internal resistance, cycle life, standard charge or discharge current, pulse limit or size code; these fields are not set."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
+    "note": "Each value checked against Table 1 of J. Power Sources 618 (2024) 235168 (page 2) and Table 1 of J. Power Sources 629 (2025) 236019 (page 3), read on the rendered pages."
+  }
+}
