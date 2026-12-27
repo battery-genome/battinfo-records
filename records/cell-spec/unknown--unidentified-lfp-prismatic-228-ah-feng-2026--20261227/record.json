@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/3f9b-nwv4-x31v-7sf9",
+    "short_id": "3f9bnw",
+    "identifier": "cell-spec:3f9b-nwv4-x31v-7sf9",
+    "name": "Unidentified prismatic LFP 228 Ah cell (Feng 2026)",
+    "model": "unidentified LFP prismatic 228 Ah (Feng 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 228,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "To address the issue of performance degradation due to calendar aging caused by long-term storage of mining power batteries before shipment and installation underground, this paper presents a comprehensive dataset of measured electrical and physical performance data from the early stages of calendar aging for 228 Ah commercial prismatic lithium iron phosphate cells under multi-temperature, multi-SOC coupled conditions."
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "dc_internal_resistance": {
+      "value": 0.4,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "max_value": 0.4
+    },
+    "mass": {
+      "value": 4200.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "min_value": 3990.0,
+      "max_value": 4410.0
+    },
+    "length": {
+      "value": 200.0,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "width": {
+      "value": 175.0,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "thickness": {
+      "value": 54.0,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "maximum_charging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "cycle_life": {
+      "value": 2500,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The rated cycle life of these 228 Ah cells is 2500 cycles; therefore, the contribution from cycle aging is minor."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "J. Feng, L. Sun, X. Zhan, M. Shao and G. Liu, Dataset for multi-dimensional electrical performance characterization of large-capacity mining power lithium-ion batteries in early calendar aging under temperature-SOC coupling, Data Brief 69 (2026) 113330, Data Description with Fig. 1 (Structure and main parameters of 228 Ah MPLIB) and Experimental Design, Materials and Methods",
+    "source_url": "https://doi.org/10.1016/j.dib.2026.113330",
+    "citation": "https://doi.org/10.1016/j.dib.2026.113330",
+    "retrieved_at": 1798329600,
+    "comment": "The article is under CC BY-NC 4.0; it is cited, not quoted. It was read in the full text served by Europe PMC (PMC13695130), which has no page numbers, and its Fig. 1 in the image served by PubMed Central. It describes the dataset https://doi.org/10.17632/dhr726bk6z.1, of which https://doi.org/10.17632/dhr726bk6z.2 (CC BY 4.0) is version 2. raw.text of nominal_capacity quotes the dataset's description, and raw.text of cycle_life its README.txt (sha256 62d6c229eef2c83e8d474ae19ca7e2efe648bbe3ea0add07d1d8e732743752c5).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/dhr726bk6z.2 holds capacity, HPPC, static OCV, state-of-charge adjustment and impedance tests and thickness and mass records of six cells, B1 to B6, stored at 25, 45 and 60 °C and 30 to 100 % state of charge between check-ups at 25 °C. Its description calls them 228 Ah commercial prismatic lithium iron phosphate cells (quoted in raw.text of nominal_capacity), and its README.txt six commercial 228 Ah prismatic LFP mining-power cells. The data article Feng et al., Data in Brief 69 (2026) 113330, describes the same six cells. The table in its Fig. 1 and its Data Description give a nominal capacity of 228 Ah, a nominal voltage of 3.2 V, charge and discharge cut-off voltages of 3.65 V and 2.5 V, an internal resistance of at most 0.4 mΩ (the text calls it the DC internal resistance), a size of 200 x 175 x 54 mm (L x W x D), a mass of 4.20 ± 0.21 kg and a charging temperature of 0 to 55 °C. The record carries these values, the dimensions as length, width and thickness in that order. The internal resistance is a bound and is carried as value and as max_value; the mass carries its tolerance as min_value and max_value. The drawing in Fig. 1 gives the body as 207 ± 0.6 by 174.6 ± 0.5 by 53.8 mm; those drawing values are not recorded.",
+    "cycle_life is the 2500 cycles that README.txt gives as the rated cycle life of these cells (quoted in raw.text), and the article says that this cell model can reach 2,500 cycles. Neither gives test conditions or an end-of-life criterion, so value_basis is Nominal rather than Rated. The table in Fig. 1 lists LiFePO4 (LFP) under 'Anode material'; the article's text, the dataset's description and its title call the cells lithium iron phosphate cells, and positive_electrode_basis LFP follows them. The negative electrode material is not stated and is not set.",
+    "The manufacturer and model are not known. No maker or model is named in the dataset's title, description, README.txt, Variable Dictionary.docx, code overview, folder names or file names, nor in the data article, whose photograph of the cell in Fig. 1 has the label area covered. The article cites two earlier papers by the first author for the cells (https://doi.org/10.1016/j.measurement.2024.115982 and the MMEAT conference paper https://doi.org/10.1117/12.3046566); both are closed access and were not read, and the abstract of the second names no cell. The folder names and README.txt give each cell's barcode, L162318B0008, L162318A0001, L162318C0003, L162318D0008 and L162318E0007 for B1 to B5 and 00GCB7B1633002C9K0000140 for B6. No source says whose codes these are, and B6's code has another form than the other five, while the dataset and the article describe all six as cells of the same kind. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Feng 2026' in it refers to the dataset (Mendeley Data, 2026). The record describes the cells of that dataset only.",
+    "The storage temperatures and states of charge, the 25 °C check-ups and the measured capacities, resistances, thicknesses and masses are conditions and measurements of the authors' tests, not cell specifications. Size code and current limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against the Data Description and Fig. 1 of Data Brief 69 (2026) 113330 (Europe PMC PMC13695130) and the description and README.txt of the dataset doi 10.17632/dhr726bk6z.2 (read 2026-12-27)."
+  }
+}

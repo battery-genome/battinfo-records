@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/nh6p-33t6-egnt-c6r3",
+    "short_id": "nh6p33",
+    "identifier": "cell-spec:nh6p-33t6-egnt-c6r3",
+    "name": "Unidentified 27 Ah Li-ion cell (Zhang 2020)",
+    "model": "unidentified 27 Ah (Zhang 2020)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "unknown",
+    "chemistry": "Li-ion",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 27,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The lithium-ion batteries with the nominal capacity of 27Ah operated under three different modes: constant-current and constant-voltage (CC-CV) charge mode, constant-current (CC) discharge mode and relaxation mode."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "S. Zhang, Data for: A data-driven coulomb counting method for state of charge calibration and estimation of lithium-ion battery, version 1, Mendeley Data, 2020, description and the text file Lithium-ion battery cycling experiment.txt of the archive Experimental data.zip",
+    "source_file": "Experimental data/Lithium-ion battery cycling experiment.txt",
+    "source_url": "https://doi.org/10.17632/c5dxwn6w92.1",
+    "citation": "https://doi.org/10.17632/c5dxwn6w92.1",
+    "retrieved_at": 1798329600,
+    "file_hash": "fc8e58cce017e068e90c1f92244cd821c0614b0a461520fa06650e2737fd45ce",
+    "comment": "The dataset is under CC0 1.0. raw.text quotes the text file Lithium-ion battery cycling experiment.txt inside its archive Experimental data.zip, and file_hash is the sha256 of that file, not of the archive. The dataset supplements S. Zhang, X. Guo, X. Dou and X. Zhang, Sustain. Energy Technol. Assess. 40 (2020) 100752 (https://doi.org/10.1016/j.seta.2020.100752), which is closed access and was not read.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The text file of the dataset https://doi.org/10.17632/c5dxwn6w92.1 describes lithium-ion batteries with a nominal capacity of 27Ah, cycled with a constant-current constant-voltage charge, a constant-current discharge and a rest; raw.text quotes its first sentence. The folders Cell 1 and Cell 2 hold the charge, discharge and rest stages of 100 cycles of two such cells, and this record describes them. nominal_capacity is that 27 Ah, and chemistry Li-ion follows the same text and the dataset's title.",
+    "The manufacturer and model are not known. No maker is named in the dataset's description ('Lithium-ion battery cycling experiment'), its category ('Lithium Battery'), its text file, its folder and file names (Charging stage.xlsx, Discharging stage.xlsx and Relaxation stage.xlsx in each cell folder) or its six workbooks, whose sheets are named 1 to 100 and hold numbers only. The dataset supplements Zhang et al., Sustain. Energy Technol. Assess. 40 (2020) 100752 (https://doi.org/10.1016/j.seta.2020.100752). That article is closed access and its full text was not read; its abstract names no cell, and a web search on 27 December 2026 found no other source that names the cell. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Zhang 2020' in it refers to the dataset (Mendeley Data, 2020). The record describes the cells of that dataset only.",
+    "The 1C charge to 4.2 V with a constant-voltage hold until the current falls to 0.1C, the 3C discharge to 2.75 V and the 30 min rest in the text file are settings of the authors' tests, not cell specifications. Format, electrode materials, voltage limits, dimensions, mass and current and temperature limits are not stated; cell_format is unknown and the other fields are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against Lithium-ion battery cycling experiment.txt in the archive Experimental data.zip of the dataset doi 10.17632/c5dxwn6w92.1 (read 2026-12-27)."
+  }
+}
