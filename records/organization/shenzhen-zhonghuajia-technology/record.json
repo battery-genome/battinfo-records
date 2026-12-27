@@ -7,7 +7,9 @@
     "type": "Manufacturer",
     "legal_name": "Shenzhen Zhonghuajia Technology Co., Ltd.",
     "alternate_name": [
-      "深圳市种花家科技有限公司"
+      "深圳市种花家科技有限公司",
+      "Selian Energy",
+      "HAKADI"
     ],
     "location": {
       "address_country": "CN",
@@ -22,7 +24,7 @@
     "source_url": "https://doi.org/10.3390/batteries11110420"
   },
   "notes": [
-    "Name and location are those that Droese et al., Batteries 11 (2025) 420 (https://doi.org/10.3390/batteries11110420, CC BY 4.0, Section 2.1) give for the manufacturer of the LFP, LTO and sodium-ion 18650 cells of their study: Shenzhen Zhonghuajia Technology Co., Ltd., Shenzhen, China. The article names Hakadi Batteries as the vendor through which the cells were sold.",
-    "The Chinese name is the one printed beside the English name in the head of the company's specification for its sodium-ion cell 18650E-1500 (version A of 2023-06-10), read on 2026-12-27 in a copy at https://beyondlogic.org/pdf/HKD-18650-3V-1500.pdf. The company's own website was not read, so url, founding date and identifiers are not set."
+    "Name and location are those that Droese et al., Batteries 11 (2025) 420 (https://doi.org/10.3390/batteries11110420, CC BY 4.0, Section 2.1) give for the manufacturer of the LFP, LTO and sodium-ion 18650 cells of their study: Shenzhen Zhonghuajia Technology Co., Ltd., Shenzhen, China. The article names Hakadi Batteries as the vendor through which the cells were sold. HAKADI is a brand of the same business. The contact block of the company's specification for its sodium-ion cell 18650E-1500 gives the website www.selianenergy.com, that site sells cells under the HAKADI brand (read on 2026-12-27), and Bischof et al., Journal of Power Sources Advances 27 (2024) 100148 (https://doi.org/10.1016/j.powera.2024.100148, CC BY 4.0, Section 2) describe HAKADI as the battery brand of Selian Energy. Selian Energy and HAKADI are listed as alternate names.",
+    "The Chinese name is the one printed beside the English name in the head of the company's specification for its sodium-ion cell 18650E-1500 (version A of 2023-06-10), read on 2026-12-27 in a copy at https://beyondlogic.org/pdf/HKD-18650-3V-1500.pdf, sha256 6b3ce9a9211197a7877b235d6ff23eef07ec619ba2a6e7cd7f16b271bd1f503a. The website https://selianenergy.com presents Selian Energy as a seller of batteries and does not name Shenzhen Zhonghuajia Technology on the pages read, so url is not set. Founding date and identifiers are not set."
   ]
 }
