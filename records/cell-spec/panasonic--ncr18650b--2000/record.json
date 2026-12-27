@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/2q5a-72xq-w0qx-ph2h",
     "short_id": "2q5a72",
@@ -14,46 +14,181 @@
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
     "size_code": "R18650",
-    "year": 2000,
+    "datasheet_revision": "13.11 R1",
     "rechargeable": true
   },
   "properties": {
     "nominal_capacity": {
       "value": 3.35,
-      "unit": "Ah"
+      "typical_value": 3.35,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_capacity": {
+      "value": 3.25,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "rated_capacity": {
+      "value": 3.2,
+      "min_value": 3.2,
+      "unit": "Ah",
+      "value_basis": "Rated",
+      "raw": {
+        "page": 1
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 1.625,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "charging_time": {
+      "value": 4.0,
+      "unit": "h",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "mass": {
-      "value": 0.045,
-      "unit": "kg"
+      "value": 48.5,
+      "max_value": 48.5,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "diameter": {
-      "value": 0.018600000000000002,
-      "unit": "m"
+      "value": 18.5,
+      "max_value": 18.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 65.3,
+      "max_value": 65.3,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "energy_density": {
+      "value": 676,
+      "unit": "Wh/L",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "specific_energy": {
+      "value": 243,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
-    "source_file": "Panasonic__NCR18650B.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "fd4a44102e6c34589256774d0d6643a758105ab6e36e55cd118331c6708cfd82"
+    "source_name": "Panasonic, NCR18650B lithium-ion cell data sheet, one page, VERSION 13.11 R1 (copyright 2012 SANYO Energy (U.S.A.) Corporation)",
+    "source_file": "NCR18650B.PDF",
+    "source_url": "https://doi.org/10.17632/vfd3f3srfk.2",
+    "citation": "https://doi.org/10.17632/vfd3f3srfk.2",
+    "retrieved_at": 1798329600,
+    "file_hash": "6d0ad29af7b99f1f4a692233c71b7057ac7644c857e335077d8b6b7fc8bd6a03",
+    "comment": "The copy read is the file data_inf/NCR18650B.PDF of the dataset W. Wu and Z. Chen, Battery health prognosis, version 2, Mendeley Data, 2025 (https://doi.org/10.17632/vfd3f3srfk.2, CC BY 4.0), whose sha256 is file_hash; the PDF's metadata name the site alldatasheet.com. The sheet carries Panasonic's name and a plain copyright notice, with no confidentiality line; it is cited, not quoted, and raw.page is its page. A web search on 27 December 2026 found no copy on Panasonic's own website.",
+    "battinfo_version": "0.8.2"
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup.",
-    "Supplemented from datasheet Panasonic__NCR18650B.pdf."
+    "Every property value is taken from Panasonic's one-page NCR18650B data sheet, VERSION 13.11 R1, which carries a copyright line of 2012 for SANYO Energy (U.S.A.) Corporation. The sheet prints no issue date, so year is not set; datasheet_revision carries its version.",
+    "rated_capacity is the sheet's rated capacity of at least 3200 mAh at 20 °C and carries the minimum as value and as min_value. nominal_capacity is the sheet's typical capacity of 3350 mAh at 25 °C, carried as value and typical_value, and minimum_capacity is its minimum capacity of 3250 mAh at 25 °C.",
+    "Mass (48.5 g), diameter (18.5 mm) and height (65.3 mm) are maxima and carry the maximum as both value and max_value; the dimensions are with tube. nominal_continuous_charging_current and charging_time are the sheet's standard charge (CC-CV, 1625 mA, 4.20 V, 4.0 h), and below 10 °C the sheet asks for charging at 0.25C. energy_density (676 Wh/l) and specific_energy (243 Wh/kg) are based on bare cell dimensions.",
+    "The sheet's charge, discharge and cycle-life curves use a charge of at most 0.5C to 4.20 V with a 65 mA cut-off and discharges to 2.50 V at 25 °C, and the cycle-life curve ends at 500 cycles. These are conditions of the curves. The sheet states no maximum charge or discharge current, discharge cut-off voltage, internal resistance or cycle life as a specification, and none is set. Electrode materials are not stated and are not set.",
+    "Versions of this record published before this one gave a mass of 45 g and a diameter of 18.6 mm, which the sheet contradicts, and the year 2000, which is in no source read. They had no rated or minimum capacity, height, charging current, charging time, temperature limits or energy densities. Their nominal capacity (3.35 Ah), nominal voltage (3.6 V) and charging voltage (4.2 V) agree with the sheet and are kept, as are name, model, manufacturer, cell format, chemistry and size code. Those versions were built from a local file Panasonic__NCR18650B.pdf (sha256 fd4a44102e6c34589256774d0d6643a758105ab6e36e55cd118331c6708cfd82), which is not the file read for this version."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "draft",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "note": "Each property value and the provenance checked against Panasonic's NCR18650B data sheet, VERSION 13.11 R1 (read 2026-12-27)."
   }
 }
