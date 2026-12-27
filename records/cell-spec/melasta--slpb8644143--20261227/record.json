@@ -1,0 +1,199 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/47y6-hjnz-fhvn-e8w4",
+    "short_id": "47y6hj",
+    "identifier": "cell-spec:47y6-hjnz-fhvn-e8w4",
+    "name": "Melasta SLPB8644143",
+    "model": "SLPB8644143",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Melasta",
+      "id": "https://w3id.org/battinfo/organization/7t5k-fzsr-4h6d-2gyr"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LCO",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 6.3,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 3.05,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 12.2,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 18.3,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 3,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 3.05,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 91.5,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 137.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 3,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 2.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "width": {
+      "value": 43.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "length": {
+      "value": 144.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "thickness": {
+      "value": 8.3,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "S. Wiegelmann, A. Bensmann and R. Hanke-Rauschenbach, Performance characterization of lithium-ion battery cells within restricted operating range using an extended ragone plot, Applied Energy 389 (2025) 125704, Section 2.1 and Table 1",
+    "source_url": "https://doi.org/10.1016/j.apenergy.2025.125704",
+    "citation": "https://doi.org/10.1016/j.apenergy.2025.125704",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the copy of the repository of Leibniz University Hannover (https://doi.org/10.15488/22735, sha256 971c09ad5fc2e5fac2d879461bda57502c4b5c35688a31ee0cedb914dd03a2cb), on the rendered pages. Every property value is from its Table 1 (page 4); raw.page is its printed page number and nothing is quoted. The article supplements the dataset https://doi.org/10.5281/zenodo.14214784 (CC BY 4.0), whose description names the cell types and the tested cells. The data sheet that Table 1 cites for this cell was not found and was not seen.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Model and manufacturer: the description of the dataset https://doi.org/10.5281/zenodo.14214784 lists the cell type 'Shenzen Melasta Battery SLPB8644143 (pouch)' with the two tested cells SLPB8644143-353 and SLPB8644143-45. Table 1 ('Data sheet specifications of the analyzed battery cells') of Wiegelmann et al., Applied Energy 389 (2025) 125704 (https://doi.org/10.1016/j.apenergy.2025.125704, page 4) gives cell #2 as Shenzen Melasta Battery, SLPB8644143, pouch. manufacturer links the existing Melasta organization record, whose name is written MELASTA.",
+    "Every property value is taken from Table 1 of the article (page 4), which cites the product specification of Shenzhen Melasta Battery Co., Ltd. for a polymer Li-ion cell 3.7V 6100mAh 15C, model SLPB8644143, of March 2023. That specification was not found, so no value comes from it directly. The table gives a nominal capacity of 6.3 Ah, an internal resistance of 2.0 mΩ at 1 kHz, a nominal voltage of 3.7 V, voltage limits of 3.0 and 4.2 V, nominal currents of 3.05 A (0.5C) for charge and discharge, a maximum discharge current of 91.5 A (15C), a pulse discharge current of 137 A (about 22.5C, at most 3 s), a maximum charge current of 12.2 A (2C), a pulse charge current of 18.3 A (3C, at most 3 s), a charge cut-off current of 0.305 A (C/20), a nominal temperature of 20 ± 5 °C and temperature ranges of -20 to 60 °C for discharge and 0 to 45 °C for charge. charging_voltage and discharging_cutoff_voltage are the maximum and minimum cell voltage.",
+    "The currents in the table correspond to a 1C current of 6.1 A, the 6100 mAh in the title of the cited product specification, while the table's nominal capacity is 6.3 Ah. The record keeps both as the table states them: nominal_capacity 6.3 Ah and the currents in amperes.",
+    "The table gives the dimensions as H144 x W43.5 x T8.3 mm, recorded as length, width and thickness; length is the dimension the table calls the height, as in the repository's other pouch and prismatic records. The table does not say whether the height includes the tabs, and it gives no mass.",
+    "Electrodes: Section 2.1 of the article says that the data sheet specifies a positive electrode of lithium cobalt oxide (LCO) and a carbon-based negative electrode, which the authors call usually graphite and Table 1 writes C. positive_electrode_basis is LCO; negative_electrode_basis is not set, because the specified material is carbon without a stated kind.",
+    "In the dataset's files the two cells are cycled between 3.0 and 4.2 V. Their low-current discharges deliver 5.7 Ah (SLPB8644143-353) and 6.3 Ah (SLPB8644143-45), and the constant-power discharges of SLPB8644143-353 about 6.1 Ah. The reduced end-of-charge voltages of 4.1 to 3.8 V in the dataset are settings of the authors' tests. Cycle life, minimum capacity and size code are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against Table 1 and Section 2.1 of Applied Energy 389 (2025) 125704 (page 4), read on the rendered page; cell type and cell labels against the description of the dataset doi 10.5281/zenodo.14214784 (read 2026-12-27)."
+  }
+}

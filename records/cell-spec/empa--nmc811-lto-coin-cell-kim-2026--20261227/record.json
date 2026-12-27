@@ -1,0 +1,43 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/2yxc-np3w-b98n-gjd7",
+    "short_id": "2yxcnp",
+    "identifier": "cell-spec:2yxc-np3w-b98n-gjd7",
+    "name": "Empa NMC811/LTO R2032 coin cell (Kim 2026)",
+    "model": "NMC811/LTO coin cell (Kim 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Empa",
+      "id": "https://w3id.org/battinfo/organization/kt6e-pp3d-3j1x-3nt9"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "LTO",
+    "product_type": "research",
+    "size_code": "R2032",
+    "rechargeable": true
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Y. Kim, A. Moysiadou, K. Egorov, D. Rentsch and C. Battaglia, A Strategy to Prevent Fluorine-Induced Transition Metal Dissolution in Lithium-Ion Batteries, Advanced Energy and Sustainability Research 6 (2025) 2500194, Experimental Section (2.1 and 2.3); cell metadata files of the dataset https://doi.org/10.5281/zenodo.19107066",
+    "source_url": "https://doi.org/10.1002/aesr.202500194",
+    "citation": "https://doi.org/10.1002/aesr.202500194",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the copy of Empa's repository DORA (https://www.dora.lib4ri.ch/empa/item/empa:42074, sha256 845ea967bf98ffc9a28ccf549a32dc00c07b44610819dba49f94d6d5f18aa0dd). The dataset (Y. Kim, A. Moysiadou, K. Egorov, D. Rentsch, G. Kimbell and C. Battaglia, Zenodo, 2026, CC BY 4.0) holds one metadata file per cell, metadata.<cell label>.json, in its archive kiye_dataset_parquet.zip (sha256 3a5e40a8973225e86f8f4b44e02542a0d44ac11a486a668ba463ec49d9e2a8fb); maker, case type, electrode materials and cell labels were read from these 46 files. Nothing is quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.19107066 holds the cycling and impedance records of 46 two-electrode coin cells made for Kim et al., Advanced Energy and Sustainability Research 6 (2025) 2500194 (https://doi.org/10.1002/aesr.202500194). This record describes the 19 cells that pair an NMC811 positive electrode with a lithium titanate (Li4Ti5O12, LTO) negative electrode; their labels all contain NMC-LTO. The other 27 cells have a graphite negative electrode and a record of their own.",
+    "The manufacturer is Empa. Every metadata file names Empa as manufacturer of the cell and of its positive electrode and as the laboratory of the test, and says that the cell was assembled manually. The Experimental Section of the article describes how the authors made the NMC811 electrodes and assembled the coin cells in an argon-filled glovebox, and all five authors give Empa, Swiss Federal Laboratories for Materials Science and Technology, as affiliation. manufacturer links Empa's existing organization record. The model is a description rather than a designation, and 'Kim 2026' in it refers to the dataset (Zenodo, 2026). The record describes the cells of that dataset only. Each cell also carries an Empa cell number in its metadata file (empa__ccid001549 to empa__ccid001594 over the 46 cells).",
+    "cell_format coin and size_code R2032 follow the case type R2032 in every metadata file and the 2032-type coin cells of the article. positive_electrode_basis NMC811 is the LiNi0.8Co0.1Mn0.1O2 of the metadata files, which the article describes as NMC811 (S800, Gelon) coated with carbon black and PVDF in a mass ratio of 94:3:3 and punched into 14 mm discs. negative_electrode_basis LTO is the 15 mm lithium titanate electrode. The article gives its supplier as Targray, on copper foil; the metadata files give Targray on copper for 14 of the cells and Customcells on aluminium for the five cells built in March and April 2024. The article names a Celgard 2325 separator and 1 M LiPF6 or 1 M LiTFSI in EC:EMC 3:7 by volume. The electrolyte salt, the current collector of the positive electrode (aluminium or tantalum) and the spacer differ between the cells and are not part of this record. product_type is research.",
+    "No capacity is set, because it differs from cell to cell. The article gives an NMC811 loading that corresponds to a nominal 0.9 mAh/cm2 for an upper cut-off of 4.3 V against Li/Li+ and 1.1 mAh/cm2 for 4.6 V, and bases the C-rates on 190 or 220 mAh per gram of NMC811. The metadata files give NMC811 loadings of 2.9 to 4.8 mg/cm2 for these 19 cells. In the dataset's files the cells are charged to 2.75 or 3.05 V and their discharges end at 1.25 V; the article gives 1.25 and 3.05 V against LTO as 2.8 and 4.6 V against Li/Li+. The largest discharge of a cell is at most 1.5 mAh. These are settings and results of the authors' tests, not cell specifications. Voltage limits, dimensions, mass and internal resistance are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Maker, format, size and electrode materials checked against the 46 metadata files of the dataset doi 10.5281/zenodo.19107066 and the Experimental Section of Adv. Energy Sustainability Res. 6 (2025) 2500194; voltage windows against the dataset's files (read 2026-12-27)."
+  }
+}
