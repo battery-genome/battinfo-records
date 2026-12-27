@@ -1,0 +1,157 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/tpxw-6fmj-8f8s-djqj",
+    "short_id": "tpxw6f",
+    "identifier": "cell-spec:tpxw-6fmj-8f8s-djqj",
+    "name": "Panasonic ML2020",
+    "model": "ML2020",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Panasonic",
+      "id": "https://w3id.org/battinfo/organization/en1a-v2t1-0qt5-n6w8"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-MnO2",
+    "positive_electrode_basis": "MnO2",
+    "negative_electrode_basis": "Li-Al alloy",
+    "size_code": "R2020",
+    "year": 2024,
+    "datasheet_revision": "R1",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 45.0,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 20,
+          "unit": "°C"
+        },
+        "lower_voltage_limit": {
+          "value": 2.0,
+          "unit": "V"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "charging_voltage": {
+      "value": 3.2,
+      "min_value": 2.8,
+      "max_value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.12,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "mass": {
+      "value": 2.2,
+      "typical_value": 2.2,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 20.0,
+      "max_value": 20.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 2.0,
+      "max_value": 2.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_min": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_max": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "cycle_life": {
+      "value": 1000,
+      "typical_value": 1000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "depth_of_discharge": {
+          "value": 10,
+          "unit": "%"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "Panasonic Energy Co., Ltd., ML2020, Coin-type Manganese Rechargeable Lithium Batteries, data sheet, as of July 2024, marked R1",
+    "source_file": "ML2020_Datasheet_EN.pdf",
+    "source_url": "https://energy.panasonic.com/dam/master/pdf/en/datasheet/coin-rechargeable/ML2020_Datasheet_EN.pdf",
+    "citation": "https://doi.org/10.5281/zenodo.19352687",
+    "retrieved_at": 1798329600,
+    "file_hash": "9d18027d5654fd147ae67078dcf97f377d9687199db7bb878cdec9e0139c30cd",
+    "comment": "Manufacturer's data sheet, identified by the model, its date (as of July 2024) and the mark R1 at the foot of each page; it prints no document number. Downloaded from the manufacturer's website at source_url and saved under the name in source_file, with the sha256 in file_hash. It carries no confidentiality line and is cited by page, not quoted; raw.page is its page number (of 2). The dataset in citation (CC BY 4.0) identifies the tested cells.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.19352687 (CC BY 4.0) holds dynamic impedance and cycling records of ML2020 coin cells, nine measured with dynamic impedance spectroscopy during CC-CV cycling and twelve cycled without it, with further impedance sets. Its README.md says that the measurements were performed on Panasonic ML2020 coin cells with a positive electrode of MnO2 and a negative electrode of lithium-aluminium alloy, and that the manufacturer-recommended charging current is below C/100. manufacturer links the existing Panasonic organization record, whose alternate names include Panasonic Energy; the data sheet is issued by Panasonic Energy Co., Ltd.",
+    "All values come from page 1 of the data sheet: charging voltage 2.8 to 3.2 V, nominal voltage 3.0 V, nominal capacity 45.0 mAh (based on the standard drain and a cut-off voltage of 2.0 V at 20 °C), continuous drain 0.12 mA, diameter at most 20.0 mm and height at most 2.0 mm without tabs, weight about 2.20 g without tabs, operating temperature -20 to +60 °C, and about 1,000 charge and discharge cycles at a discharge depth of 10 % of the nominal capacity, with a constant-voltage charging system. charging_voltage carries the upper limit as value and both limits as min_value and max_value. discharging_cutoff_voltage is the 2.0 V cut-off of the capacity rating, the only end voltage the sheet gives. nominal_continuous_discharging_current is the sheet's continuous drain; the footnote of the capacity speaks of a standard drain. diameter and height carry the maximum as value and as max_value, mass and cycle_life the approximate value as value and as typical_value. year is the year of the sheet's date and datasheet_revision its mark R1.",
+    "Chemistry: the data sheet calls the cell a coin-type manganese rechargeable lithium battery, and the README gives MnO2 and a lithium-aluminium alloy as electrodes. chemistry is therefore Li-MnO2, with positive_electrode_basis MnO2, negative_electrode_basis Li-Al alloy (which has no recognised label) and rechargeable true. The README also calls the cells commercial lithium-ion coin cells; the record follows the electrode materials it names. size_code R2020 is the size part of the model name, a round cell of 20 mm diameter and 2.0 mm height, as the sheet's dimensions confirm; the sheet gives no IEC designation, so iec_code is not set.",
+    "Page 2 of the data sheet says that the charging voltage is guaranteed from 2.8 to 3.2 V at -20 to 60 °C, that a higher charging voltage raises the internal resistance and that trickle charging must not be used; its discharge curves use a 20 kOhm load to 2.0 V. The dataset's cells were cycled with constant current and constant voltage between 1.0 and 3.0 V at 4.5 mA, a tenth of the nominal capacity per hour and well above the standard drain, and delivered 40 to 46 mAh in the files checked. These are settings and results of the author's tests, not cell specifications. Internal resistance, maximum currents and storage temperature are not stated on the sheet and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against page 1 of Panasonic Energy's ML2020 data sheet (as of July 2024, R1), read on the rendered page; maker, model and electrode materials of the tested cells checked against README.md of the dataset doi 10.5281/zenodo.19352687 (read 2026-12-27)."
+  }
+}

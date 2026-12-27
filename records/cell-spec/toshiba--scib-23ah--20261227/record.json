@@ -1,0 +1,198 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/nv08-vrm0-kxyr-ba0p",
+    "short_id": "nv08vr",
+    "identifier": "cell-spec:nv08-vrm0-kxyr-ba0p",
+    "name": "Toshiba SCiB 23Ah",
+    "model": "SCiB 23Ah",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Toshiba",
+      "id": "https://w3id.org/battinfo/id/1001/organization/ecdy-ama9-ra45-q4p9"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "negative_electrode_basis": "LTO",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 23.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_voltage": {
+      "value": 2.3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 2.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 1.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 23.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 100.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 200.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 23.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 100.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 200.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "internal_resistance": {
+      "value": 1.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "width": {
+      "value": 115.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "length": {
+      "value": 106.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "thickness": {
+      "value": 22.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "S. Wiegelmann, A. Bensmann and R. Hanke-Rauschenbach, Performance characterization of lithium-ion battery cells within restricted operating range using an extended ragone plot, Applied Energy 389 (2025) 125704, Section 2.1 and Table 1",
+    "source_url": "https://doi.org/10.1016/j.apenergy.2025.125704",
+    "citation": "https://doi.org/10.1016/j.apenergy.2025.125704",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the copy of the repository of Leibniz University Hannover (https://doi.org/10.15488/22735, sha256 971c09ad5fc2e5fac2d879461bda57502c4b5c35688a31ee0cedb914dd03a2cb), on the rendered pages. Every property value is from its Table 1 (page 4); raw.page is its printed page number and nothing is quoted. The article supplements the dataset https://doi.org/10.5281/zenodo.14214784 (CC BY 4.0), whose description names the cell types and the tested cells. The data sheet that Table 1 cites for this cell is marked confidential in the article's reference list and was not seen. Toshiba's product page for its high-energy cells (https://www.global.toshiba/ww/products-solutions/battery/scib/product/cell/high-energy.html, read on 2026-12-27) was compared and is not the source of a value.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Model and manufacturer: the description of the dataset https://doi.org/10.5281/zenodo.14214784 lists the cell type Toshiba SCiB 23 Ah (prismatic) with the two tested cells SCiB-23Ah-01 and SCiB-23Ah-02. Table 1 ('Data sheet specifications of the analyzed battery cells') of Wiegelmann et al., Applied Energy 389 (2025) 125704 (https://doi.org/10.1016/j.apenergy.2025.125704, page 4) gives cell #1 as Toshiba, SCiB 23 Ah, prismatic. Toshiba's own product page calls the product the 23Ah cell of its SCiB high-energy type cells; the model is written SCiB 23Ah, as in the labels of the tested cells. manufacturer links the Toshiba organization record.",
+    "Every property value is taken from Table 1 of the article (page 4), which cites Toshiba's data sheet 'SCiB 23Ah cell characteristics' of December 2019. The article's reference list marks that data sheet as confidential; it was not seen and nothing is taken from it directly. The table gives a nominal capacity of 23 Ah, an internal resistance of 1.0 mΩ, a nominal voltage of 2.3 V, voltage limits of 1.5 and 2.7 V, nominal currents of 23 A (1C) for charge and discharge, maximum currents of 100 A (about 4.4C) and pulse currents of 200 A (about 8.7C, at most 10 s) in both directions, a charge cut-off current of 1.15 A (C/20), a nominal temperature of 25 °C and a temperature range of -30 to 55 °C for charge and for discharge. charging_voltage and discharging_cutoff_voltage are the maximum and minimum cell voltage. The table does not say how the internal resistance was measured.",
+    "The table gives the dimensions as H106 x W115 x T22 mm, recorded as length, width and thickness; length is the dimension the table calls the height, as in the repository's other pouch and prismatic records. Toshiba's product page gives W116 x D22 x H106 mm and a weight of about 550 g for the 23Ah cell, with a rated capacity of 23 Ah and a nominal voltage of 2.3 V; the record keeps the table's width, and mass is not set because the table does not give it.",
+    "Electrodes: Section 2.1 of the article says that the cell is based on lithium titanium oxide (LTO) as negative electrode material, recorded as negative_electrode_basis LTO. For the positive electrode the authors only suspect, from the discharge curves of the data sheet, a mixture of NMC and lithium manganese oxide, which Table 1 writes NMC+LMO; positive_electrode_basis is therefore not set.",
+    "In the dataset's files the two cells are cycled between 1.5 and 2.7 V, and their low-current discharges deliver 24.4 Ah. The reduced end-of-charge voltages of 2.55 to 2.1 V in the dataset are settings of the authors' tests. Cycle life, minimum capacity and size code are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against Table 1 and Section 2.1 of Applied Energy 389 (2025) 125704 (page 4), read on the rendered page; cell type and cell labels against the description of the dataset doi 10.5281/zenodo.14214784 (read 2026-12-27)."
+  }
+}

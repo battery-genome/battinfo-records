@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/ecdy-ama9-ra45-q4p9",
+    "short_id": "ecdyam",
+    "name": "Toshiba",
+    "type": "Manufacturer",
+    "legal_name": "Toshiba Corporation",
+    "alternate_name": [
+      "東芝"
+    ],
+    "url": "https://www.global.toshiba",
+    "same_as": [
+      "https://ror.org/0326v3z14"
+    ],
+    "location": {
+      "address_country": "JP",
+      "address_locality": "Tokyo"
+    },
+    "founding_date": "1939",
+    "description": "Japanese electrical and electronics company, maker of the SCiB rechargeable battery."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798329600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/0326v3z14"
+  },
+  "notes": [
+    "Japanese name, location and founding year are taken from the ROR record https://ror.org/0326v3z14, read on 2026-12-27, which gives Toshiba (Japan) as display name, 東芝 as Japanese label, Tokyo, Japan, as location and 1939 as the year of establishment. ROR also lists a Wikidata item, which is not given here.",
+    "The legal name and the website are those of the company's SCiB product pages (https://www.global.toshiba/ww/products-solutions/battery/scib/product/cell/high-energy.html, read on 2026-12-27), which carry the copyright line of Toshiba Corporation and present SCiB as its rechargeable battery."
+  ]
+}

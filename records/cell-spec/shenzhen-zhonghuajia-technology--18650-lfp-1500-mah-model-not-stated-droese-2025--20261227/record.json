@@ -1,0 +1,81 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/7e30-q3nn-2c1r-9bf2",
+    "short_id": "7e30q3",
+    "identifier": "cell-spec:7e30-q3nn-2c1r-9bf2",
+    "name": "Shenzhen Zhonghuajia Technology 18650 lithium iron phosphate cell, 1500 mAh, model not stated (Droese 2025)",
+    "model": "18650 LFP 1500 mAh, model not stated (Droese 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Shenzhen Zhonghuajia Technology",
+      "id": "https://w3id.org/battinfo/id/1001/organization/qt6p-2y78-esg6-ex62"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.5,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "three widely used LIB technologies and one SIB technology, all with the same rated capacity (1500 mAh) and format (18650), are compared in this article.",
+        "page": 1
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "min_value": 3.6,
+      "max_value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "min_value": 1.95,
+      "max_value": 2.05,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "D. Droese, P.-M. Luc, M. Otto, A. Schlösser, D. Evans and J. Kowal, Evaluation of Commercial Sodium-Ion Batteries by State-of-the-Art Lithium-Ion Battery Configurations, Batteries 11 (2025) 420, Abstract, Section 2.1, Table 1 and Table 2",
+    "source_url": "https://doi.org/10.3390/batteries11110420",
+    "citation": "https://doi.org/10.3390/batteries11110420",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the copy of the repository of Technische Universität Berlin (https://doi.org/10.14279/depositonce-26105, sha256 735fcce8769676b79b04ab36cce5cd0742c78ab3628270e07425b39ab9bcf15e). raw.text quotes its abstract and raw.page is its page number (of 27). It is the article of the dataset https://doi.org/10.14279/depositonce-25036 (CC BY 4.0), whose description and Readme.md name it.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.14279/depositonce-25036 holds check-up, open-circuit voltage, thermal and impedance data of four types of commercial 18650 cells, which its Readme.md labels by project, chemistry and cell number (TC23LFP01 is cell 01 of the LFP type). This record describes the LFP type, the lithium iron phosphate cells; the other three types have records of their own. The dataset belongs to Droese et al., Batteries 11 (2025) 420 (https://doi.org/10.3390/batteries11110420), which compares three lithium-ion technologies and one sodium-ion technology of the same rated capacity and format.",
+    "Manufacturer and model: Section 2.1 of the article says that the LFP, LTO and sodium-ion cells were manufactured by Shenzhen Zhonghuajia Technology Co., Ltd., Shenzhen, China, and that the NMC cells were produced by another company and sold through the same distributor; its introduction names the vendor as Hakadi Batteries. manufacturer links the organization record of Shenzhen Zhonghuajia Technology. Neither the article nor the dataset gives a model designation, so the model is a description, and 'Droese 2025' in it refers to the dataset (Technische Universität Berlin, 2025). The record describes the cells of that dataset only.",
+    "Values: the abstract of the article gives the rated capacity of all four types as 1500 mAh (quoted in raw.text of nominal_capacity) and the format as 18650, recorded as size_code R18650. Table 1 (page 4), which the article introduces as each technology's specification at its beginning of life, gives for this type a nominal voltage of 3.20 V, a maximum voltage of 3.65 ± 0.05 V and a minimum voltage of 2.00 ± 0.05 V, recorded as nominal_voltage, charging_voltage and discharging_cutoff_voltage, with the tolerance of ± 0.05 V as min_value and max_value. The same table gives a measured mass of 40.88 ± 0.35 g and a measured capacity of 1.72 ± 0.025 Ah as means over the tested cells; these are measurements and are not recorded as properties.",
+    "Electrodes: Table 2 of the article (page 4) gives the material composition found by energy-dispersive X-ray spectroscopy, graphite for the anode and LFP for the cathode, recorded as negative_electrode_basis graphite and positive_electrode_basis LFP. chemistry is Li-ion.",
+    "In the dataset's check-up file at 25 °C the cell TC23LFP09 shows currents of 1.5, 3.0 and 4.5 A (1C, 2C and 3C of 1.5 Ah) and a full discharge of 1.80 Ah that ends at 2.0 V. The article refers to data sheet values of the internal resistance but gives none for this type. Dimensions, mass, current limits, temperature limits and cycle life are not stated as specifications and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against the Abstract, Section 2.1, Table 1 and Table 2 of Batteries 11 (2025) 420 and against the files and Readme.md of the dataset doi 10.14279/depositonce-25036 (read 2026-12-27)."
+  }
+}

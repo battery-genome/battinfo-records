@@ -1,0 +1,99 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/zfeh-erg7-dn7a-njzx",
+    "short_id": "zfeher",
+    "identifier": "cell-spec:zfeh-erg7-dn7a-njzx",
+    "name": "TDK Electronics CeraCharge BCT1812M101AG",
+    "model": "BCT1812M101AG",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "TDK Electronics",
+      "id": "https://w3id.org/battinfo/id/1001/organization/3d28-c6h5-e1rs-x3v3"
+    },
+    "cell_format": "other",
+    "chemistry": "Li-ion",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 0.1,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "with a nominal capacity of 100 μAh and a nominal discharge current of 20 μA",
+        "page": 11
+      }
+    },
+    "nominal_voltage": {
+      "value": 1.5,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "charging_voltage": {
+      "value": 1.6,
+      "max_value": 1.8,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "discharging_cutoff_voltage": {
+      "value": 0.0,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.02,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "with a nominal capacity of 100 μAh and a nominal discharge current of 20 μA",
+        "page": 11
+      }
+    },
+    "length": {
+      "value": 4.4,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "width": {
+      "value": 3.0,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "height": {
+      "value": 1.1,
+      "unit": "mm",
+      "value_basis": "Nominal"
+    },
+    "operating_temperature_min": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    },
+    "operating_temperature_max": {
+      "value": 80,
+      "unit": "°C",
+      "value_basis": "Nominal"
+    }
+  },
+  "provenance": {
+    "source_type": "manufacturer",
+    "source_name": "TDK Electronics AG, product page 'CeraCharge, Rechargeable multilayer ceramic chip' with the technical data of CeraCharge 1812, type BCT1812M101AG, read on 2026-12-27; B. Zhu, M. P. Widjaja, T. G. Bergmann, M. Eddah, Y. Yao, E. Jónsson and D. Schröder, Predicting battery performance with small datasets by enhancing machine learning with distribution of relaxation times analysis, Cell Reports Physical Science 7 (2026) 103334, Methods (Cell study and analysis)",
+    "source_url": "https://www.tdk-electronics.tdk.com/en/ceracharge",
+    "citation": "https://doi.org/10.1016/j.xcrp.2026.103334",
+    "retrieved_at": 1798329600,
+    "comment": "The manufacturer's product page gives the values listed in the notes and is not quoted. The article is open access under CC BY 4.0 and was read in the copy of the repository of the Bundesanstalt für Materialforschung und -prüfung (https://nbn-resolving.org/urn:nbn:de:kobv:b43-663392, sha256 306a37eb20584dc92bdf40a4baf703bb8f00452d3c0fc833a0f0c51c5c66cd99); raw.text quotes it and raw.page is the printed page on which the quoted sentence begins (it ends on page 12). It is the article of the dataset https://doi.org/10.5281/zenodo.18925051 (CC BY 4.0). Its data and code availability statement lists this DOI for the code and https://doi.org/10.5281/zenodo.16313223 for the data; the two are interchanged, since 16313223 is a software release and 18925051 holds the measurement files. TDK's data sheet for the type (ordering code B73180A0101M062, version 9 of 2024-08-14) gives the same values; it forbids reproduction without consent, so it is neither quoted nor used as the source of a value.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Manufacturer and model: the dataset https://doi.org/10.5281/zenodo.18925051 holds cycling and impedance records of eight cells, Cell001 to Cell008, and its description gives the cell type as TDK Ceracharge solid state battery and the manufacturer as TDK Electronics. Its article (Zhu et al., Cell Reports Physical Science 7 (2026) 103334, https://doi.org/10.1016/j.xcrp.2026.103334) calls them eight commercial rechargeable solid-state cells from TDK Electronics with dimensions of 4.4 x 3.0 x 1.1 mm3, a recommended operating voltage range of 0 to 1.6 V, a nominal capacity of 100 µAh and a nominal discharge current of 20 µA. Neither names a type designation. The article cites TDK's CeraCharge product page as its source for the cell (reference 14, https://www.tdk-electronics.tdk.com/de/ceracharge) and TDK's CeraCharge presentation for its structure (reference 39). TDK's product page lists one CeraCharge type, BCT1812M101AG (ordering code B73180A0101M062, case size EIA 1812), with exactly these dimensions and values, so the record carries that designation as model. manufacturer links the organization record of TDK Electronics.",
+    "Values: the product page gives a nominal voltage of 1.5 V, an operating voltage of 0 to 1.6 V, a maximum charge voltage of 1.8 V, a nominal capacity of 100 µAh, a nominal discharge current of 20 µA, an operating temperature of -20 to +80 °C and dimensions of 4.4 x 3.0 x 1.1 mm. nominal_capacity (0.1 mAh) and nominal_continuous_discharging_current (0.02 mA) are also stated by the article, which raw.text quotes. charging_voltage holds the upper end of the operating voltage as value and the maximum charge voltage as max_value, and discharging_cutoff_voltage is the lower end of the operating voltage, 0 V. length, width and height are the three dimensions in the order the page gives them.",
+    "cell_format is other, because the cell is a surface-mount chip in the EIA 1812 case size and none of the listed formats. chemistry is Li-ion: the product page describes a rechargeable multilayer ceramic chip with a solid ceramic electrolyte, and the article describes a symmetrical multilayer structure with a lithium-based ceramic oxide electrolyte whose electrodes are not marked positive or negative on delivery. The manufacturer does not state the electrode materials. The article assumes Li3V2(PO4)3 as the active material of both electrodes from the voltage profile, which is the authors' reading, so no electrode basis is set.",
+    "The dataset's cells were not tested within these limits. The description and the article say that they were charged at 20 to 200 µA to 2.4 V and discharged to 0 V, both with a constant-voltage step, at 25 °C and 30 % relative humidity, and the article says that this goes beyond the manufacturer's range on purpose. In the files checked the first discharges deliver 0.32 to 0.37 mAh and the last of the 100 cycles 0.10 to 0.15 mAh. These are settings and results of the authors' tests, not cell specifications. Mass, internal resistance and cycle life are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against TDK's product page for CeraCharge (read 2026-12-27) and against TDK's data sheet for BCT1812M101AG, version 9; maker and identifying values against the description of the dataset doi 10.5281/zenodo.18925051 and the Methods of Cell Rep. Phys. Sci. 7 (2026) 103334."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/3d28-c6h5-e1rs-x3v3",
+    "short_id": "3d28c6",
+    "name": "TDK Electronics",
+    "type": "Manufacturer",
+    "legal_name": "TDK Electronics AG",
+    "alternate_name": [
+      "EPCOS AG"
+    ],
+    "url": "https://www.tdk-electronics.tdk.com",
+    "location": {
+      "address_country": "DE",
+      "address_locality": "Munich"
+    },
+    "description": "Maker of electronic components and of the CeraCharge rechargeable multilayer ceramic chip battery."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798329600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://www.tdk-electronics.tdk.com/en/imprint"
+  },
+  "notes": [
+    "Legal name, former name and seat are taken from the imprint of the company's website (https://www.tdk-electronics.tdk.com/en/imprint, read on 2026-12-27), which gives TDK Electronics AG (previously EPCOS AG), Rosenheimer Strasse 141 e, 81671 Munich. The former name is listed as an alternate name.",
+    "The company's product page for CeraCharge (https://www.tdk-electronics.tdk.com/en/ceracharge, read on 2026-12-27) presents the cell as a development of TDK, and its data sheet is issued by TDK Electronics AG. A published dataset (https://doi.org/10.5281/zenodo.18925051) names TDK Electronics as the manufacturer of its CeraCharge cells. No ROR or Wikidata identifier was matched to this company with certainty, so same_as is not set."
+  ]
+}
