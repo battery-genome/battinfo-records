@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/eddx-rz45-xzcz-mgse",
+    "short_id": "eddxrz",
+    "identifier": "cell-spec:eddx-rz45-xzcz-mgse",
+    "name": "VARTA CR2032",
+    "model": "CR2032",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "VARTA",
+      "id": "https://w3id.org/battinfo/organization/ye4t-63ek-kxq9-6pgp"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-MnO2",
+    "positive_electrode_basis": "MnO2",
+    "negative_electrode_basis": "Li-metal",
+    "size_code": "R2032",
+    "iec_code": "CR2032",
+    "year": 2022,
+    "rechargeable": false
+  },
+  "properties": {
+    "nominal_voltage": {
+      "value": 3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_capacity": {
+      "value": 230,
+      "typical_value": 230,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 20,
+          "unit": "°C"
+        },
+        "lower_voltage_limit": {
+          "value": 2.0,
+          "unit": "V"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_energy": {
+      "value": 0.645,
+      "typical_value": 0.645,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 20,
+          "unit": "°C"
+        },
+        "lower_voltage_limit": {
+          "value": 2.0,
+          "unit": "V"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 50,
+      "max_value": 50,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 3,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "mass": {
+      "value": 3,
+      "typical_value": 3,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 20.0,
+      "min_value": 19.7,
+      "max_value": 20.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 3.2,
+      "min_value": 2.9,
+      "max_value": 3.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -55,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 70,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -40,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 85,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "VARTA Microbattery GmbH, CR 2032 Lithium Manganese Dioxide, Data Sheet, type number 6032, date of issue 2022-08-12",
+    "source_file": "CR2032_data_sheet_doc125.pdf",
+    "source_url": "https://www.varta-ag.com/de/industrie/produktloesungen/lithium?tx_vmbproductdata_typedata%5Baction%5D=streamFile&tx_vmbproductdata_typedata%5Bcontroller%5D=Type&tx_vmbproductdata_typedata%5Bdocument%5D=125&cHash=31434fee9e7cc4f5cae276692b858500",
+    "citation": "https://doi.org/10.5281/zenodo.15069341",
+    "retrieved_at": 1797984000,
+    "file_hash": "e348eee53e058b578de90c118faae8768ed09871b74720764d0dcb1afbb1dd14",
+    "comment": "Manufacturer's data sheet, identified by its type number 6032 and its date of issue 2022-08-12; it prints no document number or revision. Downloaded from the manufacturer's website at source_url and saved under the name in source_file, with the sha256 in file_hash. It carries no confidentiality line and is cited by page, not quoted; raw.page is its page number (of 2). The dataset in citation (CC BY 4.0) identifies the tested cell.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.15069341 (CC BY 4.0) holds a constant-current discharge of a CR2032 lithium coin cell. Its description gives the cell as a coin cell of type CR2032, manufacturer VARTA, chemistry Li-MnO2 and nominal capacity 220 mAh, and its metadata link the manufacturer to VARTA AG. The photograph of the tested cell in the dataset (cr2032.image.png) shows the print CR2032, the VARTA logo, the plus sign and a keep-away-from-children symbol, the same print as the cell pictured on page 1 of VARTA's data sheet for the CR 2032 (type number 6032). manufacturer links the existing organization record VARTA AG; the data sheet is issued by VARTA Microbattery GmbH, a company of VARTA AG.",
+    "All values come from page 1 of the data sheet: nominal voltage 3 V; typical capacity 230 mAh under a continuous 5.6 kOhm load at 20 °C down to 2 V, a discharge of 460 h with 645 mWh; maximum pulse discharge 50 mA for 3 s, which a footnote assigns to tracking, sensor, communication and IoT use; weight about 3 g; storage temperature −55 to 70 °C; discharge temperature −40 to 85 °C, where a footnote asks that VARTA be contacted for use outside −20 to 70 °C; diameter 19.70 to 20.00 mm and height 2.90 to 3.20 mm. nominal_capacity, nominal_energy and mass carry the typical or approximate value as value and as typical_value. discharging_cutoff_voltage is the 2.0 V end voltage of the typical-capacity rating, the only end voltage the sheet gives. maximum_pulse_discharging_current carries the limit as value and as max_value. nominal_energy is the 645 mWh, recorded as 0.645 Wh. Diameter and height carry the upper limit as value and both limits as min_value and max_value.",
+    "The data sheet gives the system as lithium manganese dioxide with an organic electrolyte, and the dataset as Li-MnO2. The cell is a primary cell: chemistry is Li-MnO2 and rechargeable is false. In the IEC 60086 designation CR2032 the letter C stands for a lithium negative electrode with a manganese dioxide positive electrode, which gives negative_electrode_basis Li-metal and positive_electrode_basis MnO2; R2032 is the size part of the designation (round, 20 mm diameter, 3.2 mm height) and is recorded as size_code. year is the data sheet's date of issue.",
+    "Not recorded as properties: the volume of 0.95 cm³, the shoulder diameter of at least 16.00 mm and the UL recognition MH 13654 (N) from page 1, and the statements on page 2 of a self-discharge rate below 1 % at room temperature (no period stated), a storage life above 10 years and an operating life above 10 years depending on conditions. The dataset's nominal capacity of 220 mAh differs from the 230 mAh typical capacity of the data sheet; the record takes the data sheet's value. VARTA's consumer product page for the CR2032 (https://www.varta-ag.com/es/consumidor/categorias-de-productos/pilas-especiales/energy, type number 06032) gives the system as primary lithium manganese, the IEC designation CR2032, 3 V, 20 mm diameter, 3.2 mm height and 3 g, in agreement with the data sheet."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
+    "note": "Each value checked against page 1 of VARTA's CR 2032 data sheet (type number 6032, date of issue 2022-08-12), read on the rendered page; maker, model, format and chemistry of the tested cell checked against the description, metadata and cell photograph of the dataset doi 10.5281/zenodo.15069341."
+  }
+}

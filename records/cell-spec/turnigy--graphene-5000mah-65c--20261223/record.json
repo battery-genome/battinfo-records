@@ -1,0 +1,97 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/aqb3-hkvx-42a3-acfa",
+    "short_id": "aqb3hk",
+    "identifier": "cell-spec:aqb3-hkvx-42a3-acfa",
+    "name": "Turnigy Graphene 5000mAh 65C",
+    "model": "Graphene 5000mAh 65C",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Turnigy",
+      "id": "https://w3id.org/battinfo/id/1001/organization/33t2-byvt-b95s-mt0p"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 5.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal Capacity: 5 Ah",
+        "page": 2
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal Voltage: 3.7 V",
+        "page": 2
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Charge: 4.2V, 50mA End-Current (CC-CV) Fast",
+        "page": 2
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.8,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge: 2.8V End Voltage, 20A MAX Continuous Current",
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 20.0,
+      "max_value": 20.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Discharge: 2.8V End Voltage, 20A MAX Continuous Current",
+        "page": 2
+      }
+    },
+    "specific_energy": {
+      "value": 134,
+      "unit": "Wh/kg",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Energy Density: 134 (Wh/Kg)",
+        "page": 2
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "P. Kollmeyer, M. Skells, Turnigy Graphene 5000mAh 65C Li-ion Battery Data, Mendeley Data, V1 (2020), doi 10.17632/4fx8cjprxm.1: document 'Technical Information and Experimental Test Results for Turnigy Graphene 5Ah 65C' (April 2020), section 1, and the dataset's readme",
+    "source_url": "https://doi.org/10.17632/4fx8cjprxm.1",
+    "citation": "https://doi.org/10.17632/4fx8cjprxm.1",
+    "retrieved_at": 1797984000,
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes rows of the table 'Battery Main Specifications' in section 1 of its document Cell Data and Results for Turnigy Graphene 5000mAh 65c cell.pdf in the form 'parameter: value', and raw.page is the PDF page (the document's page 1). The copy read has sha256 313e4951ae2310fcd11d51782722688913fa4eee4fc910252f39e68d80ff339d.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset's title, its readme and its document name the cell 'Turnigy Graphene 5000mAh 65C cell', and the readme calls it 'A new 5Ah Turnigy cell'. Section 1 of the document says that the cell was removed from a Turnigy Graphene 5000mAh 3S 65C LiPo pack, shown in a photograph whose label reads 11.1 V, 55.5 Wh, 5000mAh 3S 65C, that is three 5 Ah cells in series. The tested item is one cell: the document gives a nominal voltage of 3.7 V and voltage limits of 4.2 and 2.8 V, which are values of one lithium-ion cell, the readme names a 5 V tester channel and says that the drive-cycle power profiles are calculated for a single Turnigy cell, and the voltages in the dataset's files lie between 2.7 and 4.21 V.",
+    "The cell was taken out of a pack, and the pack's product name adds the number of cells in series (3S). model is the name the dataset gives the cell, without the 3S, because the record describes one cell. The sources give no cell-level model number, do not say whether the cell is sold on its own and do not name the producer of the cell; Turnigy is the brand on the pack. manufacturer links the organization record of Turnigy.",
+    "All values are taken from the table in section 1 of the document, which raw.text quotes. maximum_continuous_discharging_current is the document's maximum continuous current of 20 A and carries it as value and as max_value. The product name carries the discharge rating 65C; the record holds the document's current and does not convert that rating. 20 A is 4C for a 5 Ah cell, far below a 65C rating, and the document does not explain the difference; the readme lists discharge pulses of up to 10C in the HPPC tests. specific_energy is the document's 'Energy Density' of 134 Wh/kg, a gravimetric value.",
+    "The document gives the charge as CC-CV to 4.2 V with an end current of 50 mA. The readme says that after each test the cell was charged at 1C to 4.2 V with a cut-off of 5 mA at a cell temperature of 25 °C. The record holds no end current.",
+    "cell_format pouch rests on the chemistry 'LiPO' (lithium-ion polymer) in the document and on the source pack, 144 x 51 x 33 mm, holding three flat cells in series; neither source uses the word pouch. The dimensions in the document are those of the pack, so cell dimensions and mass are not set. Electrode materials, temperature limits, cycle life and internal resistance are not stated and are not set. An article by the dataset's author that cites the dataset (Vidal et al., J. Energy Storage 47 (2022) 103660, https://doi.org/10.1016/j.est.2021.103660) was not available to read."
+  ],
+  "editorial": {
+    "review_status": "reviewed",
+    "promoted_at": "2026-12-23",
+    "reviewed_at": "2026-12-23",
+    "note": "Each value checked against the table in section 1 of the document 'Cell Data and Results for Turnigy Graphene 5000mAh 65c cell.pdf' of the dataset doi 10.17632/4fx8cjprxm.1; the single-cell reading against the same section and the dataset's readme."
+  }
+}

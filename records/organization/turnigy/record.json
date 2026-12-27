@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/33t2-byvt-b95s-mt0p",
+    "short_id": "33t2by",
+    "name": "Turnigy",
+    "type": "Organization",
+    "description": "Brand of lithium-polymer battery packs, named as the brand of a 5 Ah pouch cell in a published dataset."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1797984000,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://doi.org/10.17632/4fx8cjprxm.1"
+  },
+  "notes": [
+    "The name is the one that the dataset Turnigy Graphene 5000mAh 65C Li-ion Battery Data (https://doi.org/10.17632/4fx8cjprxm.1, McMaster University, CC BY 4.0) gives for the brand of its cell, which was taken from a Turnigy Graphene 5000mAh 3S 65C LiPo pack. The photograph of that pack in the dataset's document 'Cell Data and Results for Turnigy Graphene 5000mAh 65c cell.pdf' shows the brand name TURNIGY printed on it.",
+    "Turnigy is recorded as a brand. The company that owns the brand and the producer of its cells are not stated in the dataset, and the seller's website refused automated access on 2026-12-23, so legal name, location, founding date and URL are not set."
+  ]
+}
