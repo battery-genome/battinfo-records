@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/qt6p-2y78-esg6-ex62",
+    "short_id": "qt6p2y",
+    "name": "Shenzhen Zhonghuajia Technology",
+    "type": "Manufacturer",
+    "legal_name": "Shenzhen Zhonghuajia Technology Co., Ltd.",
+    "alternate_name": [
+      "深圳市种花家科技有限公司"
+    ],
+    "location": {
+      "address_country": "CN",
+      "address_locality": "Shenzhen"
+    },
+    "description": "Maker of cylindrical lithium-ion and sodium-ion cells, named as the manufacturer of 18650 cells in a published comparison of sodium-ion and lithium-ion cells."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798329600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://doi.org/10.3390/batteries11110420"
+  },
+  "notes": [
+    "Name and location are those that Droese et al., Batteries 11 (2025) 420 (https://doi.org/10.3390/batteries11110420, CC BY 4.0, Section 2.1) give for the manufacturer of the LFP, LTO and sodium-ion 18650 cells of their study: Shenzhen Zhonghuajia Technology Co., Ltd., Shenzhen, China. The article names Hakadi Batteries as the vendor through which the cells were sold.",
+    "The Chinese name is the one printed beside the English name in the head of the company's specification for its sodium-ion cell 18650E-1500 (version A of 2023-06-10), read on 2026-12-27 in a copy at https://beyondlogic.org/pdf/HKD-18650-3V-1500.pdf. The company's own website was not read, so url, founding date and identifiers are not set."
+  ]
+}

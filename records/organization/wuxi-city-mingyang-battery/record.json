@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/w5w7-x4sp-ec7f-9qep",
+    "short_id": "w5w7x4",
+    "name": "Wuxi City Mingyang Battery",
+    "type": "Manufacturer",
+    "legal_name": "Wuxi City Mingyang Battery Co., Ltd.",
+    "location": {
+      "address_country": "CN",
+      "address_locality": "Wuxi"
+    },
+    "description": "Maker of cylindrical lithium-ion cells, named as the manufacturer of NMC 18650 cells in a published comparison of sodium-ion and lithium-ion cells."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798329600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://doi.org/10.3390/batteries11110420"
+  },
+  "notes": [
+    "Name and location are those that Droese et al., Batteries 11 (2025) 420 (https://doi.org/10.3390/batteries11110420, CC BY 4.0, Section 2.1) give for the producer of the NMC 18650 cells of their study: Wuxi City Mingyang Battery Co., Ltd., Wuxi, China. The article says that these cells were sold through the same distributor as the study's other cells, which it names as Hakadi Batteries.",
+    "No website or other document of the company was read, so url, founding date and identifiers are not set."
+  ]
+}
