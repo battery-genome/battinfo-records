@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/x512-tvnx-fjrn-sc6k",
+    "short_id": "x512tv",
+    "identifier": "cell-spec:x512-tvnx-fjrn-sc6k",
+    "name": "Unidentified prismatic NMC631/graphite 75 Ah cell (Yin 2026)",
+    "model": "unidentified NMC631 prismatic 75 Ah (Yin 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "negative_electrode_basis": "graphite",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 75,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity: 75 Ah",
+        "page": 5
+      }
+    },
+    "charging_voltage": {
+      "value": 4.35,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Max. Voltage: 4.35 V",
+        "page": 5
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.8,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Min. Voltage: 2.80 V",
+        "page": 5
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "J. Yin et al., Development of a P2D-based model for battery swelling prediction under mechanical constraints, J. Power Sources 677 (2026) 240029, Section 2.3.1 (Specimen), Section 2.3.2 (Experimental) and Table 2 (Basic data of fresh specimen)",
+    "source_file": "1-s2.0-S0378775326007792-main.pdf",
+    "source_url": "https://doi.org/10.1016/j.jpowsour.2026.240029",
+    "citation": "https://doi.org/10.1016/j.jpowsour.2026.240029",
+    "retrieved_at": 1798329600,
+    "file_hash": "0b1c53a062e8df7396f308e86df2153b1932c0a003d313195c047ef8e3e59bbc",
+    "comment": "The article is under CC BY 4.0. It was read in the publisher's PDF that the authors deposited on Zenodo (https://zenodo.org/records/19554839), whose sha256 is file_hash; raw.text quotes rows of Table 2 on page 5, joining the table's two columns with a colon. The article names the dataset https://doi.org/10.5281/zenodo.18315429 (CC BY 4.0) in its data availability statement.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.18315429 holds cycling logs and thickness logs of four fresh cells, 01 to 04, under preload forces of 0, 1.5, 5 and 15 kN. It supports Yin et al., J. Power Sources 677 (2026) 240029 (https://doi.org/10.1016/j.jpowsour.2026.240029), which names the same four cells F01 to F04 with the same forces (Section 2.3.2) and describes them as commercial NMC 631/graphite lithium-ion prismatic cells with a nominal capacity of 75 Ah (Section 2.3.1). nominal_capacity, charging_voltage and discharging_cutoff_voltage are the nominal capacity and the maximum and minimum voltages of the article's Table 2, which raw.text quotes. The thickness logs of the dataset carry the same capacity and cathode in their file names ('SP_NEMO NCM75AH_...'), NEMO being the Horizon Europe project that funded the work.",
+    "The manufacturer and model are not known. No maker is named in the dataset's description, its ReadME.txt, its folder and file names, the column headings of the cycling logs or the headers of the thickness logs, nor anywhere in the article, whose acknowledgements do not say where the cells came from. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Yin 2026' in it refers to the dataset (Zenodo, 2026). The record describes the cells of that dataset only.",
+    "positive_electrode_basis NMC carries the article's NMC 631, which has no recognised label of its own, and negative_electrode_basis graphite its anode. The article gives the fresh cell's dimensions as 220.6 x 105.4 x 22.8 mm, measured at 0 % state of charge (Section 2.3.1 and Table 2); these are measurements of the tested specimen and are not recorded. The charge and discharge currents in the logs are settings of the authors' tests. Size code, nominal voltage, mass and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-27",
+    "note": "Each value checked against Table 2 (page 5) and Sections 2.3.1 and 2.3.2 of J. Power Sources 677 (2026) 240029 and the description, ReadME.txt and file names of the dataset doi 10.5281/zenodo.18315429 (read 2026-12-27)."
+  }
+}
