@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/82ty-r3t9-c3ve-mjsh",
+    "short_id": "82tyr3",
+    "name": "University of Bayreuth",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "Universität Bayreuth"
+    ],
+    "url": "https://www.uni-bayreuth.de",
+    "same_as": [
+      "https://ror.org/0234wmv40"
+    ],
+    "location": {
+      "address_country": "DE",
+      "address_region": "Bavaria",
+      "address_locality": "Bayreuth"
+    },
+    "founding_date": "1975",
+    "description": "University in Bayreuth, Germany, whose Bavarian Center for Battery Technology (BayBatt) carries out battery research and teaching."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798329600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/0234wmv40"
+  },
+  "notes": [
+    "Name, German name, website, location and founding year are taken from the ROR record https://ror.org/0234wmv40, read on 2026-12-27, which gives University of Bayreuth as display name, Universität Bayreuth as German label, https://www.uni-bayreuth.de as website, Bayreuth in Bavaria, Germany, as location and 1975 as the year of establishment.",
+    "The Bavarian Center for Battery Technology (BayBatt) is described on its website (https://www.baybatt.uni-bayreuth.de/en/index.html, read on 2026-12-27) as a competence centre for interdisciplinary research and development of battery storage systems and for university teaching in that field, located in Bayreuth and run under the university's web domain. Authors at BayBatt give their affiliation as Bavarian Center for Battery Technology (BayBatt), University of Bayreuth. BayBatt has no record of its own; cells built there name the university as manufacturer."
+  ]
+}
