@@ -1,0 +1,301 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/7n57-vd7s-5xtz-kp60",
+    "short_id": "7n57vd",
+    "identifier": [
+      "cell-spec:7n57-vd7s-5xtz-kp60",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "SF00008"
+      }
+    ],
+    "name": "LithiumWerks ANR26650M1B",
+    "model": "ANR26650M1B",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "LithiumWerks",
+      "id": "https://w3id.org/battinfo/organization/s687-avf9-wxcf-d69s"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "size_code": "R26650",
+    "year": 2022,
+    "datasheet_revision": "2",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.6,
+      "typical_value": 2.6,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_capacity": {
+      "value": 2.5,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_energy": {
+      "value": 8.58,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "charging_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 3.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 10.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 26.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 52.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 120.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 10.0,
+      "max_value": 10.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "specific_power": {
+      "value": 4000,
+      "min_value": 4000,
+      "unit": "W/kg",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        },
+        "duration": {
+          "value": 2,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "cycle_life": {
+      "value": 4000,
+      "min_value": 4000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "charging_c_rate": {
+          "value": 1,
+          "unit": "C"
+        },
+        "discharging_c_rate": {
+          "value": 1,
+          "unit": "C"
+        },
+        "depth_of_discharge": {
+          "value": 100,
+          "unit": "%"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 76.0,
+      "min_value": 74.5,
+      "max_value": 77.5,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "diameter": {
+      "value": 25.96,
+      "min_value": 25.46,
+      "max_value": 26.46,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "height": {
+      "value": 65.15,
+      "min_value": 64.65,
+      "max_value": 65.65,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -40,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 70,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "Lithium Werks Inc., 26650 Lithium Ion Power Cell, Nanophosphate Technology, data sheet with the specifications of the ANR26650M1B, document SF00008 rev 2, Aug 2022",
+    "source_file": "26650-Power-Cell-080322.pdf",
+    "source_url": "https://lithiumwerks.com/wp-content/uploads/2022/08/26650-Power-Cell-080322.pdf",
+    "citation": "https://doi.org/10.5281/zenodo.14214784",
+    "retrieved_at": 1798329600,
+    "file_hash": "d22f074500813f5e25583dc297eadca1ba1a04b8df230d693e7a30c1ebb86c33",
+    "comment": "Manufacturer's data sheet, identified on its second page by the model, the document number SF00008, the revision 2 and the date Aug 2022. Downloaded from the manufacturer's website at source_url and saved under the name in source_file, with the sha256 in file_hash. It carries a copyright line of Lithium Werks Inc. and no confidentiality line, and is cited by page, not quoted; raw.page is its page number (of 2). The dataset in citation (CC BY 4.0) names cells of this model.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes one data sheet, the two-page sheet of Lithium Werks for its 26650 power cell. Page 2 is headed with the model ANR26650M1B and carries the part number 300832-001, the date Aug 2022 and the document number SF00008 with revision 2, which are recorded as year, as the identifier manufacturer_document_number and as datasheet_revision. manufacturer is LithiumWerks, the name of the organization record that the record links; the sheet prints that name in one word in its logo and in two words, Lithium Werks, in its text and copyright line. The model is written as on the sheet.",
+    "All values come from the table on page 2. Nominal ratings are a voltage of 3.3 V, a capacity at 23 °C of typically 2.6 Ah and at least 2.5 Ah, an energy at 23 °C of 8.58 Wh, a specific power above 4,000 W/kg at 25 °C for a 2 s pulse, an impedance at 1 kHz AC of typically below 10 mΩ and a cycle life above 4,000 cycles at 1C charge, 1C discharge and 100 % depth of discharge. For discharging the sheet gives a maximum continuous current of 52 A (20C), a maximum pulse current of 120 A for 10 s (48C), a minimum voltage of 2 V, or 1.6 V in HPPC pulses, and -30 to 60 °C. For charging it gives a recommended current of 3 A (1.2C), a maximum continuous current of 10 A (4C), a maximum pulse current of 26 A for 10 s (8C), a recommended fast charge voltage of 3.6 V with termination below 50 mA, an HPPC pulse voltage of 3.8 V, a float charge voltage of 3.5 V and 0 to 60 °C, with the remark that for some applications the charging current stays below 250 mA under 0 °C. Storage temperature is -40 to 70 °C, diameter 25.96 ± 0.5 mm, length 65.15 ± 0.5 mm and mass 76.0 ± 1.5 g.",
+    "nominal_capacity carries the typical capacity, also as typical_value, and minimum_capacity the minimum. specific_power and cycle_life carry their lower bound as value and as min_value, and ac_internal_resistance the upper bound of the typical impedance as value and as max_value. charging_voltage is the recommended fast charge voltage and discharging_cutoff_voltage the minimum voltage of 2 V; the limits for HPPC pulses, the float charge voltage and the termination current are not recorded as properties. nominal_continuous_charging_current is the recommended charge current. height carries the sheet's length, and the tolerances of diameter, length and mass are carried as min_value and max_value. size_code R26650 follows the sheet's title and dimensions. positive_electrode_basis LFP follows page 1, which says that the cells are based on lithium iron phosphate chemistry; the negative electrode is not stated and is not set.",
+    "This is the later of two revisions. The record a123--anr26650m1-b--2012 (https://w3id.org/battinfo/spec/pge5-wer6-2q82-v9k0) describes the sheet that A123 Systems issued for the ANR26650M1-B in 2012, and came first. Against it, this sheet states 2.6 Ah typical and 2.5 Ah minimum where the earlier one states 2.5 Ah nominal and 2.4 Ah minimum, a maximum continuous discharge current of 52 A against 50 A, an upper temperature limit of 60 °C against 55 °C in operation and of 70 °C against 60 °C in storage, and an impedance of typically below 10 mΩ against 6 mΩ typical. The cycle life claims are made under different conditions (above 1,000 cycles at 20 A discharge on the earlier sheet) and are not compared. Both records stay, and a cell links the revision that matches its purchase or test date.",
+    "The dataset https://doi.org/10.5281/zenodo.14214784 (CC BY 4.0) lists its cells M1B-1223-01 and M1B-1223-02 as LithiumWerks (A123) ANR26650m1B. Its article, Wiegelmann et al., Applied Energy 389 (2025) 125704 (https://doi.org/10.1016/j.apenergy.2025.125704, CC BY 4.0), cites this sheet as reference 48, with the date Aug 2022, and its Table 1 repeats the sheet's 2.6 Ah, 3.3 V and 3.6 V, its maximum currents of 52, 120, 10 and 26 A, its recommended charge current of 3 A and its temperature limits. The table's 6.0 mΩ at 1 kHz, its minimum voltage of 2.5 V and its nominal discharge current of 10 A are not on this sheet."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Each value checked against page 2 of Lithium Werks' data sheet SF00008 rev 2 (Aug 2022), read on the rendered page and in its text; the earlier revision compared with the record a123--anr26650m1-b--2012 (read 2026-12-27)."
+  }
+}

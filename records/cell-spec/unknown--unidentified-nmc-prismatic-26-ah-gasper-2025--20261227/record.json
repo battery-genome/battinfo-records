@@ -1,0 +1,48 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/xn5x-cbyf-hhr4-kgbk",
+    "short_id": "xn5xcb",
+    "identifier": "cell-spec:xn5x-cbyf-hhr4-kgbk",
+    "name": "Unidentified prismatic NMC/graphite 26 Ah cell (Gasper 2025)",
+    "model": "unidentified NMC prismatic 26 Ah (Gasper 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "negative_electrode_basis": "graphite",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 26,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "P. Gasper, N. Prakash, B. Knutson, T. Bethel, K. Ramirez-Meyers, A. Condon, P. M. Attia and M. Keyser, Searching for a Pulse: Evaluating the Use of Rapid DC Pulses for Diagnosing Battery Health, State-of-Charge, and Safety, Journal of The Electrochemical Society 172 (2025) 060503, Results (Overview of the collected data) and Table I",
+    "source_url": "https://doi.org/10.1149/1945-7111/addd50",
+    "citation": "https://doi.org/10.1149/1945-7111/addd50",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the publisher's PDF (https://iopscience.iop.org/article/10.1149/1945-7111/addd50/pdf), whose first page is a cover sheet. raw.page counts the pages of the article itself (of 15), which carry no printed numbers; Table I is on the fourth. Nothing is quoted. The article names the dataset https://doi.org/10.5281/zenodo.14597394 (CC BY 4.0) in its data and code availability statement.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.14597394 holds electrochemical characterization tests with rapid DC pulse sequences on four types of commercial lithium-ion batteries at 15, 30 and 45 °C. Its article, Gasper et al., Journal of The Electrochemical Society 172 (2025) 060503 (https://doi.org/10.1149/1945-7111/addd50), labels the types A to D in its Table I. This record describes type C, a prismatic NMC/graphite cell of 26 Ah, for which the table counts 21 batteries and 94 tests. In the dataset's file names these are the cells C_Cell01 to C_Cell04, C_NY_Cell03, 08, 28 and 66, and C_TX_Cell04, 05, 11, 13, 14, 32, 37, 43, 48, 63, 64, 66 and 74. The article says that the type C cells were taken from two hybrid vehicle packs acquired in 2022, one of model year 2017 from Texas (C_TX) and one of model year 2014 from New York (C_NY), and that further pristine samples came directly from the cell manufacturer. The other three types are not part of this record.",
+    "The manufacturer and model are not known. Table I gives no manufacturer for type C, and the article says that the original manufacturer of every cell type cannot be disclosed. No maker of this type is named in the dataset's description, its README.md, its notes, its scripts and notebooks or the names of its files. The processing script of the dataset reads the raw files of this type by the letters FF in their names, which neither the dataset nor the article explains. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Gasper 2025' in it refers to the dataset (Zenodo, 2025). The record describes the cells of that dataset only.",
+    "cell_format prismatic, positive_electrode_basis NMC, negative_electrode_basis graphite and nominal_capacity 26 Ah are the format, chemistry (NMC-Gr) and capacity that Table I gives for type C; the dataset's own scripts use the same 26 Ah as nominal capacity. In the files checked the cells run between 2.7 and 4.2 V with currents scaled to 26.5 Ah (2.65 A at C/10 and 53 A in the 2C pulses), and the C/10 discharge at 30 °C gives 26.0 Ah for the pristine cell C_Cell01, 24.1 Ah for C_TX_Cell04 and 19.2 Ah for C_NY_Cell03. These are settings and results of the authors' tests, not cell specifications. Nominal voltage, voltage limits, dimensions, mass and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Format, chemistry and capacity checked against Table I and the Results of J. Electrochem. Soc. 172 (2025) 060503; maker searched in the description, texts, scripts, notebooks and file names of the dataset doi 10.5281/zenodo.14597394; voltage window and capacities against three of its files (read 2026-12-27)."
+  }
+}
