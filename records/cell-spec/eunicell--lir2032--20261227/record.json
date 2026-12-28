@@ -1,0 +1,51 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/dejr-9p61-x7gr-6v8m",
+    "short_id": "dejr9p",
+    "identifier": "cell-spec:dejr-9p61-x7gr-6v8m",
+    "name": "Eunicell LIR2032",
+    "model": "LIR2032",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Eunicell",
+      "id": "https://w3id.org/battinfo/id/1001/organization/kne6-c27b-5cmz-vxk4"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LCO",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R2032",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 45,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "12 commercially available 45 mAh Eunicell LR2032 Li-ion coin cells"
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Y. Zhang, Q. Tang, Y. Zhang, J. Wang, U. Stimming and A. A. Lee, Identifying degradation patterns of lithium ion batteries from impedance spectroscopy using machine learning, Nature Communications 11 (2020) 1706, Methods (Data generation)",
+    "source_url": "https://doi.org/10.1038/s41467-020-15235-7",
+    "citation": "https://doi.org/10.1038/s41467-020-15235-7",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY 4.0 and was read in the full text at Europe PMC (PMC7136228, sha256 of the XML ef60f78e673d5bc5c93aecf68520f4b018343f2d4465b56acb0ca6be71ac0144). raw.text quotes its Methods; the full text has no page numbers. Its data availability statement names the dataset https://doi.org/10.5281/zenodo.3633835 (CC BY 4.0). The designation LIR2032 follows the product pages of the brand's owner that the notes name, read on 2026-12-28 and not quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.3633835 holds capacity and impedance records of 12 coin cells, cycled at 25 °C (25C01 to 25C08), 35 °C (35C01 and 35C02) and 45 °C (45C01 and 45C02). It accompanies Zhang et al., Nature Communications 11 (2020) 1706 (https://doi.org/10.1038/s41467-020-15235-7), whose Methods describe the cells as commercially available 45 mAh Eunicell LR2032 Li-ion coin cells with the cell chemistry LiCoO2/graphite.",
+    "The manufacturer is the one that the article's Methods name, the only place that names it; the description of the dataset names the article and no cell. manufacturer links the organization record of Eunicell. The article writes the designation as LR2032. The model is recorded as LIR2032, the designation under which the owner of the Eunicell brand, East (Shenzhen) Technology Co., Ltd., lists its rechargeable lithium-ion coin cell of this size. Its product pages on the trading platform SupplierGO (https://www.suppliergo.com/provide/p114978529.html and https://www.suppliergo.com/provide/p114978573.html, read on 2026-12-28) list a Li-ion cell LIR2032 of 3.6 V and 20 by 3.2 mm, the first as a Eunicell brand cell and the second with a nominal capacity of 45 mAh, and the company's list of rechargeable lithium-ion button cells on that platform holds no cell named LR2032. In the IEC designations of round cells the letters LR stand for an alkaline manganese cell, while the article describes a lithium-ion cell that is charged to 4.2 V, so the article's LR2032 is read as LIR2032 with one letter dropped. No data sheet of the maker was found and no website of the brand itself was read, so no value is taken from the maker.",
+    "nominal_capacity 45 mAh is the capacity that the Methods give (quoted in raw.text); the 1C current of the tests, 45 mA, rests on the same figure. cell_format coin, chemistry Li-ion, positive_electrode_basis LCO and negative_electrode_basis graphite follow the Methods. size_code R2032 is the size part of the designation, a round cell of 20 mm diameter and 3.2 mm height; the article gives no dimensions.",
+    "The article's cells were cycled with a constant-current, constant-voltage charge at 1C (45 mA) to 4.2 V and a constant-current discharge at 2C (90 mA) to 3 V. In the files checked the cells run between 3.00 and 4.20 V and are discharged at 90 mA, and their first discharges deliver 35 and 36 mAh. These are settings and results of the authors' tests, not cell specifications. Nominal voltage, voltage limits, dimensions, mass, internal resistance and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Maker, chemistry and capacity checked against the Methods of Nat. Commun. 11 (2020) 1706 and the description of the dataset doi 10.5281/zenodo.3633835; the designation against the brand owner's product pages on SupplierGO (read 2026-12-28); voltage window, current and capacities against two of the dataset's files (read 2026-12-27)."
+  }
+}

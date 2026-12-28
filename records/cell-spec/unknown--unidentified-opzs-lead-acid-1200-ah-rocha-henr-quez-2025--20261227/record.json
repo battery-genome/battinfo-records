@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/q6k7-z7w6-5jkg-293n",
+    "short_id": "q6k7z7",
+    "identifier": "cell-spec:q6k7-z7w6-5jkg-293n",
+    "name": "Unidentified OPzS lead-acid stationary cell, 2 V, 1200 Ah (Rocha-Henríquez 2025)",
+    "model": "unidentified OPzS lead-acid 1200 Ah (Rocha-Henríquez 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "prismatic",
+    "chemistry": "lead-acid",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1200,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "a bank of six 1200 Ah OPzS stationary batteries connected in series to form a 12 V storage system"
+      }
+    },
+    "nominal_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal"
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "J. Rocha, R. Aguasca-Colomo and M. Méndez, Experimental dataset of charge and discharge patterns in a 1200Ah OpzS battery bank, Data in Brief 63 (2025) 112308, Experimental Design, Materials and Methods and Fig. 7; description of the dataset https://doi.org/10.5281/zenodo.17252822",
+    "source_url": "https://doi.org/10.1016/j.dib.2025.112308",
+    "citation": "https://doi.org/10.1016/j.dib.2025.112308",
+    "retrieved_at": 1798329600,
+    "comment": "The article is open access under CC BY-NC 4.0 and was read in the full text at Europe PMC (PMC12704203, sha256 of the XML 1f2b8e5ae8b2bc3e4de2969e8c8a4e1b2a875cc61dbbc242a79defc8d80b9d4c), with its Fig. 7 in the publisher's image (sha256 895b3407f52a4149e6fd3d30e868848f7ba12a2eb82e4c1c99126a321f0edbff). It is cited and not quoted. raw.text of nominal_capacity quotes the description of the dataset (F. J. Rocha-Henríquez, R. Aguasca Colomo and M. Méndez, Zenodo, 2025, CC BY 4.0), which has no page numbers. The dataset's file DATASET DESCRIPTION.pdf (sha256 1e592b8567b714d4830851678796dc8051e9ed2f7fa776f44148b0005858609a) was read as well.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.17252822 (CC BY 4.0) holds one-minute records of voltage, temperature and current of six cells, Cell 1 to Cell 6, which were connected in series as a 12 V bank and charged and discharged together in 14 tests between August 2024 and May 2025. Its data article is Rocha et al., Data in Brief 63 (2025) 112308 (https://doi.org/10.1016/j.dib.2025.112308). This record describes the cell type of those six cells.",
+    "The manufacturer and model are not known. No maker or type designation is given in the dataset's description, its DATASET DESCRIPTION.pdf, the names of its files or the column headings of its tables, nor in the text and tables of the data article, which names only the makers of the data logger, the power supply and the electronic load. The photograph of the test bench (Fig. 7 of the article) shows a label on each cell that cannot be read at the published resolution. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Rocha-Henríquez 2025' in it refers to the dataset (Zenodo, 2025) by its first creator. The record describes the cells of that dataset only.",
+    "The description of the dataset and the article call the cells OPzS stationary lead-acid batteries, so chemistry is lead-acid. OPzS is the usual designation of vented stationary lead-acid cells with tubular positive plates. The article says that the cells were in factory-new condition and that the tests began after they were filled with electrolyte, and the description says that the electrolyte density of each cell was monitored. The electrode materials are not stated, so no electrode basis is set. cell_format is prismatic, the label for a cell in a rigid container with rectangular faces, because Fig. 7 shows six upright rectangular cells standing side by side; neither source describes the container in words.",
+    "nominal_capacity 1200 Ah is the capacity that the description gives for each cell (quoted in raw.text), and nominal_voltage 2 V follows the article, which says that each of the six batteries is rated at 1200 Ah and 2 V. Neither source says for which discharge time the capacity is rated. In the files checked a discharge at 60 A delivers 1,201 Ah in 20 hours and ends at 1.94 V, two discharges at 120 A deliver 1,203 and 1,211 Ah in 10 hours and end at 1.90 and 1.92 V, and the cell voltage stays between 1.90 and 2.57 V. These are settings and results of the authors' tests, not cell specifications. Voltage limits, dimensions, mass, internal resistance and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Chemistry, capacity and voltage checked against the description and DATASET DESCRIPTION.pdf of the dataset doi 10.5281/zenodo.17252822 and the text and Fig. 7 of Data in Brief 63 (2025) 112308; maker searched in those sources and in the file names and column headings; currents and capacities against five of the dataset's files (read 2026-12-27)."
+  }
+}
