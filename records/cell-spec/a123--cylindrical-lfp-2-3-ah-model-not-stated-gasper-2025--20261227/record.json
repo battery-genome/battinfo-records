@@ -1,9 +1,9 @@
 {
   "schema_version": "0.2.0",
   "cell_spec": {
-    "id": "https://w3id.org/battinfo/id/1001/spec/0xzc-7475-4kan-5hbk",
-    "short_id": "0xzc74",
-    "identifier": "cell-spec:0xzc-7475-4kan-5hbk",
+    "id": "https://w3id.org/battinfo/id/1001/spec/9z4n-07ne-cbgf-kyrg",
+    "short_id": "9z4n07",
+    "identifier": "cell-spec:9z4n-07ne-cbgf-kyrg",
     "name": "A123 cylindrical LFP/graphite cell, 2.3 Ah, model not stated (Gasper 2025)",
     "model": "cylindrical LFP 2.3 Ah, model not stated (Gasper 2025)",
     "manufacturer": {
@@ -15,6 +15,7 @@
     "chemistry": "Li-ion",
     "positive_electrode_basis": "LFP",
     "negative_electrode_basis": "graphite",
+    "size_code": "R26650",
     "rechargeable": true
   },
   "properties": {
@@ -33,18 +34,19 @@
     "source_url": "https://doi.org/10.1149/1945-7111/addd50",
     "citation": "https://doi.org/10.1149/1945-7111/addd50",
     "retrieved_at": 1798329600,
-    "comment": "The article is open access under CC BY 4.0 and was read in the publisher's PDF (https://iopscience.iop.org/article/10.1149/1945-7111/addd50/pdf), whose first page is a cover sheet. raw.page counts the pages of the article itself (of 15), which carry no printed numbers; Table I is on the fourth. Nothing is quoted. The article names the dataset https://doi.org/10.5281/zenodo.14597394 (CC BY 4.0) in its data and code availability statement.",
+    "comment": "The article is open access under CC BY 4.0 and was read in the publisher's PDF (https://iopscience.iop.org/article/10.1149/1945-7111/addd50/pdf), whose first page is a cover sheet. raw.page counts the pages of the article itself (of 15), which carry no printed numbers; Table I is on the fourth. Nothing is quoted. The article names the dataset https://doi.org/10.5281/zenodo.14597394 (CC BY 4.0) in its data and code availability statement. size_code follows the abstracts of the two reports of the bus pack study that the notes name and Fig. 4 of the supplementary material (https://iopscience.iop.org/article/10.1149/1945-7111/addd50/data).",
     "battinfo_version": "0.8.2"
   },
   "notes": [
     "The dataset https://doi.org/10.5281/zenodo.14597394 holds electrochemical characterization tests with rapid DC pulse sequences on four types of commercial lithium-ion batteries at 15, 30 and 45 °C. Its article, Gasper et al., Journal of The Electrochemical Society 172 (2025) 060503 (https://doi.org/10.1149/1945-7111/addd50), labels the types A to D in its Table I. This record describes type D, a cylindrical LFP/graphite cell of 2.3 Ah made by A123, for which the table counts 30 batteries and 84 tests. In the dataset's file names these are the A123 cells 01 to 30. The other three types are not part of this record.",
     "Table I names A123 as the manufacturer of type D. manufacturer links the existing organization record of A123 Systems, which lists A123 as an alternate name. Neither the article nor the dataset gives a model designation, so the model is a description, and 'Gasper 2025' in it refers to the dataset (Zenodo, 2025). The record describes the cells of that dataset only.",
-    "The article says that its type D cells are field-aged and are a subset of the cells reported by Ramirez-Meyers, Rawn and Whitacre, Journal of Energy Storage 59 (2023) 106472 (https://doi.org/10.1016/j.est.2022.106472), which was not read for this record. The workbook of that study's dataset (https://doi.org/10.17632/c7jhyd9c5t.1, CC BY 4.0) labels 393 of its 422 cells M1-A, with an initial capacity of 2,300 mAh, and 29 cells M1-B, with 2,500 mAh. The present dataset numbers its cells 01 to 30 and gives no key to the cells of that workbook, so neither label is assigned here.",
-    "cell_format cylindrical, positive_electrode_basis LFP, negative_electrode_basis graphite and nominal_capacity 2.3 Ah are the format, chemistry (LFP-Gr) and capacity that Table I gives for type D. The supplementary workbook of the article, an example of the test protocol for these cells, sets a nominal capacity of 2.3 Ah, a nominal energy of 7.6 Wh and voltage limits of 2.8 and 3.5 V as inputs of the test script. In the files checked the cells run between 2.8 and 3.5 V with 0.23 A at C/10 and 4.6 A in the 2C pulses, and the C/10 discharge at 30 °C gives 2.48 Ah for cell 01 and 1.13 Ah for cell 20. These are settings and results of the authors' tests, not cell specifications. Size code, nominal voltage, voltage limits, dimensions, mass and current and temperature limits are not stated and are not set."
+    "The article says that its type D cells are field-aged and are a subset of the cells reported by Ramirez-Meyers, Rawn and Whitacre, Journal of Energy Storage 59 (2023) 106472 (https://doi.org/10.1016/j.est.2022.106472, CC BY 4.0). Its abstract describes a retired BAE Systems hybrid bus pack of 16 modules with LiFePO4 26650 cells; the full text was not read. An earlier meeting abstract of the same study (Ramirez-Meyers, Rawn and Whitacre, ECS Meeting Abstracts MA2020-02 (2020) 1052, https://doi.org/10.1149/MA2020-0261052mtgabs) says that most modules hold ANR26650M1-A cells with a nominal capacity of 2.3 Ah and that two modules hold M1-B cells with 2.5 Ah, installed as replacements. The workbook of the study's dataset (https://doi.org/10.17632/c7jhyd9c5t.1, CC BY 4.0) labels 393 of its 422 cells M1-A, with an initial capacity of 2,300 mAh, and 29 cells M1-B, with 2,500 mAh. The present dataset numbers its cells 01 to 30 and gives no key to the cells of that workbook. Its table of measured capacities (data/targets_soh.csv) shows 2.4 Ah or more at C/10 in every test of five cells (01, 02, 03, 27 and 30) and in the test at about 45 °C of two more (12 and 26), which is more than the nominal capacity of the M1-A, so neither designation is assigned.",
+    "size_code R26650 is the size that both abstracts give for the cells of the pack and that both designations share. Fig. 4 of the article's supplementary material shows the cylindrical cell with an outline of about 27 by 66 mm against the figure's scale bar. A presentation of the authors from March 2024 (NREL/PR-5700-87741, https://docs.nlr.gov/docs/fy24osti/87741.pdf) announced the cells, before they were received, as field-aged 21700 LFP-Gr A123 cells from a hybrid bus pack, which the two abstracts and the figure do not bear out.",
+    "cell_format cylindrical, positive_electrode_basis LFP, negative_electrode_basis graphite and nominal_capacity 2.3 Ah are the format, chemistry (LFP-Gr) and capacity that Table I gives for type D. The supplementary workbook of the article, an example of the test protocol for these cells, sets a nominal capacity of 2.3 Ah, a nominal energy of 7.6 Wh and voltage limits of 2.8 and 3.5 V as inputs of the test script. In the files checked the cells run between 2.8 and 3.5 V with 0.23 A at C/10 and 4.6 A in the 2C pulses, and the C/10 discharge at 30 °C gives 2.48 Ah for cell 01 and 1.13 Ah for cell 20. These are settings and results of the authors' tests, not cell specifications. Nominal voltage, voltage limits, dimensions, mass and current and temperature limits are not stated and are not set."
   ],
   "editorial": {
     "review_status": "draft",
     "promoted_at": "2026-12-28",
-    "note": "Maker, format, chemistry and capacity checked against Table I and the Results of J. Electrochem. Soc. 172 (2025) 060503 and its supplementary workbook; cell numbers, voltage window and capacities against the files of the dataset doi 10.5281/zenodo.14597394 (read 2026-12-27)."
+    "note": "Maker, format, chemistry and capacity checked against Table I and the Results of J. Electrochem. Soc. 172 (2025) 060503 and its supplementary workbook; cell numbers, voltage window and capacities against the files of the dataset doi 10.5281/zenodo.14597394 (read 2026-12-27); the size against the abstracts of J. Energy Storage 59 (2023) 106472 and ECS Meet. Abstr. MA2020-02 (2020) 1052 and Fig. 4 of the article's supplementary material (read 2026-12-28)."
   }
 }

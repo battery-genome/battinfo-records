@@ -5,6 +5,9 @@
     "short_id": "kne6c2",
     "name": "Eunicell",
     "type": "Organization",
+    "alternate_name": [
+      "East (Shenzhen) Technology"
+    ],
     "description": "Brand of batteries, named as the make of 45 mAh lithium-ion coin cells in a published study of battery degradation."
   },
   "provenance": {
@@ -15,6 +18,6 @@
   },
   "notes": [
     "The name is the one that Zhang et al., Nature Communications 11 (2020) 1706 (https://doi.org/10.1038/s41467-020-15235-7, CC BY 4.0, Methods) give for the make of the commercially available 45 mAh LR2032 Li-ion coin cells of their study.",
-    "Eunicell is recorded as a brand. The article does not name the company that owns the brand or the producer of its cells. A web search on 2026-12-27 found retail listings of button cells under the Eunicell name and no website of the brand that could be read, so legal name, location, founding date and URL are not set."
+    "Eunicell is recorded as a brand. The article does not name the company that owns the brand or the producer of its cells. The company profile of East (Shenzhen) Technology Co., Ltd., Shenzhen, China, on the trading platform SupplierGO (https://eunicell.suppliergo.com/about.html, read on 2026-12-28) names Eunicell as that company's brand, and the company is listed as an alternate name. The address eunicell.com answered with a certificate that failed verification on 2026-12-27 and no other website of the brand was read, so url is not set. Legal name, location and founding date are not set, because the record describes the brand and the profile is the company's own account on a trading platform."
   ]
 }
