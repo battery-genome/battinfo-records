@@ -1,0 +1,39 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/sdh5-stxq-mty5-ntbx",
+    "short_id": "sdh5st",
+    "identifier": "cell-spec:sdh5-stxq-mty5-ntbx",
+    "name": "Unidentified silicon-based lithium-ion pouch cell (Ling 2026)",
+    "model": "unidentified silicon-based pouch cell (Ling 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "negative_electrode_basis": "silicon",
+    "rechargeable": true
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Y. Fan, P. Yang, Y. Liang, J. Zhao, Y. Yuan, C. Ling and X. Tan, State-of-charge estimation for lithium-ion batteries using implanted dual-Fiber Bragg Grating sensing and Local-to-Global Temporal Former with temperature-stress feature decoupling, Journal of Energy Storage 180 (2026) 124293, Sections 2.1 and 2.3; C. Ling, Multi-condition Battery In-situ Sensing Data, Mendeley Data, version 1, description and files",
+    "source_url": "https://doi.org/10.1016/j.est.2026.124293",
+    "citation": "https://doi.org/10.1016/j.est.2026.124293",
+    "retrieved_at": 1798416000,
+    "comment": "The article is not open access. It was read in the publisher's PDF and is cited, not quoted. The dataset https://doi.org/10.17632/ft6rtwt8vm.1 is under CC BY 4.0; its description and its twelve workbooks (folder SiC-18) were read. The dataset cites no article, DataCite lists no related publication, and the article's data availability statement does not name the dataset. Nothing from the article is quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/ft6rtwt8vm.1 holds twelve drive-cycle discharges (HWFET, LA92, NEDC, NYCC, US06 and WLTC, each at two current levels the file names call 1C and 2C) in a folder named SiC-18, with voltage, current and the readings of two fibre Bragg grating sensors implanted in the cell. Its description calls the cells silicon-based lithium-ion batteries. Fan et al., Journal of Energy Storage 180 (2026) 124293 (https://doi.org/10.1016/j.est.2026.124293), whose corresponding author is the dataset's creator, describes a driving-cycle dataset with the same six profiles (HWFET and NYCC under the names HWYCOL and NYCCCOL) at the same two peak currents, and its Section 2.3 says that the six profiles were run on six individual pouch cells, one profile per cell. The dataset itself does not say how many cells it holds. This record describes the cells of that dataset.",
+    "The manufacturer and model are not known. The dataset's description, its folder and file names and its workbook columns name no maker, model or capacity, and the dataset cites no article. The article was read for this record and names no maker or model either. It says that the two sensors were implanted in the middle of the sixth negative-electrode layer of each pouch cell, with their fibres led out through the sealing region, before primary sealing and formation, but it does not say who assembled the cells or where they or their electrodes came from, and its acknowledgements name only research grants. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Ling 2026' in it refers to the dataset (Mendeley Data, 2026). The folder name SiC-18 is explained neither by the dataset nor by the article, so it is not read as a size code. The record describes the cells of that dataset only.",
+    "cell_format pouch follows the article, which calls the cells implanted pouch lithium-ion cells (Sections 2.1 and 2.3). chemistry Li-ion and negative_electrode_basis silicon follow the dataset's description ('silicon-based lithium-ion batteries'); silicon is the controlled value for a silicon-based negative electrode. The article does not name the electrode materials of its cells. Neither the dataset nor the article says whether the negative electrode is silicon alone or a blend with graphite, and neither names the positive electrode.",
+    "No property is set. Section 2.3 of the article describes the tests: before each discharge test a constant-current charge at 0.5C to 4.2 V and a constant-voltage charge at 4.2 V until the current falls to 0.2 A, then the discharge profile repeated down to a cut-off voltage of 3 V, followed by a constant-current discharge at 0.2 A. These are settings of the authors' tests, not cell specifications, and the article gives no other voltage limits. The files hold the discharges only. They run from 4.18 V to 3.0 V, take out 1.98 to 2.01 Ah (7.0 to 7.4 Wh) and hold a final discharge at 0.2 A, and the highest current is 2.5 A at the level called 1C and 5.0 A at 2C, the peak currents the article gives for these profiles. No capacity is set, since neither source states a rated or nominal capacity; the article equates 1C with 2.5 A for these profiles and with 2 A for its other dataset. Voltage limits, dimensions, mass and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Maker searched in the description, folder and file names and workbook columns of the dataset doi 10.17632/ft6rtwt8vm.1, in its DataCite record (no related publication), in Crossref and in J. Energy Storage 180 (2026) 124293 (Sections 2.1 and 2.3, acknowledgements and data availability), which names no maker; format and test settings from the article, discharges and current levels from the twelve staged files (read 2026-12-28)."
+  }
+}

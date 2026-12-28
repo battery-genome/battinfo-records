@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/qxka-mpcq-n7n5-e3wx",
+    "short_id": "qxkamp",
+    "identifier": "cell-spec:qxka-mpcq-n7n5-e3wx",
+    "name": "NMC622/graphite R2032 coin cell (Ank 2023)",
+    "model": "NMC622/graphite coin cell (Ank 2023)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Technical University of Munich",
+      "id": "https://w3id.org/battinfo/id/1001/organization/2bnb-7f4x-aan5-76rp"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC622",
+    "negative_electrode_basis": "graphite",
+    "product_type": "research",
+    "size_code": "R2032",
+    "rechargeable": true
+  },
+  "properties": {
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal"
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.9,
+      "unit": "V",
+      "value_basis": "Nominal"
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "M. Ank, S. Stock, N. Wassiliadis, T. Burger, R. Daub and M. Lienkamp, Influence analysis of production defects of lithium-ion cells using single-cell and multi-cell characterization, Journal of Energy Storage 62 (2023) 106938, Section 3.1 (Cell assembly), Section 3.2 (Formation), Table 1, Appendix A and Appendix B; description, readme files and file names of the dataset https://doi.org/10.14459/2023mp1695276",
+    "source_url": "https://doi.org/10.1016/j.est.2023.106938",
+    "citation": "https://doi.org/10.1016/j.est.2023.106938",
+    "retrieved_at": 1798416000,
+    "comment": "The article is not open access. It was read in the publisher's PDF and is cited, not quoted. It names the dataset https://doi.org/10.14459/2023mp1695276 (M. Ank, S. Stock, N. Wassiliadis, T. Burger, R. Daub and M. Lienkamp, Technical University of Munich, 2023, CC BY 4.0) as its data; the dataset's description, its two readme files and its file names were read, and they name no maker. Nothing from the article is quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.14459/2023mp1695276 holds single-cell and multi-cell characterizations of coin cells into which production defects were induced. It supports Ank et al., Journal of Energy Storage 62 (2023) 106938 (https://doi.org/10.1016/j.est.2023.106938). Section 3.1 of the article describes 46 coin cells of type 2032, built from commercially available electrode sheets coated on both sides, an NMC622 cathode and an artificial graphite anode, both of CUSTOMCELLS Holding GmbH, from which the coating was removed on one side. The anodes were punched to 15 mm and the cathodes to 14 mm, with 16 mm glass fibre separators, and each cell was filled with 120 µL of LP572 electrolyte (1 M LiPF6 in EC and EMC, 3:7 by mass, with 2 wt% vinylene carbonate). The cell-IDs 01 to 46 of the file names are the article's ID01 to ID46.",
+    "The manufacturer is the Technical University of Munich. Section 3.1 of the article says that the coin cells of the study were built in a laboratory and assembled in a dry room at a dew point of -50 °C (the four cells of group G in a glovebox), with the defects induced during assembly and formation, and all six authors give institutes of the Technical University of Munich as affiliation (the Institute of Automotive Technology and the Institute for Machine Tools and Industrial Management). The dataset is published by the university. manufacturer links the university's organization record. CUSTOMCELLS made the electrode sheets, not the assembled cells. The model is a description rather than a designation, and 'Ank 2023' in it refers to the dataset (mediaTUM, 2023). The record describes the cells of that dataset only.",
+    "The 46 cells are 22 reference cells (ID01 to ID22) and six groups of four with one induced defect each (Sections 3.1.2 to 3.1.7): a cathode particle smaller than 100 µm on the anode (ID23 to ID26), a cathode particle larger than 100 µm (ID27 to ID30), formation at 30 °C instead of 25 °C (ID31 to ID34), formation at 20 °C (ID35 to ID38), assembly in a glovebox instead of the dry room (ID39 to ID42) and 60 µL of electrolyte instead of 120 µL (ID43 to ID46). The file names give these groups as Ref, P_small, P_large, F_+5, F_-5, G and E_low. One record covers all seven groups, because they share electrodes, format and design; a cell's group belongs with the cell.",
+    "cell_format coin and size_code R2032 follow the coin cells of type 2032 in Section 3.1; Fig. A.1 shows their parts (bottom shell, sealing ring, spacer, anode, separator, cathode, spacer, spring and top shell). positive_electrode_basis NMC622 (LiNi0.6Co0.2Mn0.2O2) and negative_electrode_basis graphite follow Section 3.1 and Table 1. Table 1 gives, as stated by the electrode maker, areal capacities of 3.0 mAh/cm2 for the cathode and 3.5 mAh/cm2 for the anode, loadings of 20.3 and 10.4 mg/cm2, coating thicknesses of 66 and 70 µm and active material fractions of 93.5 and 96.0 wt%, and as measured an aluminium current collector of 17 µm and a copper one of 15 µm. product_type is research.",
+    "charging_voltage 4.2 V and discharging_cutoff_voltage 2.9 V are what Section 3.2 of the article calls the voltage limits of the individual device under test, and the formation and characterization procedures of Appendix B (Tables B.1 and B.2) charge to 4.2 V and discharge to 2.9 V. The single-cell files of the dataset run from 2.88 to 4.29 V; two capacity determinations reach 4.27 and 4.29 V. No capacity is set, because the article bases each cell's currents on its own calculated theoretical capacity (Tables B.1 and B.2); Table B.3 gives 4.490 mAh as the median capacity measured in single-cell characterization, which is a test result. Dimensions, mass, internal resistance and cycle life are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Maker, format, size, electrodes and voltage limits checked against Sections 3.1 and 3.2, Table 1 and Appendices A and B of J. Energy Storage 62 (2023) 106938, and against the description, readme files and staged files of the dataset doi 10.14459/2023mp1695276 (read 2026-12-28)."
+  }
+}

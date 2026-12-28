@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/2bnb-7f4x-aan5-76rp",
+    "short_id": "2bnb7f",
+    "name": "Technical University of Munich",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "Technische Universität München",
+      "TUM"
+    ],
+    "url": "https://www.tum.de",
+    "same_as": [
+      "https://ror.org/02kkvpp62"
+    ],
+    "location": {
+      "address_country": "DE",
+      "address_region": "Bavaria",
+      "address_locality": "Munich"
+    },
+    "founding_date": "1868",
+    "description": "University in Munich, Germany, whose Institute of Automotive Technology carries out research on lithium-ion cells for battery electric vehicles."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798416000,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/02kkvpp62"
+  },
+  "notes": [
+    "Name, German name, acronym, website, location and founding year are taken from the ROR record https://ror.org/02kkvpp62, read on 2026-12-28, which gives Technical University of Munich as display name, Technische Universität München as German label, TUM as acronym, https://www.tum.de as website, Munich in Bavaria, Germany, as location and 1868 as the year of establishment.",
+    "Authors at the Institute of Automotive Technology of the university's School of Engineering and Design give that institute as their affiliation in articles on lithium-ion cells for battery electric vehicles, among them Wildfeuer et al., Journal of Energy Storage 48 (2022) 103909 (https://doi.org/10.1016/j.est.2021.103909) and Ank et al., Journal of Energy Storage 62 (2023) 106938 (https://doi.org/10.1016/j.est.2023.106938), whose datasets the university publishes in its repository mediaTUM. The institutes have no records of their own; cells built at the university name the university as manufacturer."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/xstc-s86z-kvf8-gq9r",
+    "short_id": "xstcs8",
+    "identifier": "cell-spec:xstc-s86z-kvf8-gq9r",
+    "name": "Silicon-doped graphite mini pouch half cell against lithium (Wildfeuer 2022)",
+    "model": "silicon-doped graphite mini pouch half cell (Wildfeuer 2022)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Technical University of Munich",
+      "id": "https://w3id.org/battinfo/id/1001/organization/2bnb-7f4x-aan5-76rp"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "product_type": "research",
+    "rechargeable": true,
+    "cell_configuration": "half_cell"
+  },
+  "working_electrode": {
+    "coating": {
+      "component": {
+        "active_material": [
+          {
+            "name": "Silicon-graphite"
+          }
+        ]
+      }
+    },
+    "comment": "Silicon-doped graphite anode, the electrode under study; the dataset's description presents the half cells as built of the anode and cathode of the commercial cell its authors tore down."
+  },
+  "counter_electrode": {
+    "material": {
+      "name": "Lithium metal"
+    },
+    "comment": "Lithium metal counter electrode, which in a half cell is also the reference electrode; inferred from the voltage range of the files, not named in the dataset."
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "L. Wildfeuer, N. Wassiliadis, A. Karger, F. Bauer and M. Lienkamp, Teardown analysis and characterization of a commercial lithium-ion battery for advanced algorithms in battery electric vehicles, dataset, Technical University of Munich (2022), description, keywords, file names and file headers",
+    "source_url": "https://doi.org/10.14459/2022mp1639153",
+    "citation": "https://doi.org/10.14459/2022mp1639153",
+    "retrieved_at": 1798416000,
+    "comment": "The dataset is under CC BY 4.0. Its DataCite description and keywords, the names of its formation, GITT and pseudo-OCV files and the headers and test-plan settings of its 32 BaSyTec text exports were read. The article it supports, Wildfeuer et al., Journal of Energy Storage 48 (2022) 103909 (https://doi.org/10.1016/j.est.2021.103909), is not open access and was not read; its authors' affiliations were read in its OpenAlex record (https://openalex.org/W4206304202). The record has no property value, so nothing is quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.14459/2022mp1639153 (Technical University of Munich, 2022) holds the teardown analysis and characterization of a commercially available lithium-ion cell with a silicon-doped graphite anode and a Ni-rich NCA cathode. Its description says that mini pouch half cells of the anode and of the cathode were built in the authors' study, to examine their electrochemical properties in context with full cell measurements. The names of its formation, GITT and pseudo-OCV files give four anode half cells, A-HC-002 to A-HC-005, and four cathode half cells, C-HC-001, C-HC-002, C-HC-003 and C-HC-006. This record describes the four anode half cells; the cathode half cells have a record of their own.",
+    "The manufacturer is the Technical University of Munich. The dataset, published by the university, says that mini pouch half cells of the anode and of the cathode were built in the study it describes, and all five authors give institutes of the Technical University of Munich as affiliation in the OpenAlex record of their article (Wildfeuer et al., Journal of Energy Storage 48 (2022) 103909, https://doi.org/10.1016/j.est.2021.103909); two of them also name TWAICE Technologies and one Siemens. manufacturer links the university's organization record. The model is a description rather than a designation, and 'Wildfeuer 2022' in it refers to the dataset (mediaTUM, 2022). The record describes the cells of that dataset only. The dataset names neither the commercial cell nor its maker, and this record does not describe that cell.",
+    "cell_configuration is half_cell. The working electrode is the silicon-doped graphite anode named in the dataset's description and keywords; its active material carries the controlled name Silicon-graphite. The dataset does not name the counter electrode. The anode half cells read 0.0 to 1.5 V, the range of that electrode against lithium, so counter_electrode is lithium metal, which in a half cell also serves as the reference. A half cell has no positive and negative electrode in the sense of a full cell, so positive_electrode_basis and negative_electrode_basis are not set. chemistry Li-ion names the lithium-ion electrode the half cell tests. cell_format pouch follows the mini pouch half cells of the description; the size of the pouch is not stated. product_type is research. Separator, electrolyte, electrode size and loading are not stated and are not set.",
+    "No property is set. The test plans in the file headers define a capacity of 17.424 As (4.84 mAh, with 0.484 mA as C/10) for the formation of the anode half cells and 19.62 As (5.45 mAh) for their pseudo-OCV tests, and set voltage limits of 0.01 V (0.001 V in the pseudo-OCV tests) and 1.5 V. These are settings of the authors' tests, not cell specifications. The formation ran at 20 °C and the GITT and pseudo-OCV tests at -10 to 50 °C, as the file names give them."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-28",
+    "note": "Maker, format and configuration checked against the DataCite description and keywords of the dataset doi 10.14459/2022mp1639153, the file names and test-plan headers of its 32 BaSyTec text exports and the OpenAlex record of doi 10.1016/j.est.2021.103909 (read 2026-12-28)."
+  }
+}
