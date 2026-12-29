@@ -1,0 +1,106 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/sbtb-8q4s-cdrc-53pa",
+    "short_id": "sbtb8q",
+    "identifier": "cell-spec:sbtb-8q4s-cdrc-53pa",
+    "name": "European Batteries lithium iron phosphate pouch cell, 42 Ah, model not stated (Echevarría Cartaya 2017)",
+    "model": "LFP pouch cell, 42 Ah, model not stated (Echevarría Cartaya 2017)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "European Batteries",
+      "id": "https://w3id.org/battinfo/id/1001/organization/e58a-ya0p-xpb1-2rbr"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 42.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "has a rated capacity of 42 Ah when discharged at 8.4 Amps."
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The average operating voltage is 3.2 V."
+      }
+    },
+    "charging_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The discharge and charge cut-off voltages are 2.5 V and 3.65 V respectively."
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The discharge and charge cut-off voltages are 2.5 V and 3.65 V respectively."
+      }
+    },
+    "length": {
+      "value": 275.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The dimensions are height 275mm, length 166.5mm and width 13.3mm, and the weight of the cell is 1010 g."
+      }
+    },
+    "width": {
+      "value": 166.5,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The dimensions are height 275mm, length 166.5mm and width 13.3mm, and the weight of the cell is 1010 g."
+      }
+    },
+    "thickness": {
+      "value": 13.3,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The dimensions are height 275mm, length 166.5mm and width 13.3mm, and the weight of the cell is 1010 g."
+      }
+    },
+    "mass": {
+      "value": 1010.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The dimensions are height 275mm, length 166.5mm and width 13.3mm, and the weight of the cell is 1010 g."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Y. Echevarría Cartaya, L. Sánchez Ramos and C. Blanco Viejo, Li-Ion Battery charge/discharge benchmark, dataset, Mendeley Data, version 1 (2017), description and files",
+    "source_url": "https://doi.org/10.17632/r4n22f4jfk.1",
+    "citation": "https://doi.org/10.17632/r4n22f4jfk.1",
+    "retrieved_at": 1798502400,
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes its description, which DataCite and Mendeley Data give in the same words, except for nominal_capacity, whose raw.text quotes Section 4 of Sánchez et al., Sensors 18 (2018) 9 (https://doi.org/10.3390/s18010009, CC BY 4.0). The dataset's four files, DS-C1.txt, DS-C2.txt, DS-C3.txt and c25.csv, were read. The dataset lists no related publication, and the article does not cite the dataset.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/r4n22f4jfk.1 (Mendeley Data, 2017) holds a charge and discharge benchmark of one LiFePO4 pouch cell, tested with a PEC SBT 10050 battery test system in a Memmert ICP 750 climate chamber at an ambient temperature of 23 °C. Each of its files DS-C1.txt, DS-C2.txt and DS-C3.txt holds a charge at 23 A, a rest and a discharge at 42, 21 or 14 A, and c25.csv holds a full charge and discharge at 1.68 A, which the description calls a cycle at C/25. The files have columns for current, voltage, ambient temperature and the cell's temperature, and no time column. This record describes the cell of that dataset.",
+    "The description says 'The tested cell is a LiFePO4 (LFP) pouch battery from European Batteries.' manufacturer links the organization record of European Batteries. Neither the description nor the files give a model designation. The file names are DS-C1 to DS-C3 and c25, and the files hold only the four measured columns. The dataset lists no related publication. An article whose first author, L. Sánchez of the University of Oviedo, bears the name of a contributor of the dataset, Sánchez et al., Sensors 18 (2018) 9 (https://doi.org/10.3390/s18010009, CC BY 4.0), describes in its Section 4 a 42 Ah LiFePO4 pouch battery from European Batteries (Varkaus, Finland) with the same average operating voltage, cut-off voltages, dimensions and weight, tested with the same test system and climate chamber at 23 °C. It names the currents of 42, 21, 14, 8.4 and 1.68 A used on that battery C1, C2, C3, C5 and C25, and the dataset's files DS-C1, DS-C2 and DS-C3 hold discharges at 42, 21 and 14 A and c25 a cycle at 1.68 A. The article does not cite the dataset, so that it describes the same cell is inferred from these matches. Its text gives no model designation either. The photograph of the cell in its Figure 4 shows a print on the pouch that reads 'LF 32/42 0511-EUB-C2', with the first two digits partly hidden by a wire; no source explains the print, and it is not taken as the model. The model is therefore a description, which takes the rated capacity from the article, and 'Echevarría Cartaya 2017' in it refers to the dataset (Mendeley Data, 2017). The record describes the cell of that dataset only.",
+    "cell_format pouch, chemistry Li-ion and positive_electrode_basis LFP follow 'LiFePO4 (LFP) pouch battery' in the description. The negative electrode is not named and is not set.",
+    "Every property value except nominal_capacity is from the description, which gives the cell's values in a passage of its own, after the test equipment and before the test temperature and procedure; raw.text quotes each sentence. nominal_voltage is the average operating voltage of 3.2 V. charging_voltage 3.65 V and discharging_cutoff_voltage 2.5 V are the charge and discharge cut-off voltages, which the description states as values of the cell, with its dimensions and mass, not as settings of a test. The description gives the dimensions as height 275 mm, length 166.5 mm and width 13.3 mm. They are recorded as length 275 mm, width 166.5 mm and thickness 13.3 mm, since the repository's pouch and prismatic records keep the dimension a source calls the height as length and the smallest dimension as thickness. mass is the description's weight of 1010 g. The description does not say whether these values are nominal or were measured on the tested cell, or whether the height includes the tabs; value_basis is Nominal, the basis of spec records. The article gives the same voltages, dimensions and weight in its description of the cell, beside the rated capacity.",
+    "The files agree with the voltage limits. The charges reach 3.65 V, the discharge in c25.csv ends at 2.50 V and those in the DS files at 2.86, 2.78 and 2.57 V. nominal_capacity 42 Ah is the rated capacity that the article gives for a discharge at 8.4 A, quoted in raw.text; the dataset states no capacity. Its currents fit that value: the 1.68 A of the cycle the description calls C/25 is C/25 of 42 Ah, and the DS discharges at 42, 21 and 14 A are 1C, C/2 and C/3. The files have no time column, so they give no measured capacity without an assumed logging interval. The ambient temperature of 23 °C is a condition of the tests. Energy, internal resistance, current limits, temperature limits, cycle life and size code are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-29",
+    "note": "Maker, format, chemistry, voltages, dimensions and mass checked against the description of the dataset doi 10.17632/r4n22f4jfk.1 as DataCite and Mendeley Data give it, the voltage limits against its four files, and the rated capacity and the match of cell and tests against Section 4 and Figure 4 of Sensors 18 (2018) 9, doi 10.3390/s18010009 (read 2026-12-29)."
+  }
+}

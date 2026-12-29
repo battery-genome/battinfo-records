@@ -1,0 +1,49 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/1jsk-982w-v6fz-44nv",
+    "short_id": "1jsk98",
+    "identifier": "cell-spec:1jsk-982w-v6fz-44nv",
+    "name": "Unidentified 18650 lithium iron phosphate cell, 1.25 Ah (Japar 2026)",
+    "model": "unidentified LFP 18650 cell, 1.25 Ah (Japar 2026)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.25,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The cells have a nominal capacity of 1.25 Ah and were tested at 25 °C."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "N. R. Japar, Y. Al-Sagheer and R. Steinberger-Wilckens, Experimental Dataset for Cycle Ageing of LFP 18650 Lithium-Ion Batteries under Different Charge and Discharge C-Rates, dataset, Zenodo, version 1.0 (2026), description, keywords, folder and file names and workbook headers",
+    "source_url": "https://doi.org/10.5281/zenodo.22286450",
+    "citation": "https://doi.org/10.5281/zenodo.22286450",
+    "retrieved_at": 1798502400,
+    "comment": "The dataset is under CC BY 4.0. raw.text quotes its description. The names of its six folders and 121 workbooks and the sheet names, File List sheets and MultiStat headers of the workbooks were read. The dataset cites no article, and its Zenodo and DataCite records list no related publication other than its own concept record.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.5281/zenodo.22286450 (Zenodo, 2026) holds the cycle ageing of LFP 18650 cells under six pairs of charge and discharge C-rates, one folder each, B1 to B6: discharge at 0.5C, 1C, 2C and 3C with charge at 0.5C, and charge at 1C and 2C with discharge at 0.5C. Its workbooks are exports of a Solartron 1470E test system's MultiStat software, one per cycle checkpoint. The description says that the cells have a nominal capacity of 1.25 Ah and were tested at 25 °C. In the File List sheets of the workbooks, the paths of the original files lie in a folder 'LFP 18650 (1250mAh)' with one subfolder per battery, BATTERY 1 to BATTERY 6, matching the folders B1 to B6. This record describes the cells of that dataset; the description gives one capacity for all of them.",
+    "The manufacturer and model are not known. No maker or model is named in the dataset's title, description, keywords or Zenodo and DataCite records, in the names of its folders and workbooks, in the sheet names, in the File List sheets, whose paths of the original files give only 'LFP 18650 (1250mAh)' and the battery number, or in the MultiStat headers, whose cell information fields hold zeros. The dataset cites no article, and its records list no related publication. On 29 December 2026 OpenAlex, searched by the creators' ORCID identifiers, listed no work of theirs on lithium-ion cells since 2024 besides the dataset and no work citing the dataset, and a Crossref search for the creators and the topic found no article. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Japar 2026' in it refers to the dataset (Zenodo, 2026). The record describes the cells of that dataset only.",
+    "cell_format cylindrical and size_code R18650 follow the 18650 format that the title, description and keywords give. positive_electrode_basis LFP follows 'lithium iron phosphate (LFP)' in the description, and chemistry Li-ion its 'lithium-ion cells'. nominal_capacity is the description's 1.25 Ah, quoted in raw.text. The negative electrode is not named and is not set.",
+    "No voltage property is set. The description gives an operating voltage range of 2.50 to 3.65 V for the tests, and the experiments named in the workbooks charge at constant current to 3.65 V, hold 3.65 V until the current falls to 0.025 A and discharge at constant current to 2.5 V, with currents of 0.53 to 3.75 A. These are settings of the authors' tests, not cell specifications, and the dataset gives no other voltage limits. The test temperature of 25 °C is a condition of the tests. Nominal voltage, dimensions, mass, internal resistance and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-29",
+    "note": "Maker searched in the description, keywords and Zenodo and DataCite records of the dataset doi 10.5281/zenodo.22286450, in the names of its folders and 121 workbooks and their sheet names, File List sheets and MultiStat headers, in OpenAlex (the creators' works by ORCID, works citing the dataset) and in Crossref; format, chemistry and capacity from the description, test settings from the workbooks (read 2026-12-29)."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/e58a-ya0p-xpb1-2rbr",
+    "short_id": "e58aya",
+    "name": "European Batteries",
+    "type": "Manufacturer",
+    "location": {
+      "address_country": "FI",
+      "address_locality": "Varkaus"
+    },
+    "description": "Maker of lithium iron phosphate pouch cells, named as the maker of the cell tested in a published charge and discharge benchmark dataset."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798502400,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://doi.org/10.17632/r4n22f4jfk.1"
+  },
+  "notes": [
+    "The name is the one that the description of the dataset https://doi.org/10.17632/r4n22f4jfk.1 (Mendeley Data, 2017, CC BY 4.0) gives for the maker of the cell it tests: 'The tested cell is a LiFePO4 (LFP) pouch battery from European Batteries.'",
+    "The location is the one that Sánchez et al., Sensors 18 (2018) 9 (https://doi.org/10.3390/s18010009, CC BY 4.0) give in Section 4 and Figure 4 for European Batteries, the maker of the 42 Ah LiFePO4 pouch battery of their study: Varkaus, Finland.",
+    "Neither source gives a legal name, website or other detail of the company, and no document of the company was read, so legal_name, url, founding date and identifiers are not set."
+  ]
+}
