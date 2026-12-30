@@ -1,0 +1,41 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/mqfg-h8df-xd5f-gvw2",
+    "short_id": "mqfgh8",
+    "identifier": "cell-spec:mqfg-h8df-xd5f-gvw2",
+    "name": "Unidentified 18650 lithium iron phosphate cell, 2.5 Ah measured (Shrivastava 2022)",
+    "model": "unidentified LFP 18650 cell, 2.5 Ah measured (Shrivastava 2022)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "P. Shrivastava and K. S. Tey, Battery Test Data (LiFePO4 18650 Rechargeable Cell 3.3V 1100 mAh, Panasonic NCR18650B 3400mAh, Murata VTC6 18650 3000mAh 15A), dataset, Mendeley Data, version 1 (2022), description, folder and file names, workbook sheets and headers and the Info sheets of its cycler exports",
+    "source_url": "https://doi.org/10.17632/29kw38kzwj.1",
+    "citation": "https://doi.org/10.17632/29kw38kzwj.1",
+    "retrieved_at": 1798588800,
+    "comment": "The dataset is under CC BY 4.0. Only its title and folder name are quoted. The names of its folders and workbooks, the sheet names and column headers and the document properties of the nine workbooks of the LiFePO4 cell, and the Info sheets of its three cycler exports were read. The five publications that its description lists are not open access; their abstracts were read in OpenAlex.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/29kw38kzwj.1 (Mendeley Data, 2022) holds tests of three kinds of brand new 18650 cell, run at the University of Malaya with a Neware BTS 4000 battery tester in an ESPEC SU-241 temperature chamber, as its description says. The folder 'LiFePO4 18650 Rechargeable Cell 3.3V 1100 mAh' holds the tests of one LiFePO4 cell at 5, 25 and 45 °C, each with a rate workbook (discharges at 0.5C, 1C and 1.5C), a drive-cycle workbook and a cycler export. This record describes that cell. The other two cells of the dataset, a Panasonic NCR18650B and a Murata VTC6, have records of their own.",
+    "The manufacturer and model are not known. No maker or model is named in the dataset's title, description or DataCite and Mendeley records, in the names of its folders and workbooks, in the sheet names and column headers of the nine LiFePO4 workbooks (such as SOC_30D_1.0C_LFP), in their document properties, or in the Info sheets of the three cycler exports, which give only the original file paths (a folder LFP with one subfolder per temperature), the process names and the test start time in the battery number field. The description lists five publications that used the test data (https://doi.org/10.1016/j.est.2022.106049, https://doi.org/10.1002/er.7874, https://doi.org/10.1109/TVT.2021.3051655, https://doi.org/10.1109/ECCE-Asia49820.2021.9479079 and https://doi.org/10.1109/ECCE-Asia49820.2021.9479413). None is open access, and their abstracts, read in OpenAlex on 2026-12-30, name no maker or model; their full texts were not read. DataCite lists no citation of the dataset. manufacturer.name is therefore 'unknown', without an organization record, and the model is a description rather than a manufacturer's designation. 'Shrivastava 2022' in it refers to the dataset. The record describes the cell of that dataset only.",
+    "A later article with the dataset's first creator as co-author, Wu et al., Energies 17 (2024) 4791 (https://doi.org/10.3390/en17194791, CC BY 4.0), which the dataset does not cite, describes in its Table 1 an A123 lithium iron phosphate cell with 1100 mAh nominal capacity, 3.3 V nominal voltage, a range of 2.0 to 3.6 V and 18 by 65 mm, tested with an Arbin tester at 10, 25 and 40 °C. Its values match the folder name, but its tester and temperatures are not the dataset's, and the dataset's cell delivers about 2.5 Ah (next note), more than twice the 1.1 Ah of A123's 18650 cell (A123 APR18650M1A, https://w3id.org/battinfo/spec/9bx9-2skj-he83-5448). The record does not take A123 as the maker.",
+    "Capacity: the folder name gives 3.3 V and 1100 mAh, but the rate workbooks discharge the cell to 2.0 V and, computed from the converted files, deliver 2.49 to 2.50 Ah in the folder 25 Degree (whose column headers say 30D), 2.50 to 2.59 Ah at 45 °C and 2.34 to 2.46 Ah at 5 °C. The authors' 1C current is 2.49 A in the 25 Degree workbook, 2.40 A at 5 °C and 2.55 A at 45 °C. The model names the measured 2.5 Ah because the folder's 1100 mAh does not describe the cell. The measured capacity is a result of the authors' tests and is not set as a property, and neither the 1100 mAh nor the 3.3 V of the folder name is set.",
+    "cell_format cylindrical and size_code R18650 follow the 18650 in the title and folder name. positive_electrode_basis LFP follows 'LiFePO4' in the title and folder name and the LFP in the column headers, and chemistry Li-ion the description's lithium-ion cells. The negative electrode is not named and is not set. The discharge end voltage of 2.0 V and the chamber temperatures are settings of the authors' tests. Voltage limits, dimensions, mass, internal resistance and current and temperature limits are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Maker searched in the description and DataCite and Mendeley records of the dataset doi 10.17632/29kw38kzwj.1, in its folder and file names, in the sheet names, column headers and document properties of the LiFePO4 workbooks and the Info sheets of the cycler exports, in the OpenAlex records of the five listed publications and in Energies 17 (2024) 4791; capacities computed from the converted rate workbooks (read 2026-12-30)."
+  }
+}
