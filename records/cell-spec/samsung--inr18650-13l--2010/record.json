@@ -1,0 +1,202 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/veve-xmny-6mk0-bex8",
+    "short_id": "vevexm",
+    "identifier": "cell-spec:veve-xmny-6mk0-bex8",
+    "name": "SAMSUNG INR18650-13L",
+    "model": "INR18650-13L",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "SAMSUNG",
+      "id": "https://w3id.org/battinfo/organization/dv6v-e44p-9xak-s2kn"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "size_code": "R18650",
+    "year": 2010,
+    "datasheet_revision": "3.1",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.3,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_capacity": {
+      "value": 1.25,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 0.65,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 4.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 1.3,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 18.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 3
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 30.0,
+      "max_value": 30.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "mass": {
+      "value": 43.0,
+      "max_value": 43.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "diameter": {
+      "value": 18.15,
+      "min_value": 18.05,
+      "max_value": 18.25,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "height": {
+      "value": 64.6,
+      "min_value": 64.45,
+      "max_value": 64.75,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 75,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "cycle_life": {
+      "value": 350,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "Samsung SDI Co., Ltd., Energy Business Division, Specification of Product, Lithium-ion rechargeable cell for power tools, model INR18650-13L, NMC version, version 3.1, June 2010",
+    "source_file": "SAMSUNG__INR18650-13L.pdf",
+    "source_url": null,
+    "citation": "https://doi.org/10.21227/gg24-sj16",
+    "retrieved_at": 1798588800,
+    "file_hash": "b605bc3e9b428911ab6e7751554ffe8d7425f8a4d5ded069f35cabc3f7fa344f",
+    "comment": "Manufacturer's specification, identified by its model, its version number 3.1 and its date (June 2010); it prints no separate document number. No copy was found on the manufacturer's website; the copy read is a PDF of the specification hosted by a third party, saved under the name in source_file with the sha256 in file_hash. Every page is marked confidential, so the specification is cited by its identification and page and no text of it is quoted; raw.page is the page of the PDF, which has 19 pages; PDF page 3 is the sheet's page 2/18. The dataset in citation (CC BY 4.0) names the tested cells and gives the manufacturer's data quoted in the notes.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes Samsung SDI's specification of product for the INR18650-13L, a lithium-ion cell for power tools in its NMC version, version 3.1 of June 2010. Its header gives the model and the version number and no separate document number, so year is 2010 and datasheet_revision 3.1. The revision history on PDF page 19 dates version 3.1 to 2010-06-08 and says that it gave the cell model name 13L to the 13Q in its NMC version. manufacturer links the Samsung SDI organization record, under the name SAMSUNG that this repository's other Samsung 18650 records use.",
+    "Every value comes from PDF pages 3 to 5 of the specification. Section 3 (PDF page 3) gives a nominal capacity of 1,300 mAh (standard charge, 0.2C discharge to 2.5 V), a minimum capacity of 1,250 mAh (1C discharge to 2.5 V), a charging voltage of 4.2 ± 0.05 V, a nominal voltage of 3.6 V, CC-CV charging with a 100 mA cut-off, a standard charge at 0.5C and a rapid charge at 4 A (150 and 40 min), a maximum continuous discharge current of 18 A at 25 °C, a discharge cut-off voltage of 2.5 V, a cell weight of at most 43.0 g, a height of 64.60 ± 0.15 mm, a diameter of 18.15 ± 0.10 mm and operating temperatures, measured on the cell surface, of 0 to 50 °C in charge and -20 to 75 °C in discharge. Section 7.2 (PDF page 4) measures the standard discharge capacity at 1C (1,300 mA) to 2.5 V, at least 1,250 mAh, and section 7.3 a standard rated discharge at 10 A, also at least 1,250 mAh. Section 7.4 gives an initial internal impedance at 1 kHz of at most 30 mΩ. Section 7.9 (PDF page 5) gives a cycle life of 350 cycles with 15 A discharges and 250 cycles with 18 A discharges, after which the capacity is at least 750 mAh, 60 % of the standard capacity.",
+    "nominal_continuous_charging_current is the standard charge of 0.5C, 0.65 A, the value that the revision history (version 2.5, 2009-09-21) gives for it. maximum_continuous_charging_current is the 4 A rapid charge of section 3.6; the revision history says that version 2.6 (2010-03-18) lowered the maximum charge current from 6 A to 4 A. nominal_continuous_discharging_current is the 1C standard discharge of section 7.2. maximum_continuous_discharging_current carries the 25 °C of section 3.8 as a condition. mass and ac_internal_resistance are stated as maxima and carry the maximum as value and max_value; diameter and height carry the nominal value, with their tolerance limits as min_value and max_value. cycle_life is the 350 cycles with 15 A discharges. positive_electrode_basis NMC follows the NMC version of the title and of section 2.1; the negative electrode is not named and is not set. Charging times and storage temperatures are not recorded as properties. size_code R18650 follows the model name and the dimensions.",
+    "The Description sheet of the dataset's workbook for this cell (https://doi.org/10.21227/gg24-sj16), headed Manufacturer's data, gives the manufacturer as Samsung SDI, the model as INR18650-13L, a capacity of 1300 mAh, a nominal voltage of 3,70 V and voltage limits of 4,20 V and 2,5 V, and no chemistry. The specification gives a nominal voltage of 3.6 V, and the record follows the specification."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Each value checked against PDF pages 3 to 5 and the revision history of Samsung SDI's INR18650-13L specification, version 3.1 (June 2010), read on the rendered pages and in their text; cross-check values against the Description sheet of the dataset doi 10.21227/gg24-sj16 (read 2026-12-30)."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/z534-wz9j-xwrc-tg2e",
+    "short_id": "z534wz",
+    "identifier": "cell-spec:z534-wz9j-xwrc-tg2e",
+    "name": "SAMSUNG ICR18650-26F",
+    "model": "ICR18650-26F",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "SAMSUNG",
+      "id": "https://w3id.org/battinfo/organization/dv6v-e44p-9xak-s2kn"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LCO",
+    "size_code": "R18650",
+    "year": 2009,
+    "datasheet_revision": "1.0",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.6,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_capacity": {
+      "value": 2.55,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.7,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.75,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 1.3,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 2.6,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.52,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 5.2,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 100.0,
+      "max_value": 100.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "mass": {
+      "value": 47.0,
+      "max_value": 47.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "diameter": {
+      "value": 18.4,
+      "max_value": 18.4,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "height": {
+      "value": 65.0,
+      "max_value": 65.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "cycle_life": {
+      "value": 299,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 7
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "Samsung SDI Co., Ltd., Energy Business Division, Specification of Product for Lithium-ion Rechargeable Cell, model ICR18650-26F, spec. no. ICR18650-26F, version 1.0, November 2009",
+    "source_file": "SAMSUNG__ICR18650-26F.pdf",
+    "source_url": null,
+    "citation": "https://doi.org/10.21227/gg24-sj16",
+    "retrieved_at": 1798588800,
+    "file_hash": "6bbc780c0fcedcd0bbfb0265b853362b25cecf342bc2f9f8769a1ac5218f08e9",
+    "comment": "Manufacturer's specification, identified by its spec. no. ICR18650-26F, its version number 1.0 and its date (November 2009). No copy was found on the manufacturer's website; the copy read is a PDF of the specification hosted by a third party, saved under the name in source_file with the sha256 in file_hash. Every page is marked confidential, so the specification is cited by its identification and page and no text of it is quoted; raw.page is the page of the PDF, which has 18 pages; PDF page 3 is the sheet's page 2. The dataset in citation (CC BY 4.0) names the tested cells and gives the manufacturer's data quoted in the notes.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes Samsung SDI's specification of product for the ICR18650-26F, version 1.0 of November 2009, so year is 2009 and datasheet_revision 1.0. Its revision history (PDF page 2) lists version 0.0 of 2009-10-07 and version 1.0 of 2009-11-04, which revised the PTC specification. A copy of version 0.0, whose cover is dated May 2009, was also read; its nominal specifications give the same values and add a minimum capacity of 2550 mAh. manufacturer links the Samsung SDI organization record, under the name SAMSUNG that this repository's other Samsung 18650 records use.",
+    "Every value comes from PDF pages 3, 5 and 7 of version 1.0. Section 3 (PDF page 3) gives a nominal capacity of 2600 mAh (0.2C discharge to 2.75 V), a charging voltage of 4.2 ± 0.05 V, a nominal voltage of 3.7 V, CC-CV charging, a standard charge at 1300 mA and a rapid charge at 2600 mA (3 and 2.5 hours), a maximum charge current of 2600 mA, a maximum discharge current of 5200 mA, a discharge cut-off voltage of 2.75 V, a cell weight of at most 47.0 g, a diameter of at most 18.40 mm, a height of at most 65.00 mm and operating temperatures of 0 to 45 °C in charge and -20 to 60 °C in discharge. Section 7.2 (PDF page 5) measures the standard discharge capacity at 520 mA to 2.75 V at 25 °C, at least 2550 mAh, and section 7.3 gives an initial internal impedance at 1 kHz of at most 100 mΩ. Section 7.8 (PDF page 7) cycles the cell with charges at 1300 mA to 0.05C and discharges at 1300 mA to 2.75 V; after 299 cycles and one day, the capacity measured as in section 7.2 is at least 1785 mAh, 70 % of 2550 mAh.",
+    "minimum_capacity is the standard discharge capacity of section 7.2. nominal_continuous_charging_current and nominal_continuous_discharging_current are the 1300 mA standard charge and the 520 mA (0.2C) standard discharge; maximum_continuous_charging_current and maximum_continuous_discharging_current are the maximum charge and discharge currents of section 3. mass, diameter, height and ac_internal_resistance are stated as maxima and carry the maximum as value and max_value. cycle_life is the 299 cycles of section 7.8. Charging times, storage temperatures and the PTC data are not recorded as properties. size_code R18650 follows the model name and the dimensions.",
+    "The specification names no electrode material. The Description sheet of the dataset's workbook for this cell (https://doi.org/10.21227/gg24-sj16), headed Manufacturer's data, gives 'Chemical Abbreviation' LCO, 'Cathode' LiCoO2 and 'Anode' carbon, so positive_electrode_basis is LCO; negative_electrode_basis is not set, because 'carbon' does not say which carbon. The same sheet gives the manufacturer as Samsung SDI, the model as ICR18650-26F, a capacity of 2600 mAh, a nominal voltage of 3,70 V and voltage limits of 4,20 V and 2,75 V, which agree with the specification."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Each value checked against PDF pages 3, 5 and 7 of Samsung SDI's ICR18650-26F specification, version 1.0 (November 2009), read on the rendered pages and in their text, and compared with version 0.0; chemistry and cross-check values against the Description sheet of the dataset doi 10.21227/gg24-sj16 (read 2026-12-30)."
+  }
+}

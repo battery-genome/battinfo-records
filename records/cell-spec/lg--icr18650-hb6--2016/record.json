@@ -1,0 +1,215 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/5hj4-ndt9-mbm6-2fxx",
+    "short_id": "5hj4nd",
+    "identifier": [
+      "cell-spec:5hj4-ndt9-mbm6-2fxx",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "BCY-PS-HB6-Rev5"
+      }
+    ],
+    "name": "LG ICR18650-HB6",
+    "model": "ICR18650-HB6",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "LG",
+      "id": "https://w3id.org/battinfo/organization/xsa9-ke9k-e8d2-0nrn"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC",
+    "size_code": "R18650",
+    "year": 2016,
+    "datasheet_revision": "5",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.5,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_capacity": {
+      "value": 1.4,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.65,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 0.75,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 4.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "nominal_continuous_discharging_current": {
+      "value": 0.3,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 30.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 20.0,
+      "max_value": 20.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
+    },
+    "mass": {
+      "value": 44.0,
+      "max_value": 44.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "diameter": {
+      "value": 18.3,
+      "min_value": 18.0,
+      "max_value": 18.4,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "height": {
+      "value": 65.0,
+      "min_value": 64.8,
+      "max_value": 65.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 5
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 75,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 4
+      }
+    },
+    "cycle_life": {
+      "value": 400,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 6
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "LG Chem, Product Specification, Rechargeable Lithium Ion Battery, Model INR18650HB6 1500mAh, document BCY-PS-HB6-Rev5, revision 5, 2016-06-14",
+    "source_file": "LG__ICR18650-HB6.pdf",
+    "source_url": null,
+    "citation": "https://doi.org/10.21227/gg24-sj16",
+    "retrieved_at": 1798588800,
+    "file_hash": "6593b0d2c3606351f7ecbf054db85c406a7518aaefac871c51779e95f605c397",
+    "comment": "Manufacturer's specification, identified by its document number BCY-PS-HB6-Rev5, its revision 5 and the date in its page headers. No copy was found on the manufacturer's website; the copy read is a PDF of the specification hosted by a third party, saved under the name in source_file with the sha256 in file_hash. Every page is marked confidential, so the specification is cited by its identification and page and no text of it is quoted; raw.page is the page of the PDF, which has 9 pages numbered as the sheet numbers them. The dataset in citation (CC BY 4.0) names the tested cells and gives the manufacturer's data quoted in the notes.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes LG Chem's product specification BCY-PS-HB6-Rev5 for its 1500 mAh 18650 HB6 power tool cell, revision 5. The header of page 1 carries the date 2016-06-15 and the headers of pages 2 to 9 the date 2016-06-14, so year is 2016; datasheet_revision is 5, and the document number is the identifier manufacturer_document_number. The page headers name the model INR18650HB6, and section 1.4 gives the model name ICR18650HB6. The model is written ICR18650-HB6, as the dataset https://doi.org/10.21227/gg24-sj16 writes it and in the hyphenated form of this repository's LG records such as ICR18650-HE4 and INR18650-HG2. manufacturer links the LG Energy Solution organization record, whose alternate names include LG Chem, the issuer of the specification.",
+    "Every value comes from pages 4 to 6 of the specification. Section 2 (page 4) gives a nominal capacity of 1500 mAh and a minimum of 1400 mAh under standard charge and discharge, a nominal voltage of 3.65 V as the average of a standard discharge, an energy density of 320 Wh/L, a standard charge at 750 mA constant current and 4.2 V constant voltage to 50 mA, a fast charge at 4000 mA to 4.2 V and 100 mA, a maximum charge voltage of 4.2 V, a maximum charge current of 4000 mA, a standard discharge at 300 mA to 2.0 V, fast discharges at 10 A and 20 A to 2.0 V, a maximum continuous discharge current of 30 A, a weight of at most 44.0 g and operating temperatures, measured on the cell surface, of 0 to 50 °C in charge and -20 to 75 °C in discharge. Section 3.2 (page 5) gives a diameter of 18.3 +0.1/-0.3 mm (at most 18.4 mm) and a height of 65.0 ± 0.2 mm (at most 65.2 mm). Section 4.2 (page 6) gives an initial AC impedance at 1 kHz of at most 20 mΩ without PTC, and a cycle life of 400 cycles with 10 A discharges and 250 cycles with 20 A discharges, after which the capacity is at least 60 % of the minimum capacity. Standard charges and discharges are made at 23 ± 2 °C (section 4.1, page 5).",
+    "nominal_capacity and minimum_capacity carry the standard test temperature of 23 °C as a condition. charging_voltage is the maximum charge voltage, and discharging_cutoff_voltage is the 2.0 V end voltage of the standard and fast discharges. nominal_continuous_charging_current and nominal_continuous_discharging_current are the standard charge and discharge currents. mass and ac_internal_resistance are stated as maxima and carry the maximum as value and max_value; diameter and height carry the nominal value, with their tolerance limits as min_value and max_value. cycle_life is the 400 cycles with 10 A discharges. The energy density and the storage temperatures for the shipping state (-20 to 60 °C for 1 month, -20 to 45 °C for 3 months, -20 to 20 °C for 1 year) are not recorded as properties. size_code R18650 follows the model name and the dimensions.",
+    "The specification calls the cell a cylindrical rechargeable lithium ion battery and names no electrode material. The Description sheet of the dataset's workbook for this cell, headed Manufacturer's data, gives 'Chemical Abbreviation' NMC, 'Cathode' LiNiMnCoO2 and 'Anode' carbon, so positive_electrode_basis is NMC. negative_electrode_basis is not set, because 'carbon' does not say which carbon.",
+    "The same Description sheet gives the manufacturer as LG Chemical, the model as ICR18650-HB6, a capacity of 1500 mAh, a nominal voltage of 3,60 V and voltage limits of 4,20 V and 2,5 V. The specification gives a nominal voltage of 3.65 V and an end voltage of 2.0 V, and the record follows the specification."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Each value checked against pages 4 to 6 of LG Chem's specification BCY-PS-HB6-Rev5 (2016-06-14), read on the rendered pages and in their text; model, chemistry and cross-check values against the Description sheet of the dataset doi 10.21227/gg24-sj16 (read 2026-12-30)."
+  }
+}
