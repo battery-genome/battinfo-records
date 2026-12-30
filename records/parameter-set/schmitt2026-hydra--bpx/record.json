@@ -1995,12 +1995,24 @@
     "retrieved_at": 1793354678,
     "battinfo_version": "0.8.0",
     "source_url": "https://raw.githubusercontent.com/BattMoTeam/schmitt-2026-lnmo-graphite-hydra-publication/51092701d66b8dcaa88febaa132ff877f7ebc6db/parameters/IMP5-70-120-H0B_graphite-lnmo_schmitt-2026_validation.bpx.json",
-    "citation": "https://arxiv.org/abs/2601.10507",
+    "citation": "https://doi.org/10.1038/s41597-026-08762-3",
     "source_name": "Schmitt et al. 2026"
   },
   "notes": [
-    "Parameters from Schmitt et al. 2026, 'Comprehensive parameter and electrochemical dataset for a 1 Ah graphite/LNMO battery cell for physical modelling' (arXiv:2601.10507), released by the authors under CC-BY-4.0. The file is the BPX export in BattMoTeam/schmitt-2026-lnmo-graphite-hydra-publication at commit 5109270; that repository's GPL-3.0-or-later licence covers its code.",
+    "Parameters from Schmitt et al. 2026, 'Comprehensive parameter set and electrochemical data for a 1 Ah graphite/LNMO battery cell for physical modelling as a blueprint for data reporting in battery research', Scientific Data, https://doi.org/10.1038/s41597-026-08762-3 (preprint arXiv:2601.10507), released by the authors under CC-BY-4.0. The file is the BPX export in BattMoTeam/schmitt-2026-lnmo-graphite-hydra-publication at commit 5109270; that repository's GPL-3.0-or-later licence covers its code.",
     "Calibrated against the HYDRA0 measurements published at https://doi.org/10.5281/zenodo.18256663 (CC-BY-4.0). The file's Validation section holds five discharge-rate curves from that campaign."
   ],
-  "license": "cc-by-4.0"
+  "license": "cc-by-4.0",
+  "funding": {
+    "type": "Grant",
+    "identifier": "875527",
+    "id": "https://cordis.europa.eu/project/id/875527",
+    "name": "Hybrid power-energy electrodes for next generation lithium-ion batteries",
+    "acronym": "HYDRA",
+    "funder": {
+      "type": "Organization",
+      "name": "European Commission"
+    },
+    "program": "H2020"
+  }
 }
