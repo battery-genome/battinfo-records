@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/sk5n-chn9-pb3n-1r4c",
+    "short_id": "sk5nch",
+    "name": "Tianjin University",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "天津大学",
+      "TJU",
+      "Peiyang University"
+    ],
+    "url": "https://www.tju.edu.cn/",
+    "same_as": [
+      "https://ror.org/012tb2g32"
+    ],
+    "location": {
+      "address_country": "CN",
+      "address_region": "Tianjin",
+      "address_locality": "Tianjin"
+    },
+    "founding_date": "1895",
+    "description": "University in Tianjin, China, named as the institution of a published dataset on a laboratory-made solid-state lithium metal coin cell."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798588800,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/012tb2g32"
+  },
+  "notes": [
+    "Name, Chinese name, acronym, alias, website, location and founding year are taken from the ROR record https://ror.org/012tb2g32, read on 2026-12-30, which gives Tianjin University as display name, 天津大学 as Chinese label, TJU as acronym, Peiyang University as alias, https://www.tju.edu.cn/ as website, Tianjin, China, as location and 1895 as the year of establishment.",
+    "The dataset https://doi.org/10.17632/2d7frfktt4.1 (Mendeley Data, 2025, CC BY 4.0) names Tianjin University, with this ROR identifier, as its institution. The university's schools and laboratories have no records of their own; cells built at the university name the university as manufacturer."
+  ]
+}

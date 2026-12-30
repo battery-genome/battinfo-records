@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/j7e4-yhtm-q6v0-3e7g",
+    "short_id": "j7e4yh",
+    "identifier": "cell-spec:j7e4-yhtm-q6v0-3e7g",
+    "name": "Tianjin University LFP/lithium metal solid-state R2032 coin cell with LZP-PEO electrolyte (Hao 2025)",
+    "model": "LFP/lithium metal solid-state coin cell with LZP-PEO electrolyte (Hao 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Tianjin University",
+      "id": "https://w3id.org/battinfo/id/1001/organization/sk5n-chn9-pb3n-1r4c"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-metal",
+    "positive_electrode_basis": "LFP",
+    "negative_electrode_basis": "Li-metal",
+    "product_type": "research",
+    "size_code": "R2032",
+    "rechargeable": true
+  },
+  "properties": {
+    "diameter": {
+      "value": 20.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The battery has a diameter of 20mm and a thickness of 3.2mm."
+      }
+    },
+    "height": {
+      "value": 3.2,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The battery has a diameter of 20mm and a thickness of 3.2mm."
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "Y. Hao, Ultrasonic detection of degradation behaviors of solid state lithium batteries during cyclic charging-discharging, dataset, Mendeley Data, version 1 (2025), method text and the workbook Charging and Discharging data.xlsx",
+    "source_url": "https://doi.org/10.17632/2d7frfktt4.1",
+    "citation": "https://doi.org/10.17632/2d7frfktt4.1",
+    "retrieved_at": 1798588800,
+    "comment": "The dataset is under CC BY 4.0; raw.text and the notes quote its method text as the repository record serves it. The dataset names no article: its Mendeley record lists none and its DataCite record relates it only to its own concept DOI. OpenAlex and Crossref searches for its title, its creator and Tianjin University found none on 2026-12-30.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/2d7frfktt4.1 holds ultrasonic and electrochemical data of the charge and discharge cycles of a solid-state lithium battery: one workbook, Charging and Discharging data.xlsx, with 141 cycles of one cell recorded with a LAND battery test system, and six ultrasonic files taken at cycles 0, 33, 57, 75, 96 and 141. This record describes that cell.",
+    "The manufacturer is Tianjin University. The method text says 'A home made coin battery of model CR2032 is used.' The repository record names Tianjin University, with the ROR identifier https://ror.org/012tb2g32, as the dataset's institution, and DataCite lists the university as a contributor. The dataset does not say in so many words which laboratory built the cell. manufacturer links the university's organization record. The model is a description rather than a designation, and 'Hao 2025' in it refers to the dataset (Mendeley Data, 2025). The record describes the cell of that dataset only.",
+    "The method text describes a LiFePO4 cathode with a theoretical capacity of 170 mAh/g and about 1.7773 to 2.2673 mg of active material, a negative electrode of pure lithium chips with a theoretical capacity of 3860 mAh/g, and an LZP+PEO composite electrolyte 19 mm in diameter, 90 µm thick and of density 1.2 g/cm3. It also gives an electrode diameter of 15 mm, a thickness of 30 µm and a density of 2 g/cm3 without saying which electrode these describe, and it does not expand LZP. The text calls the cell an SSLMB, a solid-state lithium metal battery. positive_electrode_basis is LFP; chemistry Li-metal and negative_electrode_basis Li-metal follow the lithium metal negative electrode. product_type is research.",
+    "cell_format coin and size_code R2032 follow the coin battery 'of model CR2032' with a diameter of 20 mm and a thickness of 3.2 mm, the 2032 coin size. In the IEC designation CR2032 the letter C stands for a primary lithium manganese dioxide cell, which this rechargeable cell is not, so iec_code is not set and the size is written R2032 as for other laboratory coin cells in this repository. diameter and height are the 20 mm and 3.2 mm the method text gives; height is what it calls the thickness.",
+    "The method text gives the test settings: activation at a constant 60 °C for three cycles at 0.1C with a constant current of 0.034 mA, then charge and discharge at 0.5C with 0.17 mA, still at 60 °C, between 2.5 and 4.2 V. In the workbook the current is about 0.035 to 0.036 mA in the first cycles and 0.170 to 0.172 mA after them, in both directions, and the voltage reaches 4.2005 V; its first readings are 5.0791 V at zero current. The currents put 1C at 0.34 mA, which agrees with 170 mAh/g of the stated LiFePO4 mass (0.30 to 0.39 mAh), but the text states no capacity of the cell and none is set. The voltage window and the temperature are settings of the authors' test. Voltage limits, capacity, mass and internal resistance are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Maker, design, size and test settings checked against the method text, institution and DataCite record of the dataset doi 10.17632/2d7frfktt4.1; current and voltage ranges against its workbook (read 2026-12-30)."
+  }
+}

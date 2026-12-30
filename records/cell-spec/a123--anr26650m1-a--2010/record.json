@@ -1,0 +1,212 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/5awg-ktc1-ygd1-7wke",
+    "short_id": "5awgkt",
+    "identifier": [
+      "cell-spec:5awg-ktc1-ygd1-7wke",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "MD100001-02"
+      }
+    ],
+    "name": "A123 ANR26650M1-A",
+    "model": "ANR26650M1-A",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "A123",
+      "id": "https://w3id.org/battinfo/organization/8z6j-n7vw-e73w-smh7"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "size_code": "R26650",
+    "year": 2010,
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.3,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "charging_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 3.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 70.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 120.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 8.0,
+      "typical_value": 8.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "dc_internal_resistance": {
+      "value": 10.0,
+      "typical_value": 10.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "conditions": {
+        "current": {
+          "value": 10,
+          "unit": "A"
+        },
+        "duration": {
+          "value": 1,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "cycle_life": {
+      "value": 1000,
+      "min_value": 1000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "discharging_c_rate": {
+          "value": 10,
+          "unit": "C"
+        },
+        "depth_of_discharge": {
+          "value": 100,
+          "unit": "%"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "mass": {
+      "value": 70.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 25.85,
+      "min_value": 25.55,
+      "max_value": 26.15,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "height": {
+      "value": 65.15,
+      "min_value": 65.15,
+      "max_value": 65.65,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_min": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "operating_temperature_max": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -50,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "datasheet",
+    "source_name": "A123 Systems, High Power Lithium Ion ANR26650M1A, data sheet MD100001-02 (one page, 2009-2010), as posted on a123systems.com",
+    "source_file": "_ANR26650M1A.pdf",
+    "source_url": "https://web.archive.org/web/20100601144233/http://www.a123systems.com:80/cms/product/pdf/1/_ANR26650M1A.pdf",
+    "citation": "https://web.archive.org/web/20100601144233/http://www.a123systems.com:80/cms/product/pdf/1/_ANR26650M1A.pdf",
+    "retrieved_at": 1798588800,
+    "file_hash": "3fa70b4881b8f62d31958778721d5b4b7634cba6c8fc1a72a91bb6422c43ad20",
+    "comment": "Manufacturer's sheet from A123's own website, read from the Internet Archive's capture of 2010-06-01. raw.page is its page; no text of the sheet is quoted. The sheet carries a copyright notice and a no-warranty line and no confidentiality line. The model name also rests on A123's product page and on a meeting abstract of the study whose dataset names the cell type (notes).",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "Every value is taken from the specification table and the drawing on page 1 of A123's one-page data sheet MD100001-02 for its high power lithium ion cell ANR26650M1A, as archived from a123systems.com on 2010-06-01. The sheet prints its copyright as 2009 - 2010, so year is 2010; the PDF's title field names a data sheet of March 2010. MD100001-02 is printed at the foot of the page and is the identifier manufacturer_document_number. A footnote calls the specifications preliminary.",
+    "Model: the sheet writes the designation as ANR26650 followed by the A123 M1 logo and A. A123's product page for the ANR26650 cylindrical cell, archived on 2011-01-29 (https://web.archive.org/web/20110129041057/http://www.a123systems.com:80/products-cells-26650-cylindrical-cell.htm), names the product Nanophosphate ANR26650 M1-A, gives 3.3 V nominal voltage and 2.3 Ah nominal capacity and lists commercial truck and bus hybrid electric vehicles among its applications. The abstract of Ramirez-Meyers, Rawn and Whitacre, ECS Meeting Abstracts MA2020-02 (2020) 1052 (https://doi.org/10.1149/MA2020-0261052mtgabs), as OpenAlex holds it, says that most modules of a retired BAE Systems hybrid bus pack use ANR26650M1-A (M1-A) cells of 2.3 Ah nominal capacity and two modules M1-B cells of 2.5 Ah, a newer version of the same battery. The workbook of that study's dataset (https://doi.org/10.17632/c7jhyd9c5t.1, CC BY 4.0, StateOfHealthData_LiFePO4.xlsx, sheet MetaData) types 393 of its 422 cells M1-A with an initial capacity of 2,300 mAh, made in 2009, 2010 and 2012 (one date not given), and 29 cells M1-B with 2,500 mAh. The model is written ANR26650M1-A, as the abstract writes it and as the record of the successor, a123--anr26650m1-b--2012 (https://w3id.org/battinfo/spec/pge5-wer6-2q82-v9k0), writes ANR26650M1-B. manufacturer is A123, the name the sheet and those records use, and links the organization record of A123 Systems, which lists A123 as an alternate name.",
+    "Values: nominal_capacity and nominal_voltage are the sheet's 2.3 Ah and 3.3 V. charging_voltage and nominal_continuous_charging_current are its recommended standard charge, 3 A to 3.6 V CC-CV in 45 min. The recommended fast charge, 10 A to 3.6 V CC-CV in 15 min, is not stated as a limit and is not recorded as a maximum. maximum_continuous_discharging_current is 70 A and maximum_pulse_discharging_current 120 A for 10 s. ac_internal_resistance (1 kHz) and dc_internal_resistance (10 A, 1 s) are the sheet's typical values of 8 and 10 mΩ and carry them as value and typical_value. cycle_life is stated as over 1,000 cycles at 10C discharge and 100 % depth of discharge; the bound is carried as value and min_value. mass is the sheet's core cell weight of 70 g. diameter is 25.85 ± 0.30 mm without the sleeve (26.62 ± 0.50 mm with it) and height 65.15 mm with a tolerance of +0.50 and -0.00 mm, from the drawing. The operating temperature range is -30 to +60 °C and the storage temperature range -50 to +60 °C.",
+    "Not set: the sheet gives no minimum capacity, energy, charge temperature range or discharge cut-off voltage. Its recommended pulse charge and discharge cutoffs of 3.8 and 1.6 V are limits for pulses, and its discharge curves at 25 °C end at 2.0 V; neither is recorded as a cut-off. positive_electrode_basis LFP: the sheet calls the cell a Nanophosphate lithium ion cell, and the meeting abstract and the abstract of Ramirez-Meyers, Rawn and Whitacre, Journal of Energy Storage 59 (2023) 106472 (https://doi.org/10.1016/j.est.2022.106472, CC BY 4.0, full text not read) call the cells of the pack lithium iron phosphate 26650 cells. The negative electrode is not named and is not set. size_code R26650 follows from the model and the drawing."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-30",
+    "note": "Each value checked against the specification table and drawing on page 1 of A123's data sheet MD100001-02, read on the rendered page; the model against A123's ANR26650 product page (archived 2011-01-29) and the abstract of ECS Meet. Abstr. MA2020-02 (2020) 1052; cell types, capacities and manufacture years against the MetaData sheet of the dataset doi 10.17632/c7jhyd9c5t.1 (read 2026-12-30)."
+  }
+}

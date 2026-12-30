@@ -1,0 +1,28 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/wpa8-c8pp-fgeh-57vm",
+    "short_id": "wpa8c8",
+    "name": "Shenzhen Mushang Electronics",
+    "type": "Manufacturer",
+    "alternate_name": [
+      "Shenzhen Mushang Electronics Co., Ltd."
+    ],
+    "location": {
+      "address_country": "CN",
+      "address_region": "Guangdong",
+      "address_locality": "Shenzhen"
+    },
+    "description": "Company named as the manufacturer of a commercial sodium-ion 18650 cell in two published studies."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1797984000,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://doi.org/10.1016/j.fub.2025.100056"
+  },
+  "notes": [
+    "The name is the one that Rodríguez-Iturriaga et al., Future Batteries 6 (2025) 100056 (https://doi.org/10.1016/j.fub.2025.100056), section Experimental work, give for the manufacturer of the sodium-ion cells of that study. The README of the dataset https://doi.org/10.14459/2025mp1837893, recorded at the Technical University of Munich on cells of the same model, names the company 'Shenzen Mushang Electronics Co., Ltd.'; that form is listed as an alternate name with Shenzhen spelled in full.",
+    "No website, register entry or datasheet of the company was found on 2026-12-23. The location is read from the company name only. Legal name, founding date and URL are not set. The cell photographed in the article also carries the print changyi, which no source explains."
+  ]
+}

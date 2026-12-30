@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/jc02-xnpv-rzt7-rvgq",
+    "short_id": "jc02xn",
+    "identifier": "cell-spec:jc02-xnpv-rzt7-rvgq",
+    "name": "Shenzhen Mushang Electronics CY18650-12P",
+    "model": "CY18650-12P",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Shenzhen Mushang Electronics",
+      "id": "https://w3id.org/battinfo/id/1001/organization/wpa8-c8pp-fgeh-57vm"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Na-ion",
+    "positive_electrode_basis": "NMF",
+    "negative_electrode_basis": "hard-carbon",
+    "size_code": "R18650",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.25,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal capacity Qnom [Ah]: 1.25",
+        "page": 3
+      }
+    },
+    "minimum_capacity": {
+      "value": 1.2,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "The experimental campaign was conducted on cylindrical-format SIB cells manufactured by Shenzhen Mushang Electronics (NA18650-1250) with a nominal voltage of 3.0 V and a rated capacity of 1250 mAh (minimum 1200 mAh) at their nominal C/2 discharge rate within the upper voltage (Vcharge) and lower voltage (Vdischarge) limits of 3.8 V and 1.5 V, respectively.",
+        "page": 2
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Nominal voltage Vnom [V]: 3.0",
+        "page": 3
+      }
+    },
+    "charging_voltage": {
+      "value": 3.8,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Upper cutoff voltage Vcharge [V]: 3.8",
+        "page": 3
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 1.5,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Lower cutoff voltage Vdischarge [V]: 1.5",
+        "page": 3
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 0.625,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Standard charge current Icharge [A]: 0.625",
+        "page": 3
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 6.25,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 20,
+          "max_value": 45,
+          "unit": "°C",
+          "value_text": "20 to 45 °C"
+        }
+      },
+      "raw": {
+        "text": "This SIB allows continuous discharge currents up to 8C (10 A) in the temperature range of 10 °C to 50 °C, as well as continuous charge currents up to 5C (6.25 A) in the range of 20 °C to 45 °C (see Table 1).",
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 10.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "min_value": 10,
+          "max_value": 50,
+          "unit": "°C",
+          "value_text": "10 to 50 °C"
+        }
+      },
+      "raw": {
+        "text": "This SIB allows continuous discharge currents up to 8C (10 A) in the temperature range of 10 °C to 50 °C, as well as continuous charge currents up to 5C (6.25 A) in the range of 20 °C to 45 °C (see Table 1).",
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 37.0,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "Weight Mnom,cell [g]: 37",
+        "page": 3
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "P. Rodríguez-Iturriaga, S. Thatipamula, S. Onori, Comparative Electrical Characterization of Commercial Sodium-Ion and Lithium-Ion Cells Using Enhanced Ragone Plot Analysis, Future Batteries 6 (2025) 100056, section Experimental work and Table 1 with its photograph; M. Rehm et al., dataset doi 10.14459/2025mp1837893, README.txt and the headers of its Basytec result files",
+    "source_url": "https://doi.org/10.1016/j.fub.2025.100056",
+    "citation": "https://doi.org/10.1016/j.fub.2025.100056",
+    "retrieved_at": 1797984000,
+    "comment": "The article is under CC BY 4.0; raw.text quotes it, rows of Table 1 in the form 'parameter: value', and raw.page is its printed page number. The copy read is the publisher's PDF on the website of the corresponding author's group (https://pangea.stanford.edu/ERE/pdf/OnoriPDF/Journals/107.pdf). The dataset https://doi.org/10.14459/2025mp1837893 is under CC BY 4.0; only the cell names in its files are quoted.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The model CY18650-12P is the designation printed on the cell in the photograph beside Table 1 of the article (page 3, 'Sample cell'). The line above the barcode reads 'CY18650-12P TC-05', and 'changyi' and 'A22K37 001155' are printed below it. Neither source explains 'TC-05' or 'changyi', and they are not part of the model. The article's text names the cell 'NA18650-1250'. A second dataset on cells of the same maker, recorded at the Technical University of Munich (https://doi.org/10.14459/2025mp1837893), names the battery 'CY_18650-12P-Na' in the headers of its Basytec result files and in the names of the end-of-life check-up files of three of its cells, and 'CY18650-1250mAh' in its README.",
+    "The record treats these names as one model. The article, its Table 1 and the result-file headers of the second dataset agree on the maker, a nominal capacity of 1.25 Ah, a nominal voltage of 3.0 V, a mass of 37 g, voltage limits of 3.8 and 1.5 V and maximum charge and discharge currents of 6.25 and 10 A, and both describe sodium-ion 18650 cells with a nickel-manganese-iron oxide positive and a hard carbon negative electrode. The article's data are published as https://doi.org/10.17632/j44rvwcpff.1. The photograph is captioned Sample cell; the article tested a batch of ten, and the record assumes that the cells of both datasets carry the same designation.",
+    "The article says that the cells were manufactured by Shenzhen Mushang Electronics. The second dataset's README names 'Shenzen Mushang Electronics Co., Ltd.' and its result-file headers 'MShenzhen Mushang Electronics'. No website or datasheet of the maker was found. manufacturer links the organization record of Shenzhen Mushang Electronics. The article that the second dataset accompanies (https://doi.org/10.1039/D5EB00221D) was not available to read; the publisher's copy answered with a bot check again on 2026-12-30. The article says that the same cell was characterised by Laufen et al., Cell Rep. Phys. Sci. 5 (2024) 101945 (https://doi.org/10.1016/j.xcrp.2024.101945), which was not available to read either.",
+    "All values are taken from the article; raw.text quotes it. nominal_capacity is the rated capacity of 1250 mAh at the nominal C/2 discharge rate between 3.8 and 1.5 V, and minimum_capacity the stated minimum of 1200 mAh. nominal_continuous_charging_current is the standard CC-CV charge at C/2 (0.625 A), whose constant-voltage stage at 3.8 V ends at C/50. maximum_continuous_discharging_current (8C, 10 A) holds from 10 to 50 °C and maximum_continuous_charging_current (5C, 6.25 A) from 20 to 45 °C; these ranges are conditions.",
+    "The article's abstract and Table 1 give the chemistry as NMF/HC (nickel-manganese-iron / hard carbon), and the README of the second dataset gives an NMF cathode and a hard-carbon anode. cell_format and size_code follow from the article's 'cylindrical-format' and from 18650. Dimensions, operating and storage temperature limits, cycle life and internal resistance are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-23",
+    "note": "Each value checked against section Experimental work and Table 1 of Future Batteries 6 (2025) 100056. The model is read from the photograph beside Table 1 and from the result-file headers of the dataset doi 10.14459/2025mp1837893, whose README, file names and result-file headers were read again on 2026-12-30."
+  }
+}
