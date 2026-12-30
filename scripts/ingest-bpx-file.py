@@ -80,6 +80,7 @@ SOURCES: dict[str, dict] = {
             "repository's GPL-3.0-or-later licence covers its code."
         ),
         "citation": "https://doi.org/10.1038/s41597-026-08762-3",
+        "citation_doi": "10.1038/s41597-026-08762-3",
         "funding": {
             "type": "Grant",
             "identifier": "875527",

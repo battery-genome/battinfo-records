@@ -1993,6 +1993,7 @@
   "provenance": {
     "source_type": "literature",
     "retrieved_at": 1793354678,
+    "citation_doi": "10.1038/s41597-026-08762-3",
     "battinfo_version": "0.8.0",
     "source_url": "https://raw.githubusercontent.com/BattMoTeam/schmitt-2026-lnmo-graphite-hydra-publication/51092701d66b8dcaa88febaa132ff877f7ebc6db/parameters/IMP5-70-120-H0B_graphite-lnmo_schmitt-2026_validation.bpx.json",
     "citation": "https://doi.org/10.1038/s41597-026-08762-3",
