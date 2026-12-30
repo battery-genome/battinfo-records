@@ -72,13 +72,23 @@ SOURCES: dict[str, dict] = {
         ),
         "license": "cc-by-4.0",
         "attribution": (
-            "Parameters from Schmitt et al. 2026, 'Comprehensive parameter and electrochemical dataset "
-            "for a 1 Ah graphite/LNMO battery cell for physical modelling' (arXiv:2601.10507), "
-            "released by the authors under CC-BY-4.0. The file is the BPX export in "
+            "Parameters from Schmitt et al. 2026, 'Comprehensive parameter set and electrochemical data "
+            "for a 1 Ah graphite/LNMO battery cell for physical modelling as a blueprint for data reporting "
+            "in battery research', Scientific Data, https://doi.org/10.1038/s41597-026-08762-3 "
+            "(preprint arXiv:2601.10507), released by the authors under CC-BY-4.0. The file is the BPX export in "
             "BattMoTeam/schmitt-2026-lnmo-graphite-hydra-publication at commit 5109270; that "
             "repository's GPL-3.0-or-later licence covers its code."
         ),
-        "citation": "https://arxiv.org/abs/2601.10507",
+        "citation": "https://doi.org/10.1038/s41597-026-08762-3",
+        "funding": {
+            "type": "Grant",
+            "identifier": "875527",
+            "id": "https://cordis.europa.eu/project/id/875527",
+            "name": "Hybrid power-energy electrodes for next generation lithium-ion batteries",
+            "acronym": "HYDRA",
+            "funder": {"type": "Organization", "name": "European Commission"},
+            "program": "H2020",
+        },
         "label": ("LNMO", "pouch", ""),
         "credit": "Schmitt et al. 2026",
         "notes": [
@@ -551,6 +561,8 @@ def main() -> int:
     )
     record["license"] = source["license"]
     record["provenance"]["source_name"] = source["credit"]
+    if source.get("funding"):
+        record["funding"] = source["funding"]
     if source.get("ocp_claims"):
         link_ocp_claims(record["parameter_set"], source["ocp_claims"])
     out[record_path] = record

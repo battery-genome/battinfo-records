@@ -22,10 +22,10 @@
     "source_type": "literature",
     "retrieved_at": 1791733882,
     "battinfo_version": "0.7.0",
-    "citation": "https://arxiv.org/abs/2601.10507"
+    "citation": "https://doi.org/10.1038/s41597-026-08762-3"
   },
   "specification_comment": [
-    "Prototype pouch cell developed within the Horizon Europe project HYDRA (https://doi.org/10.5281/zenodo.18256663)."
+    "Prototype pouch cell developed within the Horizon 2020 project HYDRA (grant agreement 875527; https://doi.org/10.5281/zenodo.18256663)."
   ],
   "license": "cc-by-4.0"
 }
