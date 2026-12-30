@@ -41,8 +41,8 @@ the repo root with that checkout's environment:
         --artifacts-base-url https://<public artifacts base> \\
         --sim-python C:/t/bpxsim/Scripts/python.exe --out-dir ../bpx-artifacts
 
-Licences are set here, as conditions of the source. Funding and contributor
-are stamped at publish, as for every corpus publication.
+Licences are set here, as conditions of the source, and so is the grant where
+the source names one. The contributor and the default grant are stamped at publish.
 """
 from __future__ import annotations
 
