@@ -15,7 +15,7 @@
     "chemistry": "Li-ion",
     "product_type": "research",
     "rechargeable": true,
-    "cell_configuration": "half_cell",
+    "cell_configuration": "three_electrode_cell",
     "reference_electrode": {
       "material": {
         "name": "Lithium metal"
@@ -39,7 +39,7 @@
     "material": {
       "name": "Lithium metal"
     },
-    "comment": "Lithium metal counter electrode; inferred from the dataset's description of these cells as half cells and from the potential windows of their measurements, not named in the dataset."
+    "comment": "Lithium metal counter electrode; inferred from the dataset's description of these cells as half cells, not named in the dataset."
   },
   "properties": {},
   "provenance": {
@@ -54,7 +54,7 @@
   "notes": [
     "The dataset https://doi.org/10.5281/zenodo.18772167 (Zenodo, 2026) holds the laboratory characterization of the commercial 21700 cell N21700-BAK-CG50 of BAK Battery and of its electrodes after the cell's tear-down. Its electrode-level section gives GITT and quasi-OCV measurements and rate tests of the harvested negative (graphite-silicon oxide) and positive (NCA) electrodes, measured in a three-electrode arrangement with a lithium reference electrode, and its keywords include Half Cell. The files of the positive electrode are named cathode-01: a GITT lithiation, quasi-OCV curves in both directions and OCV curves extracted from the GITT steps. The cell's general metadata in the description give its chemistry as NCA against graphite and silicon oxide. This record describes the cathode half cell of that dataset; the anode half cell has a record of its own.",
     "The manufacturer is the German Aerospace Center (DLR). All seven creators of the dataset give the Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR) as affiliation in its Zenodo record, its contact is at DLR, its electrochemical data files carry DLR in their names, and the description presents the electrode-level data as part of the creators' laboratory characterization of the commercial cell and of its electrodes after the cell's tear-down. The cathode half cell was therefore built in the creators' laboratory from a harvested electrode, although the dataset does not say so in as many words. manufacturer links the organization record of the German Aerospace Center. The model is a description rather than a designation, and 'Mugisa 2026' in it refers to the dataset (Zenodo, 2026). The record describes the cells of that dataset only. The commercial cell is described by the record https://w3id.org/battinfo/spec/yxk7-669c-bevp-mj3e and not by this one.",
-    "cell_configuration is half_cell, as the dataset calls these cells (keyword Half Cell, test plans for the cathode half cell, a BaSyTec CTS Lab cycler for the half cells). reference_electrode is lithium metal, from the description's three-electrode arrangement with a lithium reference electrode. The counter electrode is not named; it is recorded as lithium metal, the counter electrode of a half cell, and the potential windows of 3.5 to 4.3 V (quasi-OCV) and 3.5 to 4.2 V (OCV from GITT) are those of the NCA electrode against lithium. The working electrode is the harvested NCA electrode; its active material carries the controlled name NCA.",
+    "cell_configuration is three_electrode_cell. The description says that the electrode-level measurements were performed in a three-electrode arrangement with a lithium reference electrode, so the reference is a third electrode, and reference_electrode is lithium metal. The dataset also calls these cells half cells (keyword Half Cell, test plans for the cathode half cell, a BaSyTec CTS Lab cycler for the half cells), and the name and the model keep that word. The counter electrode is not named; it is recorded as lithium metal, the counter electrode of a half cell, as an inference. The potential windows of 3.5 to 4.3 V (quasi-OCV) and 3.5 to 4.2 V (OCV from GITT) are potentials of the NCA electrode against lithium. The working electrode is the harvested NCA electrode; its active material carries the controlled name NCA.",
     "cell_format is unknown. The dataset names neither the cell housing nor the electrode size, separator, electrolyte or loading. The article https://doi.org/10.1149/1945-7111/ace1a7, by two of the dataset's creators and two other authors of the same DLR institute, built half cells and three-electrode cells in EL-CELL ECC-PAT-Core cells from 18 mm electrodes harvested from two other commercial 21700 cells, but it does not describe these half cells. product_type is research. A half cell has no positive and negative electrode in the sense of a full cell, so positive_electrode_basis and negative_electrode_basis are not set; chemistry Li-ion names the lithium-ion electrode the half cell tests.",
     "No property is set. The description gives the settings of the tests: GITT with 0.1C pulses of 10 minutes and relaxation to a voltage criterion, quasi-OCV at 0.04C between 3.5 and 4.3 V and OCV from GITT at 0.1C between 3.5 and 4.2 V, the two OCV measurements at 25 °C. It notes that rate tests of the cathode were still to be uploaded. These are settings of the authors' tests, not cell specifications, and the dataset states no capacity, area or loading of the half cell."
   ],
