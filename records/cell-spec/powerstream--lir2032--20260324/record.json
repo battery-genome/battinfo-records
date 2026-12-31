@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/8a4s-fr24-eh8k-hxte",
     "short_id": "8a4sfr",
@@ -13,43 +13,184 @@
     },
     "cell_format": "coin",
     "chemistry": "Li-ion",
+    "positive_electrode_basis": "LCO",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R2032",
     "rechargeable": true
   },
   "properties": {
+    "nominal_capacity": {
+      "value": 35,
+      "typical_value": 40,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
     "nominal_voltage": {
       "value": 3.7,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "charging_voltage": {
       "value": 4.2,
-      "unit": "V"
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
-    "internal_resistance": {
+    "discharging_cutoff_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 17,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 35,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 70,
+      "unit": "mA",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "ac_internal_resistance": {
       "value": 600.0,
-      "unit": "mohm"
+      "max_value": 600.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "cycle_life": {
-      "value": 500.0,
-      "unit": "count"
+      "value": 500,
+      "min_value": 500,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     },
     "mass": {
-      "value": 0.0025,
-      "unit": "kg"
+      "value": 2.5,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "diameter": {
+      "value": 20.0,
+      "min_value": 19.95,
+      "max_value": 20.05,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "height": {
+      "value": 3.2,
+      "min_value": 3.0,
+      "max_value": 3.4,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 3
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 45,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -20,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
+    "source_name": "PowerStream, PowerStream Li-ion Coin Cell Lir2032 Data Sheet (three pages, undated)",
     "source_file": "POWERSTREAM__Lir2032.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "1af7cf79225ea4452a552951340d5744453253b9147e6f2c48fc1ef077146263"
+    "source_url": "https://www.powerstream.com/p/Lir2032.pdf",
+    "citation": "https://www.powerstream.com/p/Lir2032.pdf",
+    "retrieved_at": 1798731476,
+    "file_hash": "1af7cf79225ea4452a552951340d5744453253b9147e6f2c48fc1ef077146263",
+    "comment": "Data sheet from PowerStream's own website, with the sha256 in file_hash; the same file as earlier versions of this record. raw.page is the PDF page. PowerStream's coin cell table is at https://www.powerstream.com/licoin.htm, read on 2026-12-31."
   },
   "notes": [
-    "Created from local datasheet intake."
+    "Values are from PowerStream's Lir2032 data sheet. The capacity is 35 mAh nominal and 40 mAh typical; PowerStream's coin cell table gives 35 mAh.",
+    "ac_internal_resistance is an upper bound at 1 kHz (below 600 mΩ) and cycle_life a lower bound (more than 500 cycles of 0.2C charge and 0.2C discharge to 3.00 V, after which more than 70% of the discharge capacity is left); each carries the bound as value. mass is the approximate bare cell mass; PowerStream's table gives 3.0 g, and 3.6 V as nominal voltage against the sheet's 3.7 V.",
+    "PowerStream calls the cell lithium-ion and names no electrode material. positive_electrode_basis (LCO) and negative_electrode_basis (graphite) are from the README of the dataset https://digitalcommons.lib.uconn.edu/reil_datasets/4, which names these cells LCO/graphite with 35 mAh nominal capacity.",
+    "Versions of this record published before this one gave no capacity, cut-off voltage, currents, dimensions or temperatures."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-31",
+    "note": "Values checked against PowerStream's Lir2032 data sheet and coin cell table; electrode materials from the cited dataset README."
   }
 }

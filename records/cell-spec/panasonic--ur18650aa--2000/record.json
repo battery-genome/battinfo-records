@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/dxtn-5vjp-jj5n-w040",
     "short_id": "dxtn5v",
@@ -12,14 +12,54 @@
       "id": "https://w3id.org/battinfo/organization/en1a-v2t1-0qt5-n6w8"
     },
     "cell_format": "cylindrical",
-    "chemistry": "unknown",
+    "chemistry": "Li-ion",
     "size_code": "R18650",
-    "year": 2000
+    "year": 2016
   },
   "properties": {
     "nominal_capacity": {
+      "value": 2.25,
+      "typical_value": 2.25,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "minimum_capacity": {
       "value": 2.15,
-      "unit": "Ah"
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 25,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
+    },
+    "rated_capacity": {
+      "value": 2.1,
+      "min_value": 2.1,
+      "unit": "Ah",
+      "value_basis": "Rated",
+      "conditions": {
+        "temperature": {
+          "value": 20,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 1
+      }
     },
     "nominal_voltage": {
       "value": 3.6,
@@ -33,30 +73,36 @@
       "value": 3.0,
       "unit": "h"
     },
-    "cycle_life": {
-      "value": 300.0,
-      "unit": "count"
-    },
     "mass": {
-      "value": 0.043,
-      "unit": "kg"
+      "value": 43.1,
+      "max_value": 43.1,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 1
+      }
     }
   },
   "provenance": {
     "source_type": "datasheet",
+    "source_name": "Panasonic, Lithium Ion UR18650AA, one-page data sheet dated June 2016",
     "source_file": "PANASONIC__UR18650AA.pdf",
     "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "d0b1ee64543561ccaf10d7981931a2656a321fcbb335ea61ecb7ae9cfa5d10aa"
+    "citation": "https://energy.panasonic.com/ap/business/products/lithium-ion/cylindrical-standard/models/UR18650AA",
+    "retrieved_at": 1798731289,
+    "file_hash": "5ed284b30a15c97ed0f62efcabf903d0f48bdfd27e34356006100672ec84d14b",
+    "comment": "Data sheet read from a distributor's copy with the sha256 in file_hash; raw.page is its page. Capacity (minimum and typical), nominal voltage and maximum mass agree with Panasonic Energy's product page in citation, read on 2026-12-31."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup.",
-    "QA correction: charging_voltage 0.03 V was physically implausible (datasheet-extraction error); set to 4.2 V (Li-ion 18650 standard charge voltage)."
+    "Capacity is given as the maker gives it: at least 2150 mAh and typically 2250 mAh at 25 °C. nominal_capacity is the typical value and minimum_capacity the minimum. rated_capacity is the data sheet's separate rated minimum of 2100 mAh at 20 °C.",
+    "mass is a maximum (43.1 g) and carries it as both value and max_value. charging_voltage and charging_time are the data sheet's standard CC-CV charge (1505 mA, 4.20 V, 3 h).",
+    "year is the data sheet's date, June 2016. The data sheet states no cycle life, only a capacity curve to 500 cycles at 1C discharge, so cycle_life is not set.",
+    "Versions of this record published before this one gave the minimum of 2.15 Ah as nominal_capacity and a mass of 0.043 kg. They also gave cycle_life 300 and year 2000, removed for want of a source."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-31",
+    "note": "Capacities, nominal voltage, charge values and mass checked against Panasonic's UR18650AA data sheet (June 2016) and product page."
   }
 }
