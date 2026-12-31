@@ -1,9 +1,15 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "cell_spec": {
     "id": "https://w3id.org/battinfo/spec/vd6r-wc7h-adat-h4y7",
     "short_id": "vd6rwc",
-    "identifier": "cell-spec:vd6r-wc7h-adat-h4y7",
+    "identifier": [
+      "cell-spec:vd6r-wc7h-adat-h4y7",
+      {
+        "property_id": "manufacturer_document_number",
+        "value": "SF000007"
+      }
+    ],
     "name": "LITHIUMWERKS APR18650M1B",
     "model": "APR18650M1B",
     "manufacturer": {
@@ -12,24 +18,265 @@
       "id": "https://w3id.org/battinfo/organization/s687-avf9-wxcf-d69s"
     },
     "cell_format": "cylindrical",
-    "chemistry": "unknown",
-    "size_code": "R18650"
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "LFP",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R18650",
+    "year": 2022,
+    "datasheet_revision": "2",
+    "rechargeable": true
   },
-  "properties": {},
+  "properties": {
+    "nominal_capacity": {
+      "value": 1.2,
+      "typical_value": 1.2,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_capacity": {
+      "value": 1.15,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_voltage": {
+      "value": 3.3,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_energy": {
+      "value": 3.96,
+      "unit": "Wh",
+      "value_basis": "Nominal",
+      "conditions": {
+        "temperature": {
+          "value": 23,
+          "unit": "°C"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "charging_voltage": {
+      "value": 3.6,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "nominal_continuous_charging_current": {
+      "value": 1.5,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_continuous_charging_current": {
+      "value": 4.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_pulse_charging_current": {
+      "value": 10.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_continuous_discharging_current": {
+      "value": 30.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_pulse_discharging_current": {
+      "value": 50.0,
+      "unit": "A",
+      "value_basis": "Nominal",
+      "conditions": {
+        "duration": {
+          "value": 10,
+          "unit": "s"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "ac_internal_resistance": {
+      "value": 16.0,
+      "max_value": 16.0,
+      "unit": "mΩ",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "cycle_life": {
+      "value": 4000,
+      "min_value": 4000,
+      "unit": "count",
+      "value_basis": "Nominal",
+      "conditions": {
+        "charging_c_rate": {
+          "value": 1,
+          "unit": "C"
+        },
+        "discharging_c_rate": {
+          "value": 1,
+          "unit": "C"
+        },
+        "depth_of_discharge": {
+          "value": 100,
+          "unit": "%"
+        }
+      },
+      "raw": {
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 41.5,
+      "min_value": 40.5,
+      "max_value": 42.5,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "diameter": {
+      "value": 18.5,
+      "min_value": 18.4,
+      "max_value": 18.6,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "height": {
+      "value": 64.95,
+      "min_value": 64.75,
+      "max_value": 65.15,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_charging_temperature": {
+      "value": 0,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_charging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_discharging_temperature": {
+      "value": -30,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_discharging_temperature": {
+      "value": 60,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "minimum_storage_temperature": {
+      "value": -40,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "maximum_storage_temperature": {
+      "value": 70,
+      "unit": "°C",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    }
+  },
   "provenance": {
     "source_type": "datasheet",
-    "source_file": "LITHIUMWERKS__APR18650M1B.pdf",
-    "source_url": null,
-    "retrieved_at": 1774381923,
-    "file_hash": "d8a55cc02c1ad1b5395dbc0466412f900f299c7975f546721254654adb7d0ee8"
+    "source_name": "Lithium Werks Inc., 18650 Lithium Ion Power Cell, Nanophosphate Technology, data sheet with the specifications of the APR18650M1B, document SF000007 rev 2, June 2022",
+    "source_file": "18650-Power-Cell-060622.pdf",
+    "source_url": "https://lithiumwerks.com/wp-content/uploads/2022/06/18650-Power-Cell-060622.pdf",
+    "citation": "https://lithiumwerks.com/wp-content/uploads/2022/06/18650-Power-Cell-060622.pdf",
+    "retrieved_at": 1798731767,
+    "file_hash": "22657efaae533a9f588e71b7569ec83c3b465cd2ae4355984c8a7e64d8327858",
+    "comment": "Manufacturer's data sheet from Lithium Werks' own website, with the sha256 in file_hash. It carries a copyright line and no confidentiality line, and is cited by page, not quoted; raw.page is its page number (of 2)."
   },
   "notes": [
-    "Created from local datasheet intake.",
-    "Normalized cylindrical format and size_code from embedded model code during datasheet cleanup."
+    "Every value in properties is from page 2 of the data sheet (part number 300949-001). Capacity is 1.2 Ah typical (nominal_capacity) and 1.15 Ah minimum at 23 °C.",
+    "ac_internal_resistance is an upper bound at 1 kHz (below 16 mΩ) and cycle_life a lower bound (more than 4,000 cycles at 1C/1C, 100% depth of discharge); each carries the bound as value. Mass, diameter and length (as height) carry their tolerance limits.",
+    "The currents are the sheet's ampere values. The C-rates it prints beside them do not match its 1.2 Ah capacity and are not used.",
+    "The sheet names lithium iron phosphate for the positive electrode and no negative electrode material. negative_electrode_basis (graphite) is from the description of the dataset https://digitalcommons.lib.uconn.edu/reil_datasets/5, which names these cells LFP/graphite."
   ],
   "editorial": {
-    "review_status": "auto-promoted",
+    "review_status": "reviewed",
     "promoted_at": "2026-04-27",
-    "note": "Auto-promoted from staging. Passed strict BattINFO validation. Not individually reviewed against primary source."
+    "reviewed_at": "2026-12-31",
+    "note": "Each value checked against page 2 of Lithium Werks' data sheet SF000007 rev 2 (June 2022); negative electrode material from the cited dataset description."
   }
 }
