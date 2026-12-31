@@ -14,7 +14,7 @@
     "cell_format": "cylindrical",
     "chemistry": "Li-ion",
     "size_code": "R18650",
-    "year": 2000
+    "year": 2016
   },
   "properties": {
     "nominal_capacity": {
@@ -73,10 +73,6 @@
       "value": 3.0,
       "unit": "h"
     },
-    "cycle_life": {
-      "value": 300.0,
-      "unit": "count"
-    },
     "mass": {
       "value": 43.1,
       "max_value": 43.1,
@@ -100,13 +96,13 @@
   "notes": [
     "Capacity is given as the maker gives it: at least 2150 mAh and typically 2250 mAh at 25 °C. nominal_capacity is the typical value and minimum_capacity the minimum. rated_capacity is the data sheet's separate rated minimum of 2100 mAh at 20 °C.",
     "mass is a maximum (43.1 g) and carries it as both value and max_value. charging_voltage and charging_time are the data sheet's standard CC-CV charge (1505 mA, 4.20 V, 3 h).",
-    "cycle_life (300) and year (2000) are kept from earlier versions. The data sheet states no cycle number (it shows a capacity curve to 500 cycles at 1C discharge) and no year of introduction.",
-    "Versions of this record published before this one gave the minimum of 2.15 Ah as nominal_capacity and a mass of 0.043 kg."
+    "year is the data sheet's date, June 2016. The data sheet states no cycle life, only a capacity curve to 500 cycles at 1C discharge, so cycle_life is not set.",
+    "Versions of this record published before this one gave the minimum of 2.15 Ah as nominal_capacity and a mass of 0.043 kg. They also gave cycle_life 300 and year 2000, removed for want of a source."
   ],
   "editorial": {
     "review_status": "reviewed",
     "promoted_at": "2026-04-27",
     "reviewed_at": "2026-12-31",
-    "note": "Capacities, nominal voltage, charge values and mass checked against Panasonic's UR18650AA data sheet (June 2016) and product page; cycle_life and year are not confirmed by either."
+    "note": "Capacities, nominal voltage, charge values and mass checked against Panasonic's UR18650AA data sheet (June 2016) and product page."
   }
 }

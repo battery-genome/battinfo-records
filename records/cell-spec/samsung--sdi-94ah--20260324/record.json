@@ -157,7 +157,7 @@
     "rated_capacity is the stated minimum at 1/3C discharge and 25 °C. mass is a maximum for the bare cell. Both carry the bound as value.",
     "cycle_life is the figure to 80% of capacity at 0.5C charge and 1C discharge at room temperature; the same page gives 5,200 cycles to 70%. The maximum continuous currents are stated at 25 °C. The page also gives peak currents of 409 A discharge and 270 A charge without a duration.",
     "length (173 mm), width (125 mm, which the maker calls the height) and thickness (45 mm) are without the terminals.",
-    "The presentation names no electrode materials. positive_electrode_basis (NMC) and negative_electrode_basis (graphite) follow Table 1 of the data paper by Hassini et al. in the dataset https://doi.org/10.25578/DQBXO5, which takes them from secondary literature. That table gives a mass of 2.06 kg.",
+    "The presentation names no electrode materials. positive_electrode_basis (NMC) and negative_electrode_basis (graphite) follow Table 1 of the data paper by Hassini et al. in the dataset https://doi.org/10.25578/DQBXO5, which takes them from secondary literature. That table gives NMC 1:1:1 (the record keeps the family, NMC, only) and a mass of 2.06 kg.",
     "Versions of this record published before this one were converted from a secondary cell database. They gave the maker as Samsung and the model as SDI 94Ah, 5,200 cycles without the end criterion, continuous currents of 31.33 A and no negative electrode material."
   ],
   "editorial": {

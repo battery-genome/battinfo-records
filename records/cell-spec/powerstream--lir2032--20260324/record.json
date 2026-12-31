@@ -183,7 +183,7 @@
   },
   "notes": [
     "Values are from PowerStream's Lir2032 data sheet. The capacity is 35 mAh nominal and 40 mAh typical; PowerStream's coin cell table gives 35 mAh.",
-    "ac_internal_resistance is an upper bound at 1 kHz (below 600 mΩ) and cycle_life a lower bound (more than 500 cycles at 0.2C discharge); each carries the bound as value. mass is the approximate bare cell mass; PowerStream's table gives 3.0 g, and 3.6 V as nominal voltage against the sheet's 3.7 V.",
+    "ac_internal_resistance is an upper bound at 1 kHz (below 600 mΩ) and cycle_life a lower bound (more than 500 cycles of 0.2C charge and 0.2C discharge to 3.00 V, after which more than 70% of the discharge capacity is left); each carries the bound as value. mass is the approximate bare cell mass; PowerStream's table gives 3.0 g, and 3.6 V as nominal voltage against the sheet's 3.7 V.",
     "PowerStream calls the cell lithium-ion and names no electrode material. positive_electrode_basis (LCO) and negative_electrode_basis (graphite) are from the README of the dataset https://digitalcommons.lib.uconn.edu/reil_datasets/4, which names these cells LCO/graphite with 35 mAh nominal capacity.",
     "Versions of this record published before this one gave no capacity, cut-off voltage, currents, dimensions or temperatures."
   ],

@@ -270,13 +270,14 @@
   "notes": [
     "Every value in properties is from page 2 of the data sheet (part number 300949-001). Capacity is 1.2 Ah typical (nominal_capacity) and 1.15 Ah minimum at 23 °C.",
     "ac_internal_resistance is an upper bound at 1 kHz (below 16 mΩ) and cycle_life a lower bound (more than 4,000 cycles at 1C/1C, 100% depth of discharge); each carries the bound as value. Mass, diameter and length (as height) carry their tolerance limits.",
-    "The currents are the sheet's ampere values. The C-rates it prints beside them do not match its 1.2 Ah capacity and are not used.",
-    "The sheet names lithium iron phosphate for the positive electrode and no negative electrode material. negative_electrode_basis (graphite) is from the description of the dataset https://digitalcommons.lib.uconn.edu/reil_datasets/5, which names these cells LFP/graphite."
+    "The currents are the sheet's ampere values. The C-rates printed beside the discharge currents (25C, 42C) follow from the 1.2 Ah capacity; those beside the charge currents (1C for 1.5 A, 3C for 4 A, 8C for 10 A) do not.",
+    "The sheet names lithium iron phosphate for the positive electrode and no negative electrode material. negative_electrode_basis (graphite) is from the README of the dataset https://digitalcommons.lib.uconn.edu/reil_datasets/5, which names these cells LFP/graphite.",
+    "Earlier Lithium Werks sheets for the same model, under part number 300749-006, give other values: August 2018 gives 1.1 Ah, 3.63 Wh and 39 g, and January 2019 gives 1.1 Ah minimum (1.2 Ah typical), 3.63 Wh and 39.5 g."
   ],
   "editorial": {
     "review_status": "reviewed",
     "promoted_at": "2026-04-27",
     "reviewed_at": "2026-12-31",
-    "note": "Each value checked against page 2 of Lithium Werks' data sheet SF000007 rev 2 (June 2022); negative electrode material from the cited dataset description."
+    "note": "Each value checked against page 2 of Lithium Werks' data sheet SF000007 rev 2 (June 2022); negative electrode material from the cited dataset README."
   }
 }
