@@ -1,0 +1,101 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/xa2b-t5cn-zp0v-z3hs",
+    "short_id": "xa2bt5",
+    "identifier": "cell-spec:xa2b-t5cn-zp0v-z3hs",
+    "name": "University of Michigan Battery Lab NMC111/graphite pouch cell, 5 Ah (Mohtat 2020)",
+    "model": "NMC111/graphite pouch cell (Mohtat 2020)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "University of Michigan",
+      "id": "https://w3id.org/battinfo/id/1001/organization/crd2-b53t-sq92-802b"
+    },
+    "cell_format": "pouch",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC111",
+    "negative_electrode_basis": "graphite",
+    "product_type": "research",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 5.0,
+      "unit": "Ah",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 3.0,
+      "unit": "V",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "length": {
+      "value": 132.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "width": {
+      "value": 90.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "thickness": {
+      "value": 4.0,
+      "unit": "mm",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    },
+    "mass": {
+      "value": 103.75,
+      "unit": "g",
+      "value_basis": "Nominal",
+      "raw": {
+        "page": 2
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "P. Mohtat, S. Lee, J. B. Siegel and A. G. Stefanopoulou, Reversible and Irreversible Expansion of Lithium-Ion Batteries Under a Wide Range of Stress Factors, Journal of The Electrochemical Society 168 (2021) 100520, Experimental Method, Table I and Appendix B; P. Mohtat, S. Lee, V. Sulzer, J. B. Siegel and A. G. Stefanopoulou, Differential Expansion and Voltage Model for Li-ion Batteries at Practical Charging Rates, Journal of The Electrochemical Society 167 (2020) 110561, Experimental Method, Table I and Table II; READ_ME files and data files of the datasets https://doi.org/10.7302/wwma-hx25 and https://doi.org/10.7302/7tw1-kc35",
+    "source_url": "https://doi.org/10.1149/1945-7111/ac2d3e",
+    "citation": "https://doi.org/10.1149/1945-7111/ac2d3e",
+    "retrieved_at": 1798675200,
+    "comment": "Both articles are under CC BY 4.0. They were read in the publisher's PDF and are cited, not quoted; raw.page is the page of the 2021 article that holds its Table I, its second page (the publisher's PDF puts a cover sheet before it). Both datasets are under CC BY 4.0. Their READ_ME files, the converted files of the 2021 dataset and the five MAT files and model script of the 2020 dataset were read as data.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The record describes the lithium-ion pouch cell of two datasets of the University of Michigan. https://doi.org/10.7302/wwma-hx25 (2020) holds the voltage, surface temperature and expansion of one cell during charges at five rates from C/10 to 2C, as vectors against the charge, with the MATLAB code of a multi-particle model. https://doi.org/10.7302/7tw1-kc35 (2021) holds the cyclic ageing data of 21 cells numbered 01 to 21, with cycling, C/20 and C-rate files that include the expansion, and HPPC and EIS files. They support Mohtat et al., Journal of The Electrochemical Society 167 (2020) 110561 (https://doi.org/10.1149/1945-7111/aba5d1) and 168 (2021) 100520 (https://doi.org/10.1149/1945-7111/ac2d3e).",
+    "The manufacturer is the University of Michigan. The READ_ME files of both datasets say that the pouch cell was built at the University of Michigan Battery Lab (UMBL). The 2020 article says the cell was built with UMBL's manufacturing equipment, and the 2021 article that its cells were made in one batch in UMBL's fabrication facility; that article and the 2021 READ_ME place the Battery Lab in the university's Energy Institute. The Battery Lab has no record of its own, so manufacturer links the university's organization record. The model is a description rather than a designation, and 'Mohtat 2020' in it refers to the first of the two datasets and its article, where this cell first appears.",
+    "One record covers the cells of both datasets. The two articles give the same specification table (Table I in each): nominal capacity, voltage window, dimensions, electrode compositions, sheet counts, separator and electrolyte agree, and the 2021 table adds the positive electrode grade, the loadings, the electrode thicknesses, the mass and the volume. The 2021 article takes its half-cell potential functions from the 2020 article (its reference 29; Appendix B repeats the coefficients of the 2020 article's Table II), and its electrode thicknesses of 67 and 62 µm are those of the 2020 article's Table II. Neither article says whether the cell of the 2020 dataset came from the batch of the 2021 cells.",
+    "positive_electrode_basis NMC111 and negative_electrode_basis graphite follow Table I of the 2021 article. It gives the positive electrode as NMC111 with carbon black and PVDF (94:3:3), 18.5 mg/cm2 of active material per side and 67 µm thick, in 14 double-sided sheets, and the negative electrode as graphite with PVDF (95:5), 8.55 mg/cm2 per side and 62 µm thick, in 15 double-sided sheets, with a polyethylene separator and 1 M LiPF6 in EC:EMC (3:7). Table I of the 2020 article gives the same compositions, sheet counts, separator and electrolyte and writes the positive material NMC without a grade; its Table II gives a separator thickness of 12 µm and a total electrode area of 0.2050 m2, both measured. Both tables write '2%' before the solvent without saying what it refers to, and no additive is named. PyBaMM's Mohtat2020 parameter set, which implements the 2020 article's model, calls the cell graphite/NMC532; neither article names that grade, and the record follows the 2021 article. product_type is research.",
+    "nominal_capacity 5.0 Ah, charging_voltage 4.2 V and discharging_cutoff_voltage 3.0 V are the nominal capacity and the operating voltage of 3.0 to 4.2 V in Table I of both articles. length 132 mm, width 90 mm and thickness 4.0 mm are the dimensions of the same tables; neither says whether the length includes the tabs. mass 103.75 g is from Table I of the 2021 article, which also gives a volume of 47.52 cm3, the product of the three dimensions. Table II of the 2020 article gives a lumped cell density of 3100 kg/m3 for its thermal model, estimated from weight and dimensions. Multiplied by the 47.52 cm3 it gives about 147 g, which does not agree with 103.75 g, and the article does not say which volume it used.",
+    "The files agree with these values. In the 2021 dataset the HPPC pulses, which the READ_ME calls 1C, run at 4.9 to 5.1 A in all 247 resistance sessions, and 746 of the 764 converted files stay between 2.99 and 4.21 V. Five cycling or resistance files of cells 05, 08, 20 and 21 reach 4.216 to 4.304 V, and the first C/20 session of 13 cells falls to 2.834 to 2.982 V. In the 2020 dataset the model script sets 1C at 5 A and 2C at 10 A, and the five charge curves reach 4.200 V, the C/10 curve at 4.947 Ah. Capacities measured on the cells are test results and are not set. The test temperatures (25 °C, and -5 and 45 °C in the 2021 dataset) and the applied pressure of 5 psi (34.5 kPa) are conditions of the tests. Nominal voltage, energy, internal resistance, current and temperature limits and cycle life are not stated and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2026-12-31",
+    "note": "Maker, design, electrodes, dimensions, mass and voltage window checked against the Experimental Method sections and Table I of J. Electrochem. Soc. 167 (2020) 110561 and 168 (2021) 100520, Table II of the 2020 article and Appendix B of the 2021 article, the READ_ME files of the datasets doi 10.7302/wwma-hx25 and 10.7302/7tw1-kc35, and their files (read 2026-12-31)."
+  }
+}

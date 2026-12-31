@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/crd2-b53t-sq92-802b",
+    "short_id": "crd2b5",
+    "name": "University of Michigan",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "UM",
+      "UMich"
+    ],
+    "url": "https://www.umich.edu",
+    "same_as": [
+      "https://ror.org/00jmfr291"
+    ],
+    "location": {
+      "address_country": "US",
+      "address_region": "Michigan",
+      "address_locality": "Ann Arbor"
+    },
+    "founding_date": "1817",
+    "description": "University in Ann Arbor, Michigan, United States, whose Battery Lab built the lithium-ion pouch cells of published datasets on cell voltage and expansion."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798675200,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/00jmfr291"
+  },
+  "notes": [
+    "Name, acronym, alias, website, location and founding year are taken from the ROR record https://ror.org/00jmfr291, read on 2026-12-31, which gives University of Michigan as display name, UM as acronym, UMich as alias, https://www.umich.edu as website, Ann Arbor, Michigan, United States, as location and 1817 as the year of establishment.",
+    "The datasets https://doi.org/10.7302/wwma-hx25 (2020) and https://doi.org/10.7302/7tw1-kc35 (2021), published by the University of Michigan under CC BY 4.0, say in their READ_ME files that their pouch cells were built at the University of Michigan Battery Lab (UMBL). The articles they support, Mohtat et al., Journal of The Electrochemical Society 167 (2020) 110561 and 168 (2021) 100520, say the same, and the 2021 article places the Battery Lab in the university's Energy Institute. The Battery Lab has no ROR record and no record of its own here; cells built there name the university as manufacturer, as cells built in the laboratories of other universities in this repository name their university."
+  ]
+}
