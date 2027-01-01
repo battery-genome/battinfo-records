@@ -1,0 +1,69 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/rrq0-8e0x-ehbq-96c8",
+    "short_id": "rrq08e",
+    "identifier": "cell-spec:rrq0-8e0x-ehbq-96c8",
+    "name": "Single-crystal NCM920305 coin half cell against lithium, 4 mAh cm-2 (Jackowska 2025)",
+    "model": "Single-crystal NCM920305 coin half cell, 4 mAh cm-2 (Jackowska 2025)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "unknown"
+    },
+    "cell_format": "coin",
+    "chemistry": "Li-ion",
+    "product_type": "research",
+    "rechargeable": true,
+    "cell_configuration": "half_cell"
+  },
+  "working_electrode": {
+    "coating": {
+      "component": {
+        "active_material": [
+          {
+            "name": "NCM920305",
+            "molecular_formula": "LiNi0.92Co0.03Mn0.05O2"
+          }
+        ]
+      },
+      "property": {
+        "areal_capacity": {
+          "value": 4.0,
+          "unit": "mAh/cm2"
+        }
+      }
+    },
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Li-FUN Technology Corporation Limited"
+    },
+    "comment": "Single-crystal NCM920305 electrode from LiFUN with an areal capacity of 4 mAh cm-2, the electrode under study."
+  },
+  "counter_electrode": {
+    "material": {
+      "name": "Lithium metal"
+    },
+    "comment": "Lithium metal counter electrode, as the dataset's Readme states."
+  },
+  "properties": {},
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "R. Jackowska and E. Kendrick, Research data supporting the publication \"Transport limitations in single-crystal NCM cathode electrodes\", dataset, University of Birmingham (2025), Readme and data files",
+    "source_url": "https://doi.org/10.25500/edata.bham.00001493",
+    "citation": "https://doi.org/10.25500/edata.bham.00001493",
+    "retrieved_at": 1798761600,
+    "comment": "The dataset is under CC BY 4.0. Its Readme, its DataCite and repository records and its data files were read. The article it supports, Jackowska et al., Journal of Power Sources 663 (2026) 238881 (https://doi.org/10.1016/j.jpowsour.2025.238881), was not read.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.25500/edata.bham.00001493 (University of Birmingham, 2025) holds formation, pseudo-OCV, impedance, GITT and rate-capability measurements of coin cells in a half-cell configuration with a lithium metal counter electrode, on single-crystal NCM920305 electrodes of two areal capacities, 2 and 4 mAh cm-2. It supports Jackowska et al., Journal of Power Sources 663 (2026) 238881 (https://doi.org/10.1016/j.jpowsour.2025.238881). This record describes the cells with the 4 mAh cm-2 electrode; the cells with the 2 mAh cm-2 electrode have a record of their own, because the areal capacity is a stated property of the design.",
+    "The manufacturer is recorded as 'unknown'. The dataset's Readme names the Energy Materials Group of the University of Birmingham as the place of tests and Li-FUN Technology Corporation Limited (LiFUN) as the source of the electrodes, but does not say who assembled the coin cells, and neither the repository records nor the file names do. No organization is linked for the cell, and the model is a description rather than a designation; 'Jackowska 2025' in it refers to the dataset. The record describes the cells of that dataset only.",
+    "cell_configuration is half_cell, and cell_format coin follows the Readme's coin cells. The working electrode is the single-crystal NCM920305 electrode, which the Readme gives as containing LiNi0.92Co0.03Mn0.05O2; areal_capacity is the value the Readme states for this electrode ('with areal capacities of 2 and 4 mAh cm^-2'). The counter electrode is lithium metal. A half cell has no positive and negative electrode in the sense of a full cell, so positive_electrode_basis and negative_electrode_basis are not set; chemistry Li-ion names the lithium-ion electrode the half cell tests. product_type is research. Coin size, electrode diameter, area and loading, binder and conductive additive, separator and electrolyte are not stated in these sources and are not set.",
+    "No cell property is set. The Readme gives formation and pseudo-OCV cycles at C/20 between 4.2 and 2.5 V with a C/50 cut-off, and rate tests down to 2.5 V after charging to 4.2 V; these are conditions of the authors' tests, not cell specifications. In the rate files of these cells the C/10 discharge runs at 0.688 mA and the 1C discharge at 6.88 mA, and the C/10 discharge gives 6.31 mAh. The first two are test settings and the last a test result, so no capacity is set for the cell."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2027-01-01",
+    "note": "Format, configuration, electrodes and areal capacity checked against the Readme of the dataset doi 10.25500/edata.bham.00001493, its DataCite and repository records and its rate-test files (read 2027-01-01)."
+  }
+}
