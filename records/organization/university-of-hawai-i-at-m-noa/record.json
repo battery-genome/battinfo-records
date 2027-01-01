@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/davd-49rm-6rhy-b96n",
+    "short_id": "davd49",
+    "name": "University of Hawaiʻi at Mānoa",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "UH",
+      "UH Mānoa",
+      "University of Hawaii at Manoa"
+    ],
+    "url": "https://manoa.hawaii.edu/",
+    "same_as": [
+      "https://ror.org/01wspgy28"
+    ],
+    "location": {
+      "address_country": "US",
+      "address_region": "Hawaii",
+      "address_locality": "Honolulu"
+    },
+    "founding_date": "1907",
+    "description": "University in Honolulu, Hawaii, United States, whose Hawaii Natural Energy Institute prepared and tested the coin half cells of a published dataset on lithium and sodium plating."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798761600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/01wspgy28"
+  },
+  "notes": [
+    "Name, acronym, aliases, website, location and founding year are taken from the ROR record https://ror.org/01wspgy28, read on 2027-01-01, which gives University of Hawaiʻi at Mānoa as display name, UH as acronym, UH Mānoa and University of Hawaii at Manoa among the aliases, https://manoa.hawaii.edu/ as website, Honolulu, Hawaii, United States, as location and 1907 as the year of establishment.",
+    "Beck et al., Batteries 10 (2024) 408 (https://doi.org/10.3390/batteries10120408), whose preliminary data are https://doi.org/10.17632/98g66p2v9k.1, says that its circular electrodes were prepared and tested in Hawaii; two of its authors give the Hawaii Natural Energy Institute of the university as their affiliation. The institute has no record of its own here; cells built there name the university as manufacturer."
+  ]
+}
