@@ -28,24 +28,6 @@
         "page": 11
       }
     },
-    "charging_voltage": {
-      "value": 4.2,
-      "unit": "V",
-      "value_basis": "Conventional",
-      "raw": {
-        "text": "For all test procedures at cell level a lower cutoff voltage of 2.5 V was selected, with 4.2 V as the upper limit (voltage range based on Baazouzi et al.8 and publicly available battery characteristics31).",
-        "page": 4
-      }
-    },
-    "discharging_cutoff_voltage": {
-      "value": 2.5,
-      "unit": "V",
-      "value_basis": "Conventional",
-      "raw": {
-        "text": "For all test procedures at cell level a lower cutoff voltage of 2.5 V was selected, with 4.2 V as the upper limit (voltage range based on Baazouzi et al.8 and publicly available battery characteristics31).",
-        "page": 4
-      }
-    },
     "diameter": {
       "value": 46.0,
       "unit": "mm",
@@ -85,7 +67,7 @@
   },
   "notes": [
     "The article studies first-generation Tesla 4680 cells taken from a Tesla Model Y of model year 2022, manufactured in Austin, and procured in late 2022 and early 2023; its data are https://doi.org/10.14459/2023mp1725661 (Technical University of Munich). The maker and the designation 4680 are the article's; no separate model number is stated, and the model names the vehicle the cells came from. The authors say that no official data sheet was provided.",
-    "nominal_capacity is the 22 Ah that the authors' test protocols use as nominal capacity for their C-rates, not a manufacturer's rating. The article gives a mean C/3 discharge capacity of 22.078 Ah over the cells it considers intact; that is a test result. charging_voltage 4.2 V and discharging_cutoff_voltage 2.5 V are the limits the authors chose from literature and public characteristics.",
+    "nominal_capacity is the 22 Ah that the authors' test protocols use as nominal capacity for their C-rates, not a manufacturer's rating. The article gives a mean C/3 discharge capacity of 22.078 Ah over the cells it considers intact; that is a test result. All tests at cell level ran between a lower cut-off of 2.5 V and an upper limit of 4.2 V, which the authors selected from Baazouzi et al., Batteries 9 (2023) 309, and from publicly available characteristics (page 4). These are settings of the tests; the article states no voltage limits of the cell, so no voltage property is set.",
     "diameter and height are those of the cylindrical part of the cell; the positive terminal adds 1 mm, for 81 mm in total. mass is the weight of one cell (ID 083/828) with residual foam removed. From it, a mean cell voltage of 3.7 V and the C/3 capacity the article calculates 232.5 Wh/kg and 622.4 Wh/L; these calculated values are not set.",
     "positive_electrode_basis NMC811 and negative_electrode_basis graphite are the article's findings from energy-dispersive X-ray spectroscopy, which showed no silicon in the anode, and from differential voltage, incremental capacity and three-electrode analysis of the cells. size_code R46800 follows the 46 mm diameter and 80 mm length of the 4680 format."
   ],
