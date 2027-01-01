@@ -1,0 +1,108 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/nfsb-deaj-dn7t-9sk2",
+    "short_id": "nfsbde",
+    "identifier": "cell-spec:nfsb-deaj-dn7t-9sk2",
+    "name": "University of Hawaiʻi at Mānoa graphite coin half cell against lithium, 2.79 mAh (Beck 2024)",
+    "model": "graphite coin half cell against lithium, 2.79 mAh (Beck 2024)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "University of Hawaiʻi at Mānoa",
+      "id": "https://w3id.org/battinfo/id/1001/organization/davd-49rm-6rhy-b96n"
+    },
+    "cell_format": "coin",
+    "size_code": "R2032",
+    "chemistry": "Li-ion",
+    "product_type": "research",
+    "rechargeable": true,
+    "cell_configuration": "half_cell"
+  },
+  "working_electrode": {
+    "coating": {
+      "component": {
+        "active_material": [
+          {
+            "name": "Graphite"
+          }
+        ]
+      }
+    },
+    "property": {
+      "diameter": {
+        "value": 15.0,
+        "unit": "mm",
+        "value_basis": "Nominal"
+      }
+    },
+    "comment": "Graphite disc harvested from a commercial Li-ion cell (article, Section 2)."
+  },
+  "counter_electrode": {
+    "material": {
+      "name": "Lithium metal"
+    },
+    "comment": "Metallic lithium, as for the other lithium cells (article, Section 2)."
+  },
+  "separator": {
+    "name": "GF/A",
+    "material": "Glass fiber",
+    "comment": "One EL-CELL GF/A glass fibre separator (article, Section 2)."
+  },
+  "electrolyte": {
+    "family": "organic",
+    "salt": {
+      "name": "LiPF6",
+      "property": {
+        "concentration": {
+          "value": 1.0,
+          "unit": "mol/L",
+          "value_basis": "Nominal"
+        }
+      }
+    },
+    "solvent": [
+      {
+        "name": "EC"
+      },
+      {
+        "name": "PC"
+      }
+    ],
+    "supplier": {
+      "type": "Organization",
+      "name": "Sigma Aldrich"
+    },
+    "comment": "1 M LiPF6 in EC and PC, 50:50, basis of the ratio not stated (article, Section 2)."
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 2.794,
+      "unit": "mAh",
+      "value_basis": "Nominal",
+      "raw": {
+        "text": "i_Q_nom: 0.002794 (Ah)"
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "D. Beck, A. Greszta, A. Roberts and M. Dubarry, Improved Mechanistic Degradation Modes Modeling of Lithium and Sodium Plating, Batteries 10 (2024) 408, Sections 2 and 3; D. Beck and M. Dubarry, preliminary data, Mendeley Data (2024), metadata and data of Platingpotentialdata.mat",
+    "source_url": "https://doi.org/10.3390/batteries10120408",
+    "citation": "https://doi.org/10.3390/batteries10120408",
+    "retrieved_at": 1798761600,
+    "comment": "The article and the dataset (https://doi.org/10.17632/98g66p2v9k.1) are under CC BY 4.0. raw.text gives the field i_Q_nom of the dataset's MATLAB file as 'field: value (unit)'.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The dataset https://doi.org/10.17632/98g66p2v9k.1 (Mendeley Data, 2024) holds preliminary data of the study of Beck et al. (https://doi.org/10.3390/batteries10120408) in three experiments, LiPlating, NaPlating and ModifiedRPT. This record describes the cell of the experiment ModifiedRPT. Its nominal capacity differs from that of the LiPlating cell by a factor of four, so the two have records of their own.",
+    "The manufacturer is the University of Hawaiʻi at Mānoa. Section 2 of the article says that the 0.9 cm and 1.6 cm circular electrodes were prepared and tested in Hawaii, punched from negative electrode sheets harvested from commercial Li-ion and Na-ion cells, and assembled in Swagelok and 2032 coin cells respectively; its first and corresponding authors give the university's Hawaii Natural Energy Institute. The commercial cells are not named, and this record does not describe them.",
+    "cell_configuration is half_cell: a two-electrode cell of the electrode under study against the metal of its charge carrier, which also serves as reference. positive_electrode_basis and negative_electrode_basis are not set, and product_type is research.",
+    "cell_format coin and size_code R2032 follow the article's 2032 coin cells for the larger discs. The dataset's MATLAB file gives '15mm disc', which is the diameter set here; the article writes 1.6 cm for these discs in one paragraph of Section 2 and 1.5 cm in the next.",
+    "The article gives for the cells one EL-CELL GF/A glass fibre separator, 1 M LiPF6 in ethylene carbonate and propylene carbonate (50:50, basis not stated), chemicals from Sigma Aldrich (article, Section 2). nominal_capacity is i_Q_nom, the nominal capacity that the dataset's file gives for this experiment. The article describes the modified reference performance test as run on a 1.6 cm electrode with the same electrolyte and separators, and the data lie between -0.06 and 1.20 V, as for graphite against lithium. The file's metadata for this experiment give i_NE 'GIC' and i_PE 'LFP', which differs from the pattern of the other two experiments (i_NE the counter metal, i_PE the tested electrode); the record follows the article and the measured voltages. The charge and discharge limits are settings of the authors' tests (a charge cut-off and capacity-based or rate-dependent discharge cut-offs), so no voltage property is set. Loading, electrode thickness and electrolyte volume are not stated for this cell and are not set."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2027-01-01",
+    "note": "Values checked against Sections 2 and 3 of doi 10.3390/batteries10120408 and the metadata, infoindex and data arrays of Platingpotentialdata.mat of doi 10.17632/98g66p2v9k.1 (read 2027-01-01)."
+  }
+}

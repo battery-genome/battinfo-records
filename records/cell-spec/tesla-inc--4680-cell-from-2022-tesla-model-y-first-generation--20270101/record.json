@@ -1,0 +1,97 @@
+{
+  "schema_version": "0.2.0",
+  "cell_spec": {
+    "id": "https://w3id.org/battinfo/id/1001/spec/z203-fy4s-y2tj-3kzj",
+    "short_id": "z203fy",
+    "identifier": "cell-spec:z203-fy4s-y2tj-3kzj",
+    "name": "Tesla 4680 cell from 2022 Tesla Model Y (first generation)",
+    "model": "4680 cell from 2022 Tesla Model Y (first generation)",
+    "manufacturer": {
+      "type": "Organization",
+      "name": "Tesla, Inc.",
+      "id": "https://w3id.org/battinfo/organization/533c-rzsc-shdh-ya4v"
+    },
+    "cell_format": "cylindrical",
+    "chemistry": "Li-ion",
+    "positive_electrode_basis": "NMC811",
+    "negative_electrode_basis": "graphite",
+    "size_code": "R46800",
+    "rechargeable": true
+  },
+  "properties": {
+    "nominal_capacity": {
+      "value": 22.0,
+      "unit": "Ah",
+      "value_basis": "Conventional",
+      "raw": {
+        "text": "C-rates are based on a nominal capacity of 22 Ah",
+        "page": 11
+      }
+    },
+    "charging_voltage": {
+      "value": 4.2,
+      "unit": "V",
+      "value_basis": "Conventional",
+      "raw": {
+        "text": "For all test procedures at cell level a lower cutoff voltage of 2.5 V was selected, with 4.2 V as the upper limit (voltage range based on Baazouzi et al.8 and publicly available battery characteristics31).",
+        "page": 4
+      }
+    },
+    "discharging_cutoff_voltage": {
+      "value": 2.5,
+      "unit": "V",
+      "value_basis": "Conventional",
+      "raw": {
+        "text": "For all test procedures at cell level a lower cutoff voltage of 2.5 V was selected, with 4.2 V as the upper limit (voltage range based on Baazouzi et al.8 and publicly available battery characteristics31).",
+        "page": 4
+      }
+    },
+    "diameter": {
+      "value": 46.0,
+      "unit": "mm",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "The cylindrical part of the cell has an outer diameter of 46 mm and a height of 80 mm.",
+        "page": 5
+      }
+    },
+    "height": {
+      "value": 80.0,
+      "unit": "mm",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "The cylindrical part of the cell has an outer diameter of 46 mm and a height of 80 mm.",
+        "page": 5
+      }
+    },
+    "mass": {
+      "value": 355.9,
+      "unit": "g",
+      "value_basis": "Measured",
+      "raw": {
+        "text": "a measured weight of 355.9 g (residual foam on the cell was removed)",
+        "page": 8
+      }
+    }
+  },
+  "provenance": {
+    "source_type": "literature",
+    "source_name": "M. Ank, A. Sommer, K. Abo Gamra, J. Schöberl, M. Leeb, J. Schachtl, N. Streidel, S. Stock, M. Schreiber, P. Bilfinger, C. Allgäuer, P. Rosner, J. Hagemeister, M. Rößle, R. Daub and M. Lienkamp, Lithium-Ion Cells in Automotive Applications: Tesla 4680 Cylindrical Cell Teardown and Characterization, J. Electrochem. Soc. 170 (2023) 120536",
+    "source_url": "https://doi.org/10.1149/1945-7111/ad14d0",
+    "citation": "https://doi.org/10.1149/1945-7111/ad14d0",
+    "retrieved_at": 1798761600,
+    "comment": "Peer-reviewed article under CC BY 4.0, read in the publisher's PDF. raw.text quotes it; raw.page counts the article's pages from its first page.",
+    "battinfo_version": "0.8.2"
+  },
+  "notes": [
+    "The article studies first-generation Tesla 4680 cells taken from a Tesla Model Y of model year 2022, manufactured in Austin, and procured in late 2022 and early 2023; its data are https://doi.org/10.14459/2023mp1725661 (Technical University of Munich). The maker and the designation 4680 are the article's; no separate model number is stated, and the model names the vehicle the cells came from. The authors say that no official data sheet was provided.",
+    "nominal_capacity is the 22 Ah that the authors' test protocols use as nominal capacity for their C-rates, not a manufacturer's rating. The article gives a mean C/3 discharge capacity of 22.078 Ah over the cells it considers intact; that is a test result. charging_voltage 4.2 V and discharging_cutoff_voltage 2.5 V are the limits the authors chose from literature and public characteristics.",
+    "diameter and height are those of the cylindrical part of the cell; the positive terminal adds 1 mm, for 81 mm in total. mass is the weight of one cell (ID 083/828) with residual foam removed. From it, a mean cell voltage of 3.7 V and the C/3 capacity the article calculates 232.5 Wh/kg and 622.4 Wh/L; these calculated values are not set.",
+    "positive_electrode_basis NMC811 and negative_electrode_basis graphite are the article's findings from energy-dispersive X-ray spectroscopy, which showed no silicon in the anode, and from differential voltage, incremental capacity and three-electrode analysis of the cells. size_code R46800 follows the 46 mm diameter and 80 mm length of the 4680 format."
+  ],
+  "editorial": {
+    "review_status": "draft",
+    "promoted_at": "2027-01-01",
+    "note": "Each value checked against J. Electrochem. Soc. 170 (2023) 120536 (read 2027-01-01)."
+  }
+}
