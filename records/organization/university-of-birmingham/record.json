@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2.0",
+  "organization": {
+    "id": "https://w3id.org/battinfo/id/1001/organization/vc8c-9vmf-mg1z-gpn6",
+    "short_id": "vc8c9v",
+    "name": "University of Birmingham",
+    "type": "EducationalOrganization",
+    "alternate_name": [
+      "Birmingham University"
+    ],
+    "url": "http://www.birmingham.ac.uk/index.aspx",
+    "same_as": [
+      "https://ror.org/03angcq70"
+    ],
+    "location": {
+      "address_country": "GB",
+      "address_region": "England",
+      "address_locality": "Birmingham"
+    },
+    "founding_date": "1900",
+    "description": "University in Birmingham, England, United Kingdom, whose Energy Materials Group tested the lithium metal coin half cells of a published dataset on single-crystal NCM electrodes."
+  },
+  "provenance": {
+    "source_type": "manual",
+    "retrieved_at": 1798761600,
+    "battinfo_version": "0.8.2",
+    "source_url": "https://ror.org/03angcq70"
+  },
+  "notes": [
+    "Name, alias, website, location and founding year are taken from the ROR record https://ror.org/03angcq70, read on 2027-01-01, which gives University of Birmingham as display name, Birmingham University as alias, http://www.birmingham.ac.uk/index.aspx as website, Birmingham, England, United Kingdom, as location and 1900 as the year of establishment.",
+    "The dataset https://doi.org/10.25500/edata.bham.00001493, published by the university, gives its Energy Materials Group as the place of tests of its coin half cells. The group has no record of its own here; cells of its laboratories name the university as manufacturer, as cells built in the laboratories of other universities in this repository name their university."
+  ]
+}
